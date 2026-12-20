@@ -68,7 +68,8 @@ finalize_items <- function(items, ingested = today_utc()) {
       tags = purrr::map(seq_len(dplyr::n()), \(i) character()),
       status = "pending",
       note = NA_character_,
-      featured = NA_character_
+      featured = NA_character_,
+      takeaway = NA_character_
     ) |>
     dplyr::select(dplyr::all_of(FEED_FIELDS))
 }

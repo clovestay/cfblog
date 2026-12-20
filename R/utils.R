@@ -11,7 +11,8 @@ USER_AGENT <- "cfblog-feed-ingest (R httr2)"
 FEED_FIELDS <- c(
   "id", "doi", "pmid", "title", "authors", "source", "source_type", "via",
   "url", "published_date", "ingested_date", "abstract", "tags", "status", "note",
-  "featured"  # owner sets a YYYY-MM-DD date to feature an approved item on the home page
+  "featured",  # owner: YYYY-MM-DD date to feature an approved item
+  "takeaway"   # owner: one-line takeaway shown under featured items on the home page
 )
 SCALAR_FIELDS <- setdiff(FEED_FIELDS, "tags")
 
@@ -24,7 +25,7 @@ today_utc <- function() {
 }
 
 # Fields a fetcher must return; finalize_items() derives the rest.
-FETCH_FIELDS <- setdiff(FEED_FIELDS, c("id", "ingested_date", "tags", "status", "note", "featured"))
+FETCH_FIELDS <- setdiff(FEED_FIELDS, c("id", "ingested_date", "tags", "status", "note", "featured", "takeaway"))
 
 empty_fetched <- function() {
   tibble::as_tibble(purrr::map(rlang::set_names(FETCH_FIELDS), \(f) character()))

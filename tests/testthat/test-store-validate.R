@@ -103,6 +103,17 @@ test_that("featured_items keeps approved featured items, latest first", {
   expect_equal(featured_items(items)$id, items$id[1])
 })
 
+test_that("takeaway reaches the listing and is omitted when empty", {
+  items <- sample_items()
+  items$status <- "approved"
+  items$takeaway[1] <- "Fragment length beats depth for MRD calls."
+  out <- withr::local_tempfile(fileext = ".yml")
+  write_feed_listing(items, out)
+  listing <- read_yaml_utf8(out)
+  expect_equal(listing[[1]]$takeaway, "Fragment length beats depth for MRD calls.")
+  expect_null(listing[[2]]$takeaway)
+})
+
 test_that("a note used as a feature flag is flagged", {
   items <- sample_items()
   items$note[1] <- "Feature"

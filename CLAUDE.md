@@ -51,6 +51,7 @@ feed.qmd                 Feed page: listing of approved items (custom template)
 featured.qmd             Featured page: all featured items (same template, featured order)
 about.qmd
 styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules
+images/                  site-wide images (owner's)
 posts/_metadata.yml      post defaults (author, freeze: true)
 posts/YYYY-MM-DD-slug/index.qmd
 _templates/feed-listing.ejs  Feed item template (keep listing-* classes: search uses them)
@@ -128,6 +129,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   status: pending                          # pending | approved | rejected
   note: ~                                  # owner's optional one-liner
   featured: ~                              # owner: "YYYY-MM-DD" (date featured) to feature it
+  takeaway: ~                              # owner: one-liner; "Takeaway:" box on home featured items
 ```
 
 ## Pipeline behavior
@@ -177,10 +179,15 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `featured.qmd` lists them all with tag filter + search. Validation requires
   featured items to be approved and rejects `note: feature` (notes are public).
   The bot writes `featured: ~` on new items; existing items were given the same
-  empty slot (2026-12-20).
+  empty slot (2026-12-20). Optional `takeaway` renders as an outlined
+  `.home-takeaway` box under each featured item on the home page only.
   Home tag links go to `feed.html#category=<encodeURIComponent(tag)>`, which
   the Feed page applies on load. Don't put classes on `##` headings inside
   these divs: Pandoc moves them onto the enclosing section.
+- **Assets:** post images live in the post folder; site-wide images in
+  `images/`. `url()` paths in `styles.scss` are resolved from the project root
+  and Quarto copies those files next to the compiled CSS
+  (`site_libs/bootstrap/images/...`), so no `resources:` entry is needed.
 - **Search:** Quarto's built-in site search covers posts/pages (and indexes the
   Feed page as one page). Per-item pages are a possible later addition.
 - **Ingest PR:** one rolling branch `ingest/auto`; runs commit on top of an open

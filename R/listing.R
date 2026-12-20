@@ -12,6 +12,7 @@ listing_entry <- function(item) {
     note = item$note,
     abstract = item$abstract,
     featured = item$featured,
+    takeaway = item$takeaway,
     pubmed = if (!is.na(item$pmid)) paste0("https://pubmed.ncbi.nlm.nih.gov/", item$pmid, "/")
   )
   purrr::discard(entry, \(v) is.null(v) || (length(v) == 1 && is.na(v)))

@@ -5,6 +5,8 @@
 # To feature an approved item, set `featured: "YYYY-MM-DD"` (the date you
 # featured it). Featured items get their own page; the home page shows the 3
 # most recently featured. Leave `featured: ~` otherwise.
+# `takeaway: "..."` adds a highlighted "Takeaway:" box under a featured item
+# on the home page.
 # Deleting an item is fine: data/seen.csv stops it from being re-ingested.
 #
 # Fields: id, doi, pmid, title, authors, source, source_type (preprint|journal),
@@ -466,6 +468,7 @@
   status: approved
   note: ~
   featured: "2026-12-20"
+  takeaway: ~
 - id: "doi:10.1021/acs.analchem.6c05370"
   doi: "10.1021/acs.analchem.6c05370"
   pmid: "43210717"
@@ -577,6 +580,7 @@
   status: approved
   note: ~
   featured: "2026-12-20"
+  takeaway: ~
 - id: "doi:10.2147/ijn.s666170"
   doi: "10.2147/ijn.s666170"
   pmid: "43208082"

@@ -55,6 +55,15 @@ body.home .navbar > .navbar-container,
 .home-meta { font-size: .875rem; color: $text-muted; margin: 0; }
 .home-featured-note { margin: .5rem 0 0; }
 .home-featured-item + .home-featured-item { margin-top: 1.75rem; }
+// Takeaway box under featured items (from `takeaway` in data/feed.yml).
+.home-takeaway {
+  margin: .75rem 0 0;
+  padding: .6rem .85rem;
+  border: 1px solid $primary;
+  border-radius: $border-radius;
+  background: rgba($primary, .07);
+}
+.home-takeaway-label { color: $primary; }
 .home-feed-item { padding: .75rem 0; border-bottom: 1px solid $border-color; }
 .home-feed-title { font-size: 1.05rem; margin: 0 0 .2rem; }
 .home-tags { margin-top: .4rem; font-size: .8rem; }
