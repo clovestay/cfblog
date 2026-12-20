@@ -7,11 +7,11 @@ takeaway_label: "Clove's take"
 max_new_items: 8                         # cap for "Also new in the feed"
 
 intro: >
-  Here's what caught my eye in cell-free DNA and RNA diagnostics this week.
+  Sending you the newest updates in liquid biopsy for this week!
 
 outro: >
-  Browse everything on the site, and reply to this email if a paper is
-  worth a closer look.
+  Send me a reply with your thoughts or articles you'd like to see featured!
+  - Clove
 
 buttondown:
   api_url: "https://api.buttondown.com/v1/emails"
