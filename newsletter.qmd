@@ -1,0 +1,11 @@
+---
+title: "Newsletter"
+description: "A weekly email with the papers I featured, my take on each, and new posts."
+---
+
+Each week: the featured papers and preprints with a short take on why they
+matter, any new posts, and a few other notable items from the feed.
+
+{{< include _includes/subscribe.md >}}
+
+[Past issues](https://buttondown.com/{{< meta newsletter.buttondown >}}/archive)

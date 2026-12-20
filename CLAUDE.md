@@ -54,9 +54,11 @@ index.qmd                home: one column; latest post, 3 latest featured, 5 new
 blog.qmd                 blog listing (custom template); tag filter; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
 featured.qmd             Featured page: all featured items (same template, featured order)
+newsletter.qmd           Newsletter page: signup form + Buttondown archive link
 about.qmd
 styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules; font variables
 _includes/google-fonts.html  Google Fonts <link> tags, in every page's <head> (include-in-header)
+_includes/subscribe.md   Buttondown signup form ({{< include >}} on home, Featured, Newsletter)
 images/                  site-wide images (owner's)
 posts/_metadata.yml      post defaults (author, freeze: true)
 posts/YYYY-MM-DD-slug/index.qmd
@@ -64,6 +66,7 @@ _templates/feed-listing.ejs  Feed item template (keep listing-* classes: search 
 _templates/post-listing.ejs  Blog page item template
 _templates/home-*.ejs    home page slots: home-post, home-featured, home-feed
 config/ingest.yml        sources, PubMed query, lookback, keyword regexes, tag rules
+config/newsletter.yml    newsletter window, subject, intro/outro, Buttondown API settings
 data/feed.yml            canonical feed items (bot appends; owner edits)
 data/seen.csv            append-only ledger: id, doi, title_key, first_seen
 R/
@@ -77,10 +80,12 @@ R/
   validate.R             schema checks (field typos, status, tags, dates, ids)
   listing.R              approved items -> feed-listing.yml; featured_items()
   summary.R              run summary Markdown (PR body)
+  newsletter.R           week's featured/new items + posts -> Markdown; Buttondown draft request
 scripts/
   ingest.R               CLI: fetch -> filter -> dedupe -> triage -> append
   validate_feed.R        CLI: validate data/feed.yml (non-zero exit on problems)
   build_feed_listing.R   Quarto pre-render: validate + write feed-listing.yml, featured-listing.yml
+  newsletter.R           CLI: build the weekly issue; --dry-run or create a Buttondown draft
 tests/testthat/          unit tests + synthetic fixtures (no network)
 _dependencies.R          packages renv should track that no script uses via pkg::
 renv.lock, renv/, .Rprofile
@@ -88,11 +93,12 @@ renv.lock, renv/, .Rprofile
   ingest.yml             daily 12:17 UTC + manual (dry_run, days inputs) -> rolling PR
   deploy.yml             push to main -> quarto render -> GitHub Pages
   validate.yml           pull_request + manual: tests, validate feed, render
+  newsletter.yml         Fridays 14:00 UTC + manual (dry_run) -> Buttondown DRAFT
 ```
 
 Generated, gitignored: `feed-listing.yml`, `featured-listing.yml` (must NOT
 start with `_`: Quarto skips underscore files as listing contents), `_ingest_summary.md`,
-`_ingest_preview.yml`, `_site/`.
+`_ingest_preview.yml`, `_newsletter_preview.md`, `_site/`.
 
 ## Run locally
 
@@ -107,9 +113,12 @@ Rscript -e 'testthat::test_dir("tests/testthat")'  # unit tests (offline)
 quarto preview                                     # live preview (runs pre-render)
 quarto render                                      # full build into _site/
 CFBLOG_FEED=path/to/other.yml quarto render        # render Feed from another file
+Rscript scripts/newsletter.R --dry-run             # weekly issue -> _newsletter_preview.md
+Rscript scripts/newsletter.R --dry-run --date=2026-12-25 --days=7   # a specific week
 ```
 
 Optional env: `ENTREZ_KEY` (NCBI API key; raises the E-utilities rate limit).
+`BUTTONDOWN_API_KEY` creates the newsletter draft (never needed for --dry-run).
 A full ingest takes ~2 minutes, mostly bioRxiv API latency.
 
 New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
@@ -207,6 +216,20 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `images/`. `url()` paths in `styles.scss` are resolved from the project root
   and Quarto copies those files next to the compiled CSS
   (`site_libs/bootstrap/images/...`), so no `resources:` entry is needed.
+- **Newsletter (Buttondown):** signup is a plain HTML form posting to
+  `https://buttondown.com/api/emails/embed-subscribe/<username>` (fields
+  `email`, `embed=1`); the username lives once in `_quarto.yml`
+  (`newsletter: buttondown:`) and reaches the form via `{{< meta >}}`.
+  `scripts/newsletter.R` builds the issue from the last `days` (window ends on
+  the run date): items featured in the window (with takeaways), posts dated in
+  it, and other approved items ingested in it; then POSTs to
+  `https://api.buttondown.com/v1/emails` with `Authorization: Token`,
+  `X-API-Version`, and **`status: "draft"` always** (the API default
+  `about_to_send` emails everyone immediately; a test guards this). Empty week
+  -> no draft. Body must not start with `---` (Buttondown rejects front matter).
+  Mail from clove@haystack.blog must pass the domain's DMARC
+  (`p=quarantine`): add Buttondown's DKIM records in GoDaddy; if it needs an SPF
+  include, merge it into the single existing SPF record.
 - **Search:** Quarto's built-in site search covers posts/pages (and indexes the
   Feed page as one page). Per-item pages are a possible later addition.
 - **Ingest PR:** one rolling branch `ingest/auto`; runs commit on top of an open
@@ -246,10 +269,13 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 4. Settings > General: tick **Automatically delete head branches**.
 5. Optional: secret `ENTREZ_KEY` (NCBI API key).
 6. Optional: protect `main` (require PRs; require the Validate check).
+7. Newsletter: secret `BUTTONDOWN_API_KEY` (from buttondown.com/keys).
 
 ## Open TODOs (owner)
 
-- Set `author` in `posts/_metadata.yml` and the site title.
+- Set `author` in `posts/_metadata.yml`.
+- Newsletter (Buttondown user `haystack`): verify haystack.blog as the sending
+  domain and add its DNS records; add the `BUTTONDOWN_API_KEY` secret.
 - Quarto 1.11.9 is installed locally (on PATH) and pinned in CI; upgrade both together.
 - R is pinned to 4.3.1 in `renv.lock` (CI uses it). To move to a newer R,
   upgrade locally, then `renv::snapshot()`.

@@ -12,7 +12,7 @@ summarize_run <- function(items, channels, window, dry_run = FALSE, max_listed =
   shown <- utils::head(items, max_listed)
   item_lines <- sprintf(
     "- [%s](%s) | %s | %s | %s",
-    gsub("([\\[\\]])", "\\\\\\1", shown$title), shown$url, shown$source,
+    gsub("([\\[\\]])", "\\\\\\1", shown$title, perl = TRUE), shown$url, shown$source,
     shown$published_date, purrr::map_chr(shown$tags, \(t) paste0("`", t, "`", collapse = " "))
   )
   more <- if (nrow(items) > max_listed) sprintf("\n_...and %d more._", nrow(items) - max_listed)

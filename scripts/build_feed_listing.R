@@ -26,6 +26,12 @@ build_listing_main <- function() {
   write_feed_listing(featured, "featured-listing.yml")
   cli::cli_alert_info("Feed listing: {nrow(items)} approved item{?s} from {feed_path}")
   cli::cli_alert_info("Featured listing: {nrow(featured)} item{?s}")
+
+  # Subscribe forms post to Buttondown; warn while the username is a placeholder.
+  username <- read_yaml_utf8("_quarto.yml")$newsletter$buttondown %||% ""
+  if (username %in% c("", "USERNAME")) {
+    cli::cli_alert_warning("Set `newsletter: buttondown:` in _quarto.yml: subscribe forms are not live yet.")
+  }
 }
 
 if (sys.nframe() == 0L) build_listing_main()

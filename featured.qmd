@@ -17,3 +17,8 @@ listing:
   template-params:
     show-takeaway: true   # takeaway box (the Feed page leaves this off)
 ---
+
+::: {#featured}
+:::
+
+{{< include _includes/subscribe.md >}}

@@ -67,4 +67,10 @@ cellfreeverse
 [All feed items &rarr;](feed.qmd){.home-more}
 :::
 
+::: {.home-section .home-section-newsletter}
+## Newsletter
+
+{{< include _includes/subscribe.md >}}
+:::
+
 :::

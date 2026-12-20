@@ -113,3 +113,22 @@ $page-gutter: 1rem !default;
     max-width: 50%;
   }
 }
+// Newsletter signup (_includes/subscribe.md). Minimal; restyle freely.
+.subscribe { margin: 1.5rem 0; }
+.subscribe-label { display: block; font-weight: 600; margin-bottom: .5rem; }
+.subscribe-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.subscribe-input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: .45rem .7rem;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+}
+.subscribe-button {
+  padding: .45rem 1rem;
+  border: 1px solid $primary;
+  border-radius: $border-radius;
+  background: $primary;
+  color: #fff;
+}
+.subscribe-fineprint { font-size: .8rem; color: $text-muted; margin: .4rem 0 0; }

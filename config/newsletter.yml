@@ -1,0 +1,18 @@
+# Weekly newsletter draft (scripts/newsletter.R -> Buttondown, status: draft).
+# Nothing is ever sent automatically: review and send from Buttondown.
+
+days: 7                                  # look back this many days
+subject: "Haystack weekly: {date}"       # {date} -> e.g. "Dec 25, 2026"
+takeaway_label: "Clove's take"
+max_new_items: 8                         # cap for "Also new in the feed"
+
+intro: >
+  Here's what caught my eye in cell-free DNA and RNA diagnostics this week.
+
+outro: >
+  Browse everything on the site, and reply to this email if a paper is
+  worth a closer look.
+
+buttondown:
+  api_url: "https://api.buttondown.com/v1/emails"
+  api_version: "2026-11-10"              # X-API-Version header

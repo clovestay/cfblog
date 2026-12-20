@@ -24,11 +24,20 @@ website:
         text: Feed
       - href: featured.qmd
         text: Featured
+      - href: newsletter.qmd
+        text: Newsletter
       - href: about.qmd
         text: About
       - icon: rss
         href: blog.xml
         aria-label: Blog RSS feed
+
+# Newsletter (Buttondown). The username is the one in your Buttondown URL
+# (buttondown.com/<username>); it drives the subscribe form on every page that
+# includes _includes/subscribe.md. The weekly draft is built by
+# scripts/newsletter.R (see config/newsletter.yml).
+newsletter:
+  buttondown: "haystack"   # Buttondown username (buttondown.com/haystack)
 
 format:
   html:
