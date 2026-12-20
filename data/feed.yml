@@ -468,7 +468,7 @@
   status: approved
   note: ~
   featured: "2026-12-20"
-  takeaway: ~
+  takeaway: "Interesting look into the heterogeneity of fragmentome dynamics, with a lot of possibility despite the unfortunately small HR."
 - id: "doi:10.1021/acs.analchem.6c05370"
   doi: "10.1021/acs.analchem.6c05370"
   pmid: "43210717"
@@ -580,7 +580,7 @@
   status: approved
   note: ~
   featured: "2026-12-20"
-  takeaway: ~
+  takeaway: "Remarkable AUCs in a decently sized cohort for critical illness--many possibilities to come with deeper analysis here."
 - id: "doi:10.2147/ijn.s666170"
   doi: "10.2147/ijn.s666170"
   pmid: "43208082"
