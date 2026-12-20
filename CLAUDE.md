@@ -1,0 +1,210 @@
+# CLAUDE.md
+
+Quarto website = blog + curated news feed on cell-free DNA/RNA diagnostics
+(liquid biopsy, ctDNA, cfRNA, NIPT, donor-derived cfDNA, microbial cfDNA,
+fragmentomics, methylation). The owner does design and writing; Claude helps
+with scaffolding, the ingestion pipeline, and CI.
+
+## Status
+
+- [x] Phase 1: Quarto scaffold, blog listing + RSS, placeholder Feed page, sample post, renv
+- [x] Phase 2: ingestion pipeline (dry-run mode), Feed page listing, validation, tests
+- [x] Phase 3: GitHub Actions (daily ingest -> rolling PR, deploy on main, PR validation)
+
+Work in phases and pause for review after each one.
+
+## Stack (fixed)
+
+- Quarto website (blog listing with categories and RSS)
+- R for all scripting; **renv** for packages
+- **httr2** against the bioRxiv/medRxiv details API and NCBI E-utilities
+  (xml2 for PubMed XML); tidyRSS/rentrez are not used
+- GitHub Actions for scheduled ingestion and deploy to GitHub Pages
+
+## Conventions
+
+- R: tidyverse style, small single-purpose functions, brief comments,
+  explicit `pkg::fn()` calls (renv detects these). Native pipe `|>`.
+- `R/` holds **function files only** (safe to source; tests source them all).
+  `scripts/` holds CLI entry points; each starts with
+  `source("R/utils.R"); load_pipeline("R")` and guards `main` with
+  `if (sys.nframe() == 0L)`.
+- Run everything from the project root.
+- Keep R source ASCII-only (use `\u00b7`-style escapes). Read/write text with
+  `read_utf8()` / `write_utf8()` / `read_yaml_utf8()` from `R/utils.R`:
+  `yaml::read_yaml()` and plain `writeLines()` mangle UTF-8 under a C locale.
+- **No front-end dependencies without asking the owner.** Use built-in Quarto
+  features (listings, EJS templates, built-in search, list.js filtering).
+- New R packages: use them via `pkg::` (or add to `_dependencies.R`), then
+  `renv::snapshot()` and commit `renv.lock`.
+- Keep this file updated whenever layout, commands, or conventions change.
+
+## File layout
+
+```
+_quarto.yml              site config; render "*.qmd"; pre-render builds feed listing
+index.qmd                home: intro + 3 most recent posts
+blog.qmd                 blog listing; categories; feed: true -> blog.xml
+feed.qmd                 Feed page: listing of approved items (custom template)
+about.qmd
+styles.scss              theme overrides (owner's); minimal .feed-* layout rules
+posts/_metadata.yml      post defaults (author, freeze: true)
+posts/YYYY-MM-DD-slug/index.qmd
+_templates/feed-listing.ejs  Feed item template (keep listing-* classes: search uses them)
+config/ingest.yml        sources, PubMed query, lookback, keyword regexes, tag rules
+data/feed.yml            canonical feed items (bot appends; owner edits)
+data/seen.csv            append-only ledger: id, doi, title_key, first_seen
+R/
+  utils.R                constants (FEED_FIELDS...), UTF-8 IO, load_pipeline()
+  normalize.R            clean_text, normalize_doi, title_key, make_id, authors, finalize_items
+  fetch_preprints.R      bioRxiv/medRxiv details API (30 records/page, cursor paging)
+  fetch_pubmed.R         E-utilities esearch (edat window) + efetch XML parsing
+  filter_dedupe.R        keyword filter, in-batch dedupe, drop_seen
+  triage.R               rule tagging + triage_llm() hook (stub)
+  store.R                read/append feed.yml, ledger
+  validate.R             schema checks (field typos, status, tags, dates, ids)
+  listing.R              approved items -> feed-listing.yml
+  summary.R              run summary Markdown (PR body)
+scripts/
+  ingest.R               CLI: fetch -> filter -> dedupe -> triage -> append
+  validate_feed.R        CLI: validate data/feed.yml (non-zero exit on problems)
+  build_feed_listing.R   Quarto pre-render: validate + write feed-listing.yml
+tests/testthat/          unit tests + synthetic fixtures (no network)
+_dependencies.R          packages renv should track that no script uses via pkg::
+renv.lock, renv/, .Rprofile
+.github/workflows/
+  ingest.yml             daily 12:17 UTC + manual (dry_run, days inputs) -> rolling PR
+  deploy.yml             push to main -> quarto render -> GitHub Pages
+  validate.yml           pull_request + manual: tests, validate feed, render
+```
+
+Generated, gitignored: `feed-listing.yml` (must NOT start with `_`: Quarto
+skips underscore files as listing contents), `_ingest_summary.md`,
+`_ingest_preview.yml`, `_site/`.
+
+## Run locally
+
+```bash
+Rscript -e 'renv::restore()'                       # first time / after lockfile changes
+Rscript scripts/ingest.R --dry-run                 # fetch + preview, writes nothing to data/
+Rscript scripts/ingest.R                           # append new items to data/feed.yml
+Rscript scripts/ingest.R --days=3 --source=pubmed  # options: --source=all|preprints|pubmed,
+                                                   #   --data-dir=DIR, --config=FILE
+Rscript scripts/validate_feed.R                    # check data/feed.yml
+Rscript -e 'testthat::test_dir("tests/testthat")'  # unit tests (offline)
+quarto preview                                     # live preview (runs pre-render)
+quarto render                                      # full build into _site/
+CFBLOG_FEED=path/to/other.yml quarto render        # render Feed from another file
+```
+
+Optional env: `ENTREZ_KEY` (NCBI API key; raises the E-utilities rate limit).
+A full ingest takes ~2 minutes, mostly bioRxiv API latency.
+
+New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
+`date`, `categories`. Posts are frozen (`freeze: true`); outputs go in
+`_freeze/`, which is committed.
+
+## Feed item schema (data/feed.yml)
+
+```yaml
+- id: "doi:10.64898/2026.12.16.26370708"   # doi:<doi> | pmid:<pmid> | title:<hash12>
+  doi: "10.64898/2026.12.16.26370708"      # lowercase, no prefix; ~ if none
+  pmid: ~
+  title: "..."
+  authors: "Last FI, Last FI, et al."      # first max_authors names
+  source: "medRxiv"                        # server or journal (ISO abbreviation)
+  source_type: "preprint"                  # preprint | journal
+  via: "medrxiv:oncology"                  # channel that found it ("pubmed", "<server>:<category>")
+  url: "https://..."                       # preprint page, else doi.org, else PubMed
+  published_date: "2026-12-18"             # preprint post date / PubMed epub date (fallback: entry date)
+  ingested_date: "2026-12-19"
+  abstract: "..."
+  tags:                                    # >= 1, from config vocabulary
+    - cancer/MRD
+  status: pending                          # pending | approved | rejected
+  note: ~                                  # owner's optional one-liner
+```
+
+## Pipeline behavior
+
+- Window: last `lookback_days` (7) by PubMed entry date / preprint post date;
+  overlap with earlier runs is expected and removed by the ledger.
+- Preprints: only version 1 by default (`first_version_only`).
+- Keyword regexes (title + abstract) apply to every source.
+- Dedupe: within a batch by DOI then normalized title (PubMed rows first, so
+  journal versions beat preprints); against `seen.csv` + `feed.yml` by id, DOI,
+  or title key. A preprint seen earlier blocks its later journal version if the
+  title is unchanged.
+- One failing channel doesn't stop the others (reported in the summary); the
+  script exits 1 only if every channel fails.
+- Writes `new_items=N` to `$GITHUB_OUTPUT` when set (the ingest workflow reads it).
+- Tag rules: every matching rule adds its tag; `field: title` limits a rule to
+  the title. LLM hook: implement `triage_llm()` in `R/triage.R` (contract in
+  comments) and set `triage: method: llm`.
+
+## Decisions
+
+- **Preprints via API, not RSS.** The `connect.*rxiv.org/*_xml/<subject>` URLs
+  404; the working `*_xml.php?subject=` feeds cap at ~30 items, which loses
+  items in busy subjects (bioinformatics had 43 on one day). Use
+  `api.biorxiv.org/details/{server}/<from>/<to>/<cursor>?category=<subject>`.
+- **Data format: YAML**, append-only by the bot so manual edits and comments
+  survive; separate ledger so deleted items never come back.
+- **Tags:** multiple per item, from a fixed vocabulary in `config/ingest.yml`.
+- **Feed page:** pre-render converts approved items to `feed-listing.yml`;
+  a Quarto listing with a custom EJS template gives tag filtering (sidebar),
+  text filtering over title/source/authors/note/abstract, and pagination.
+  Links use the item's own `url` field (Quarto's `path` triggers file lookups).
+  Custom templates get `items` and `metadataAttrs()`, not `listing`.
+  Tag chips must call `quartoListingCategory('<%= utils.b64encode(category) %>')`
+  (Quarto 1.11 base64-decodes the argument; plain text throws). Verified on
+  1.11.9; on the old local 1.3 the chips won't filter (the sidebar still does).
+- **Search:** Quarto's built-in site search covers posts/pages (and indexes the
+  Feed page as one page). Per-item pages are a possible later addition.
+- **Ingest PR:** one rolling branch `ingest/auto`; runs commit on top of an open
+  PR instead of resetting it, so unmerged review edits are never lost.
+
+## CI (GitHub Actions)
+
+- All jobs: `ubuntu-24.04`, R from `renv.lock` (`setup-r` with `r-version: renv`,
+  Posit binaries), packages via `setup-renv` (cached on the lockfile hash),
+  `LANG=C.UTF-8`.
+- Quarto is pinned by `QUARTO_VERSION` in `deploy.yml` and `validate.yml`
+  (keep the two in sync; bump deliberately).
+- **ingest.yml:** if an open PR from `ingest/auto` exists, check out that branch
+  and merge `main` into it (a conflict fails the run with an error pointing at
+  the PR); otherwise reset `ingest/auto` to `main`. Run `scripts/ingest.R`;
+  if `new_items > 0`, commit `data/feed.yml` + `data/seen.csv` and either push
+  (open PR; summary posted as a PR comment) or force-push with lease and
+  `gh pr create` (summary as PR body). 0 new items -> no commit. Dry run uploads
+  `_ingest_summary.md` + `_ingest_preview.yml` as an artifact. Every run adds the
+  summary to the job page. Closing the PR unmerged discards its items (they may
+  return while inside the lookback window).
+- Bot PRs (opened with `GITHUB_TOKEN`) don't trigger other workflows, so
+  `validate.yml` doesn't run on them automatically; the owner's pushes to the
+  PR do trigger it, and it can be run by hand. The ingest script validates new
+  items itself, and deploy's pre-render validates the whole feed, so an invalid
+  `feed.yml` never deploys.
+- The branch/PR shell steps were tested locally against a bare git remote with
+  a stubbed `gh` (new PR, append to open PR with review edits + main changes,
+  0 items, merge conflict, closed PR with stale branch).
+
+### One-time GitHub setup
+
+1. Create the repo, push `main`.
+2. Settings > Pages > Source: **GitHub Actions**.
+3. Settings > Actions > General > Workflow permissions: **Read and write**, and
+   tick **Allow GitHub Actions to create and approve pull requests**.
+4. Settings > General: tick **Automatically delete head branches**.
+5. Optional: secret `ENTREZ_KEY` (NCBI API key).
+6. Optional: protect `main` (require PRs; require the Validate check).
+
+## Open TODOs (owner)
+
+- Set `website.site-url` in `_quarto.yml` to the real github.io URL (RSS needs it).
+- Set `author` in `posts/_metadata.yml` and the site title.
+- Local Quarto is the RStudio-bundled 1.3.353 (not on PATH); CI pins 1.11.9.
+  Install 1.11.9 locally so previews match production.
+- R is pinned to 4.3.1 in `renv.lock` (CI uses it). To move to a newer R,
+  upgrade locally, then `renv::snapshot()`.
+- Tune keyword/tag regexes in `config/ingest.yml` after reviewing real runs.

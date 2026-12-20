@@ -1,0 +1,37 @@
+project:
+  type: website
+  # Explicit render list so README.md / CLAUDE.md are not turned into pages.
+  # Files and folders starting with "_" or "." are ignored by Quarto anyway.
+  render:
+    - "*.qmd"
+  # Validates data/feed.yml and writes _feed_listing.yml for feed.qmd.
+  pre-render: scripts/build_feed_listing.R
+
+website:
+  title: "cfblog"                                  # TODO: site name
+  description: "News and notes on cell-free DNA and RNA diagnostics."
+  site-url: "https://USERNAME.github.io/cfblog"    # TODO: real Pages URL (needed for RSS)
+  search: true                                     # built-in Quarto search (posts + pages)
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: blog.qmd
+        text: Blog
+      - href: feed.qmd
+        text: Feed
+      - href: about.qmd
+        text: About
+    right:
+      - icon: rss
+        href: blog.xml
+        aria-label: Blog RSS feed
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+
+execute:
+  freeze: auto

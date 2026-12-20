@@ -1,0 +1,8 @@
+# Curated feed items. One YAML list; the ingest bot only ever APPENDS below.
+#
+# Review workflow: change `status` (pending -> approved | rejected), fix `tags`
+# (from config/ingest.yml vocabulary), and optionally add a one-line `note`.
+# Deleting an item is fine: data/seen.csv stops it from being re-ingested.
+#
+# Fields: id, doi, pmid, title, authors, source, source_type (preprint|journal),
+# via, url, published_date, ingested_date, abstract, tags, status, note

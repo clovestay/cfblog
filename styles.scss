@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+// Bootstrap/Quarto variable overrides go here.
+
+/*-- scss:rules --*/
+// Custom CSS rules go here.
+
+// Feed page (_templates/feed-listing.ejs): minimal functional layout only.
+// Restyle freely; keep the listing-* classes (used by search/filtering).
+.feed-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid $border-color;
+}
+.feed-title { font-size: 1.15rem; margin: 0 0 .25rem; }
+.feed-meta {
+  font-size: .875rem;
+  color: $text-muted;
+  > * + *::before { content: " \00b7  "; }
+}
+.feed-note { margin: .4rem 0 0; }
+.feed-abstract { font-size: .875rem; margin-top: .4rem; }
+.feed-item .listing-categories { margin-top: .4rem; }

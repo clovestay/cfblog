@@ -1,0 +1,120 @@
+# Daily feed ingest -> one rolling PR on branch ingest/auto.
+# If that PR is open, new items are committed on top of it (review edits are
+# kept); otherwise the branch is recreated from main and a new PR is opened.
+
+name: Ingest feed
+
+on:
+  schedule:
+    - cron: "17 12 * * *"  # daily 12:17 UTC (off the hour: less queueing)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: no commit, no PR (preview uploaded as an artifact)"
+        type: boolean
+        default: false
+      days:
+        description: "Lookback days (blank = lookback_days in config/ingest.yml)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+env:
+  BASE: main
+  BRANCH: ingest/auto
+  LANG: C.UTF-8
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  ingest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Check out the rolling ingest branch
+        id: branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pr=$(gh pr list --head "$BRANCH" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            echo "Building on open PR #$pr"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            if ! git merge --no-edit "origin/$BASE"; then
+              echo "::error::$BASE does not merge cleanly into $BRANCH. Resolve the conflict in PR #$pr, then re-run."
+              exit 1
+            fi
+          else
+            echo "No open ingest PR; starting $BRANCH from $BASE"
+            git checkout -B "$BRANCH" "origin/$BASE"
+          fi
+          echo "pr=$pr" >> "$GITHUB_OUTPUT"
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: renv
+          use-public-rspm: true
+
+      - uses: r-lib/actions/setup-renv@v2
+
+      - name: Run ingest
+        id: ingest
+        env:
+          ENTREZ_KEY: ${{ secrets.ENTREZ_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          DAYS: ${{ inputs.days }}
+        run: |
+          args=()
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ -n "$DAYS" ]; then
+            if ! [[ "$DAYS" =~ ^[0-9]+$ ]]; then echo "::error::days must be a whole number"; exit 1; fi
+            args+=("--days=$DAYS")
+          fi
+          Rscript scripts/ingest.R "${args[@]}"
+
+      - name: Add run summary to the job page
+        if: always()
+        run: if [ -f _ingest_summary.md ]; then cat _ingest_summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Upload dry-run preview
+        if: inputs.dry_run
+        uses: actions/upload-artifact@v7
+        with:
+          name: ingest-preview
+          path: |
+            _ingest_summary.md
+            _ingest_preview.yml
+
+      - name: Commit, then open or update the PR
+        if: ${{ !inputs.dry_run && fromJSON(steps.ingest.outputs.new_items || '0') > 0 }}
+        env:
+          PR: ${{ steps.branch.outputs.pr }}
+          NEW_ITEMS: ${{ steps.ingest.outputs.new_items }}
+        run: |
+          git add data/feed.yml data/seen.csv
+          git commit -m "Feed ingest $(date -u +%F): $NEW_ITEMS new item(s)"
+          if [ -n "$PR" ]; then
+            git push origin "$BRANCH"
+            gh pr comment "$PR" --body-file _ingest_summary.md
+          else
+            git push --force-with-lease origin "$BRANCH"
+            {
+              echo "Automated feed ingest. Review the new items in \`data/feed.yml\`, then merge."
+              echo "Later runs add commits to this PR and post their summary as a comment."
+              echo "Closing without merging discards these items (they may return while still in the lookback window)."
+              echo
+              cat _ingest_summary.md
+            } > _pr_body.md
+            gh pr create --base "$BASE" --head "$BRANCH" \
+              --title "Feed ingest: new items to review" --body-file _pr_body.md
+          fi

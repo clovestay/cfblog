@@ -1,0 +1,43 @@
+# Checks for pull requests: unit tests, feed schema, full site render.
+# PRs opened by the ingest bot (GITHUB_TOKEN) don't trigger this, but your own
+# pushes to those PRs do. Run it by hand from the Actions tab on any branch.
+
+name: Validate
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  LANG: C.UTF-8
+  QUARTO_VERSION: "1.11.9"  # keep in sync with deploy.yml
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: renv
+          use-public-rspm: true
+
+      - uses: r-lib/actions/setup-renv@v2
+
+      - name: Unit tests
+        run: Rscript -e 'testthat::test_dir("tests/testthat", stop_on_failure = TRUE)'
+
+      - name: Validate data/feed.yml
+        run: Rscript scripts/validate_feed.R
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: ${{ env.QUARTO_VERSION }}
+
+      - name: Render site
+        run: quarto render

@@ -1,0 +1,23 @@
+---
+title: "cfblog"
+subtitle: "Cell-free DNA and RNA diagnostics: news, papers, and commentary"
+listing:
+  id: recent-posts
+  contents: posts
+  sort: "date desc"
+  type: default
+  max-items: 3
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+Placeholder intro. Liquid biopsy, ctDNA, cfRNA, NIPT, donor-derived cfDNA,
+microbial cfDNA, fragmentomics, methylation.
+
+## Recent posts
+
+:::{#recent-posts}
+:::
+
+[All posts →](blog.qmd) · [Curated feed →](feed.qmd)

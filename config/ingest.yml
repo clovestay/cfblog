@@ -1,0 +1,76 @@
+# Ingestion settings for scripts/ingest.R.
+# Regexes are ICU (stringr), matched case-insensitively against title + abstract.
+# Use single quotes so backslashes stay literal.
+
+lookback_days: 7          # overlap is harmless: the seen ledger drops repeats
+max_authors: 6            # authors shown before "et al."
+
+preprints:
+  first_version_only: true   # skip revised versions (v2+) of older preprints
+  # bioRxiv/medRxiv "details" API categories (underscored subject names)
+  servers:
+    biorxiv:
+      - genomics
+      - bioinformatics
+      - cancer_biology
+    medrxiv:
+      - oncology
+      - genetic_and_genomic_medicine
+      - obstetrics_and_gynecology
+      - infectious_diseases
+
+pubmed:
+  retmax: 1000
+  query: >-
+    ("cell-free DNA"[tiab] OR cfDNA[tiab] OR "circulating tumor DNA"[tiab]
+    OR ctDNA[tiab] OR "cell-free RNA"[tiab] OR cfRNA[tiab]
+    OR "liquid biopsy"[tiab] OR "liquid biopsies"[tiab]
+    OR "cell-free fetal DNA"[tiab] OR "circulating cell-free"[tiab]
+    OR "noninvasive prenatal"[tiab] OR "non-invasive prenatal"[tiab] OR NIPT[tiab]
+    OR "donor-derived cell-free"[tiab] OR fragmentomic*[tiab])
+
+# An item is kept if ANY of these match (applied to every source).
+keywords:
+  - 'cell[- ]?free (DNA|RNA|nucleic|fetal|tumou?r|mitochondrial|methyl)'
+  - '\bcf(f|mt|Me)?(DNA|RNA|NAs?)\b'
+  - 'circulating (tumou?r|cell[- ]?free|free) (DNA|RNA|nucleic)'
+  - '\bct(DNA|RNA)\b'
+  - 'liquid biops'
+  - '\bNIP[TS]\b|non-?invasive prenatal'
+  - 'donor[- ]derived (cell[- ]?free )?DNA|\bdd-?cfDNA\b'
+  - 'microbial cell[- ]?free|\bmcfDNA\b|plasma (metagenomic|microbial)'
+  - 'fragmentom'
+  - 'cfMeDIP|plasma methylom'
+
+tags:
+  vocabulary:
+    - cancer/MRD
+    - prenatal
+    - transplant
+    - infectious disease
+    - cfRNA
+    - fragmentomics/methylation
+    - methods/technology
+    - other
+  fallback: other
+  # Every rule that matches adds its tag (items can have several).
+  # Rules match title + abstract unless `field: title` is set.
+  rules:
+    - tag: cancer/MRD
+      pattern: '\bct(DNA|RNA)\b|circulating tumou?r|residual disease|\bMRD\b|cancer|tumou?r|oncolog|carcinoma|lymphoma|leuk(a)?emia|melanoma|sarcoma|metasta|neoplas'
+    - tag: prenatal
+      pattern: 'prenatal|\bNIP[TS]\b|\bcffDNA\b|fetal|foetal|pregnan|maternal plasma|aneuploid|trisomy|pre-?eclampsia|placenta'
+    - tag: transplant
+      pattern: 'transplant|allograft|donor[- ]derived|\bdd-?cfDNA\b|graft (rejection|injury)'
+    - tag: infectious disease
+      pattern: 'infect|sepsis|septic|pathogen|microbial cell[- ]?free|\bmcfDNA\b|metagenomic|bacter|\bvir(al|us)|fung(al|i)|tuberculosis|\bHIV\b|SARS-CoV|COVID'
+    - tag: cfRNA
+      pattern: 'cell[- ]?free RNA|\bcfRNA\b|circulating (cell[- ]?free )?RNA|\bctRNA\b|plasma RNA|extracellular RNA|\bexRNA\b'
+    - tag: fragmentomics/methylation
+      pattern: 'fragmentom|fragment (size|length)|end[- ]motif|nucleosom|methylat|methylom|cfMeDIP|5hmC'
+    - tag: methods/technology
+      field: title
+      pattern: 'we (develop|present|introduce)|novel (assay|method|approach)|\bassay\b|algorithm|machine learning|deep learning|benchmark|library prep|error[- ]correct|unique molecular identifier|\bUMI\b|digital PCR|\bddPCR\b|limit of detection|analytical (validation|performance)'
+
+triage:
+  method: rules   # rules | llm  (llm is a stub; see R/triage.R)

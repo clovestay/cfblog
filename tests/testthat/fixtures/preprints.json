@@ -1,0 +1,7 @@
+{
+  "messages": [{"status": "ok", "category": "genomics", "interval": "2026-12-15:2026-12-18", "cursor": 0, "count": 2, "total": "2"}],
+  "collection": [
+    {"title": "Cell-free DNA methylation &amp; <i>tissue</i> of origin", "authors": "Alpha, A. B.; Beta, C.; Gamma, D.; Delta, E.; Eps, F.; Zeta, G.; Eta, H.", "doi": "10.1101/2026.12.15.000001", "date": "2026-12-16", "version": "1", "type": "new results", "category": "genomics", "abstract": "Synthetic abstract.", "server": "bioRxiv"},
+    {"title": "A revised preprint", "authors": "Theta, I.", "doi": "10.1101/2026.01.01.000002", "date": "2026-12-17", "version": "3", "type": "new results", "category": "genomics", "abstract": "Synthetic abstract two.", "server": "bioRxiv"}
+  ]
+}

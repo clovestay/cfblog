@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation>
+      <PMID Version="1">40000001</PMID>
+      <Article>
+        <Journal><Title>Journal of Synthetic Tests</Title><ISOAbbreviation>J Synth Tests</ISOAbbreviation></Journal>
+        <ArticleTitle>Plasma <i>cfDNA</i> fragmentomics for early detection</ArticleTitle>
+        <ELocationID EIdType="doi">10.9999/ELOC.1</ELocationID>
+        <Abstract>
+          <AbstractText Label="BACKGROUND">Synthetic background sentence.</AbstractText>
+          <AbstractText Label="RESULTS">Synthetic results sentence.</AbstractText>
+        </Abstract>
+        <AuthorList>
+          <Author><LastName>Alpha</LastName><Initials>AB</Initials></Author>
+          <Author><LastName>Beta</LastName><Initials>C</Initials></Author>
+          <Author><CollectiveName>Test Consortium</CollectiveName></Author>
+        </AuthorList>
+        <PublicationTypeList><PublicationType>Journal Article</PublicationType></PublicationTypeList>
+        <ArticleDate DateType="Electronic"><Year>2026</Year><Month>12</Month><Day>17</Day></ArticleDate>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <History><PubMedPubDate PubStatus="pubmed"><Year>2026</Year><Month>12</Month><Day>18</Day></PubMedPubDate></History>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">40000001</ArticleId>
+        <ArticleId IdType="doi">10.9999/SYNTH.1</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation>
+      <PMID Version="1">40000002</PMID>
+      <Article>
+        <Journal><Title>medRxiv : the preprint server for health sciences</Title><ISOAbbreviation>medRxiv</ISOAbbreviation></Journal>
+        <ArticleTitle>[Translated title about NIPT].</ArticleTitle>
+        <AuthorList><Author><LastName>Gamma</LastName><Initials>D</Initials></Author></AuthorList>
+        <PublicationTypeList><PublicationType>Preprint</PublicationType></PublicationTypeList>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <History><PubMedPubDate PubStatus="pubmed"><Year>2026</Year><Month>Dec</Month><Day>5</Day></PubMedPubDate></History>
+      <ArticleIdList><ArticleId IdType="pubmed">40000002</ArticleId></ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+</PubmedArticleSet>

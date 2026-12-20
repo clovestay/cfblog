@@ -1,0 +1,14 @@
+---
+title: "Welcome"
+description: "What this site covers and how the curated feed works."
+date: "2026-12-19"
+categories: [meta]
+---
+
+Sample post. Replace with your own writing.
+
+This site has two parts:
+
+- **Blog** posts like this one, with categories and an RSS feed.
+- **Feed**: a daily, hand-reviewed list of new preprints and papers on
+  cell-free DNA and RNA diagnostics.
