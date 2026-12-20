@@ -1,14 +1,15 @@
 ---
-title: "Welcome"
-description: "What this site covers and how the curated feed works."
+title: "Enter the cfverse"
+description: "I'm a Stanford PhD candidate in computational immunology, using this site to keep up to date on developments in liquid biopsy while providing my own takes on interesting articles."
 date: "2026-12-19"
 categories: [meta]
 ---
 
-Sample post. Replace with your own writing.
+Welcome! If you're interested in keeping up with the latest developments in liquid biopsy and cell-free nucleic acid technologies, you've made it.
 
-This site has two parts:
+My name is **Clove Taylor**, a PhD candidate in computational immunology at Stanford. I built this site to serve as:
+- An automatic feed of new articles in the field (which are manually approved),
+- A hand-picked feed of featured articles with my takeaways,
+- Periodic posts summarizing recent developments in the field and coverage of liquid biopsy outside of the literature.
 
-- **Blog** posts like this one, with categories and an RSS feed.
-- **Feed**: a daily, hand-reviewed list of new preprints and papers on
-  cell-free DNA and RNA diagnostics.
+Use this site to stay up to date easily!
