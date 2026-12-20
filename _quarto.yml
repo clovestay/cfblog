@@ -4,16 +4,17 @@ project:
   # Files and folders starting with "_" or "." are ignored by Quarto anyway.
   render:
     - "*.qmd"
-  # Validates data/feed.yml and writes _feed_listing.yml for feed.qmd.
+  # Validates data/feed.yml; writes feed-listing.yml + featured-listing.yml.
   pre-render: scripts/build_feed_listing.R
 
 website:
   title: "cfblog"                                  # TODO: site name
   description: "News and notes on cell-free DNA and RNA diagnostics."
-  site-url: "https://USERNAME.github.io/cfblog"    # TODO: real Pages URL (needed for RSS)
+  site-url: "https://clovestay.github.io/cfblog"
   search: true                                     # built-in Quarto search (posts + pages)
   navbar:
-    left:
+    # Site title on the left, all navigation right-aligned.
+    right:
       - href: index.qmd
         text: Home
       - href: blog.qmd
@@ -22,7 +23,6 @@ website:
         text: Feed
       - href: about.qmd
         text: About
-    right:
       - icon: rss
         href: blog.xml
         aria-label: Blog RSS feed

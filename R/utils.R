@@ -10,7 +10,8 @@ USER_AGENT <- "cfblog-feed-ingest (R httr2)"
 # Canonical field order for items in data/feed.yml.
 FEED_FIELDS <- c(
   "id", "doi", "pmid", "title", "authors", "source", "source_type", "via",
-  "url", "published_date", "ingested_date", "abstract", "tags", "status", "note"
+  "url", "published_date", "ingested_date", "abstract", "tags", "status", "note",
+  "featured"  # owner sets a YYYY-MM-DD date to feature an approved item on the home page
 )
 SCALAR_FIELDS <- setdiff(FEED_FIELDS, "tags")
 
@@ -23,7 +24,7 @@ today_utc <- function() {
 }
 
 # Fields a fetcher must return; finalize_items() derives the rest.
-FETCH_FIELDS <- setdiff(FEED_FIELDS, c("id", "ingested_date", "tags", "status", "note"))
+FETCH_FIELDS <- setdiff(FEED_FIELDS, c("id", "ingested_date", "tags", "status", "note", "featured"))
 
 empty_fetched <- function() {
   tibble::as_tibble(purrr::map(rlang::set_names(FETCH_FIELDS), \(f) character()))

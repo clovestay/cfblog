@@ -1,6 +1,6 @@
-# Build the Quarto listing data for the Feed page from approved items.
+# Build the Quarto listing data (Feed page + home page) from approved items.
 
-# One item -> listing entry (fields used by _templates/feed-listing.ejs).
+# One item -> listing entry (fields used by the _templates/*.ejs files).
 listing_entry <- function(item) {
   entry <- list(
     title = item$title,
@@ -11,6 +11,7 @@ listing_entry <- function(item) {
     authors = item$authors,
     note = item$note,
     abstract = item$abstract,
+    featured = item$featured,
     pubmed = if (!is.na(item$pmid)) paste0("https://pubmed.ncbi.nlm.nih.gov/", item$pmid, "/")
   )
   purrr::discard(entry, \(v) is.null(v) || (length(v) == 1 && is.na(v)))
@@ -21,6 +22,15 @@ approved_items <- function(items) {
   items |>
     dplyr::filter(status == "approved") |>
     dplyr::arrange(dplyr::desc(published_date), title)
+}
+
+# The home page's featured article: the approved item with the latest
+# `featured` date (0 or 1 rows).
+featured_item <- function(items) {
+  items |>
+    dplyr::filter(status == "approved", !is.na(featured)) |>
+    dplyr::arrange(dplyr::desc(featured), dplyr::desc(published_date)) |>
+    utils::head(1)
 }
 
 # Write the listing YAML ("[]" when empty: Quarto needs an array).

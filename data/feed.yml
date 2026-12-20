@@ -2,10 +2,12 @@
 #
 # Review workflow: change `status` (pending -> approved | rejected), fix `tags`
 # (from config/ingest.yml vocabulary), and optionally add a one-line `note`.
+# To feature an approved item on the home page, add `featured: "YYYY-MM-DD"`
+# (the date you featured it); the item with the latest date is shown.
 # Deleting an item is fine: data/seen.csv stops it from being re-ingested.
 #
 # Fields: id, doi, pmid, title, authors, source, source_type (preprint|journal),
-# via, url, published_date, ingested_date, abstract, tags, status, note
+# via, url, published_date, ingested_date, abstract, tags, status, note, featured
 
 # --- ingested 2026-12-20: 101 item(s) ---
 - id: "doi:10.7759/cureus.119957"

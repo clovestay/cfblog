@@ -1,0 +1,25 @@
+```{=html}
+<div class="list home-featured-list">
+<% if (items.length === 0) { %><p class="home-empty">No featured article yet.</p><% } %>
+<% for (const item of items) { %>
+<article class="home-featured-item" <%= metadataAttrs(item) %>>
+<h3 class="no-anchor home-featured-title listing-title"><a href="<%= item.url %>"><%= item.title %></a></h3>
+<div class="feed-meta">
+<span class="listing-source"><%= item.source %></span>
+<span class="listing-date"><%= item.date %></span>
+<% if (item.authors) { %><span class="listing-authors"><%= item.authors %></span><% } %>
+<% if (item.pubmed) { %><a class="feed-pubmed" href="<%= item.pubmed %>">PubMed</a><% } %>
+</div>
+<% if (item.note) { %><p class="home-featured-note listing-note"><%= item.note %></p><% } %>
+<% if (item.categories) { %>
+<div class="home-tags">
+<% for (const category of item.categories) { %><a class="home-tag" href="feed.html#category=<%= encodeURIComponent(category) %>"><%= category %></a><% } %>
+</div>
+<% } %>
+<% if (item.abstract) { %>
+<details class="feed-abstract"><summary>Abstract</summary><div class="listing-abstract"><%= item.abstract %></div></details>
+<% } %>
+</article>
+<% } %>
+</div>
+```

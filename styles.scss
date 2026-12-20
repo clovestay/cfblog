@@ -1,6 +1,11 @@
 /*-- scss:defaults --*/
 // Bootstrap/Quarto variable overrides go here.
 
+// Home page column (header contents + body share it). Below this width the
+// column is fluid with $home-gutter on each side.
+$home-column-width: 46rem !default;
+$home-gutter: 1rem !default;
+
 /*-- scss:rules --*/
 // Custom CSS rules go here.
 
@@ -19,3 +24,36 @@
 .feed-note { margin: .4rem 0 0; }
 .feed-abstract { font-size: .875rem; margin-top: .4rem; }
 .feed-item .listing-categories { margin-top: .4rem; }
+
+// Home page (index.qmd, body class "home"): one centered column.
+// Minimal structural rules only; restyle freely.
+body.home .navbar > .navbar-container,
+.home-column {
+  max-width: $home-column-width + 2 * $home-gutter;
+  margin-inline: auto;
+  padding-inline: $home-gutter;
+}
+.home-column { padding-block: 2rem 3rem; }
+.home-section + .home-section {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid $border-color;
+}
+.home-section h2 {  // section labels ("Latest summary", ...)
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: $text-muted;
+  margin: 0 0 1rem;
+  border: 0;
+}
+.home-post-title { font-size: 1.6rem; margin: .25rem 0 .5rem; }
+.home-featured-title { font-size: 1.3rem; margin: 0 0 .35rem; }
+.home-meta { font-size: .875rem; color: $text-muted; margin: 0; }
+.home-featured-note { margin: .5rem 0 0; }
+.home-feed-item { padding: .75rem 0; border-bottom: 1px solid $border-color; }
+.home-feed-title { font-size: 1.05rem; margin: 0 0 .2rem; }
+.home-tags { margin-top: .4rem; font-size: .8rem; }
+.home-tag { margin-right: .75rem; }
+.home-more { display: inline-block; margin-top: .75rem; }
+.home-empty { color: $text-muted; font-style: italic; }

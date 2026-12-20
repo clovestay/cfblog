@@ -13,6 +13,8 @@ with scaffolding, the ingestion pipeline, and CI.
 
 Work in phases and pause for review after each one.
 
+Live site: https://clovestay.github.io/cfblog/ (repo `clovestay/cfblog`).
+
 ## Stack (fixed)
 
 - Quarto website (blog listing with categories and RSS)
@@ -43,14 +45,15 @@ Work in phases and pause for review after each one.
 
 ```
 _quarto.yml              site config; render "*.qmd"; pre-render builds feed listing
-index.qmd                home: intro + 3 most recent posts
+index.qmd                home: one column; latest post, featured article, 5 newest feed items
 blog.qmd                 blog listing; categories; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
 about.qmd
-styles.scss              theme overrides (owner's); minimal .feed-* layout rules
+styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules
 posts/_metadata.yml      post defaults (author, freeze: true)
 posts/YYYY-MM-DD-slug/index.qmd
 _templates/feed-listing.ejs  Feed item template (keep listing-* classes: search uses them)
+_templates/home-*.ejs    home page slots: home-post, home-featured, home-feed
 config/ingest.yml        sources, PubMed query, lookback, keyword regexes, tag rules
 data/feed.yml            canonical feed items (bot appends; owner edits)
 data/seen.csv            append-only ledger: id, doi, title_key, first_seen
@@ -63,12 +66,12 @@ R/
   triage.R               rule tagging + triage_llm() hook (stub)
   store.R                read/append feed.yml, ledger
   validate.R             schema checks (field typos, status, tags, dates, ids)
-  listing.R              approved items -> feed-listing.yml
+  listing.R              approved items -> feed-listing.yml; featured_item()
   summary.R              run summary Markdown (PR body)
 scripts/
   ingest.R               CLI: fetch -> filter -> dedupe -> triage -> append
   validate_feed.R        CLI: validate data/feed.yml (non-zero exit on problems)
-  build_feed_listing.R   Quarto pre-render: validate + write feed-listing.yml
+  build_feed_listing.R   Quarto pre-render: validate + write feed-listing.yml, featured-listing.yml
 tests/testthat/          unit tests + synthetic fixtures (no network)
 _dependencies.R          packages renv should track that no script uses via pkg::
 renv.lock, renv/, .Rprofile
@@ -78,8 +81,8 @@ renv.lock, renv/, .Rprofile
   validate.yml           pull_request + manual: tests, validate feed, render
 ```
 
-Generated, gitignored: `feed-listing.yml` (must NOT start with `_`: Quarto
-skips underscore files as listing contents), `_ingest_summary.md`,
+Generated, gitignored: `feed-listing.yml`, `featured-listing.yml` (must NOT
+start with `_`: Quarto skips underscore files as listing contents), `_ingest_summary.md`,
 `_ingest_preview.yml`, `_site/`.
 
 ## Run locally
@@ -123,6 +126,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
     - cancer/MRD
   status: pending                          # pending | approved | rejected
   note: ~                                  # owner's optional one-liner
+  featured: ~                              # owner: "YYYY-MM-DD" to feature on the home page
 ```
 
 ## Pipeline behavior
@@ -158,7 +162,17 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   Custom templates get `items` and `metadataAttrs()`, not `listing`.
   Tag chips must call `quartoListingCategory('<%= utils.b64encode(category) %>')`
   (Quarto 1.11 base64-decodes the argument; plain text throws). Verified on
-  1.11.9; on the old local 1.3 the chips won't filter (the sidebar still does).
+  1.11.9 (Quarto < 1.4 doesn't decode, so chips wouldn't filter there).
+- **Home page:** `page-layout: custom` + `body-classes: home`; `.home-column`
+  and (on the home page only) the navbar contents share `$home-column-width`
+  in `styles.scss`. Nav links are all under `navbar: right`. Three listings:
+  latest post (`contents: posts`, `max-items: 1`), featured article
+  (`featured-listing.yml`: approved item with the latest `featured` date;
+  validation requires featured items to be approved), and the 5 newest approved
+  items (`feed-listing.yml`, `max-items: 5`; may repeat the featured item).
+  Home tag links go to `feed.html#category=<encodeURIComponent(tag)>`, which
+  the Feed page applies on load. Don't put classes on `##` headings inside
+  these divs: Pandoc moves them onto the enclosing section.
 - **Search:** Quarto's built-in site search covers posts/pages (and indexes the
   Feed page as one page). Per-item pages are a possible later addition.
 - **Ingest PR:** one rolling branch `ingest/auto`; runs commit on top of an open
@@ -201,10 +215,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 
 ## Open TODOs (owner)
 
-- Set `website.site-url` in `_quarto.yml` to the real github.io URL (RSS needs it).
 - Set `author` in `posts/_metadata.yml` and the site title.
-- Local Quarto is the RStudio-bundled 1.3.353 (not on PATH); CI pins 1.11.9.
-  Install 1.11.9 locally so previews match production.
+- Quarto 1.11.9 is installed locally (on PATH) and pinned in CI; upgrade both together.
 - R is pinned to 4.3.1 in `renv.lock` (CI uses it). To move to a newer R,
   upgrade locally, then `renv::snapshot()`.
 - Tune keyword/tag regexes in `config/ingest.yml` after reviewing real runs.

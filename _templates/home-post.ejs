@@ -1,0 +1,13 @@
+```{=html}
+<div class="list home-post-list">
+<% if (items.length === 0) { %><p class="home-empty">No posts yet.</p><% } %>
+<% for (const item of items) { %>
+<article class="home-post" <%= metadataAttrs(item) %>>
+<p class="home-meta"><span class="listing-date"><%= item.date %></span></p>
+<h3 class="no-anchor home-post-title listing-title"><a href="<%- item.path %>"><%= item.title %></a></h3>
+<% if (item.description) { %><p class="home-post-summary listing-description"><%= item.description %></p><% } %>
+<a class="home-more" href="<%- item.path %>">Read the full post &rarr;</a>
+</article>
+<% } %>
+</div>
+```

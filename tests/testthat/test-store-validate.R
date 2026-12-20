@@ -78,3 +78,33 @@ test_that("listing includes only approved items, newest first", {
   write_feed_listing(approved_items(items[0, ]), out)
   expect_equal(read_utf8(out), "[]")
 })
+
+test_that("featured must be a date on an approved item", {
+  items <- sample_items()
+  items$featured[1] <- "2026-12-20"
+  problems <- validate_items(items, VOCAB)$problem
+  expect_true(any(grepl("featured item must be approved", problems)))
+
+  items$status[1] <- "approved"
+  expect_equal(nrow(validate_items(items, VOCAB)), 0)
+  items$featured[1] <- "this week"
+  expect_true(any(grepl("featured not YYYY-MM-DD", validate_items(items, VOCAB)$problem)))
+})
+
+test_that("featured_item picks the latest featured date among approved items", {
+  items <- sample_items()
+  items$status <- "approved"
+  expect_equal(nrow(featured_item(items)), 0)
+
+  items$featured <- c("2026-12-13", "2026-12-20")
+  expect_equal(featured_item(items)$id, items$id[2])
+
+  items$status[2] <- "rejected"
+  expect_equal(featured_item(items)$id, items$id[1])
+})
+
+test_that("existing items without a featured field read as NA", {
+  path <- withr::local_tempfile(fileext = ".yml")
+  writeLines(c("- id: \"doi:10.1/old\"", "  title: \"Old\"", "  status: approved"), path)
+  expect_true(is.na(read_feed(path)$featured))
+})

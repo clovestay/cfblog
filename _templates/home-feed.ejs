@@ -1,0 +1,19 @@
+```{=html}
+<div class="list home-feed-list">
+<% if (items.length === 0) { %><p class="home-empty">No feed items yet.</p><% } %>
+<% for (const item of items) { %>
+<article class="home-feed-item" <%= metadataAttrs(item) %>>
+<h3 class="no-anchor home-feed-title listing-title"><a href="<%= item.url %>"><%= item.title %></a></h3>
+<div class="feed-meta">
+<span class="listing-source"><%= item.source %></span>
+<span class="listing-date"><%= item.date %></span>
+</div>
+<% if (item.categories) { %>
+<div class="home-tags">
+<% for (const category of item.categories) { %><a class="home-tag" href="feed.html#category=<%= encodeURIComponent(category) %>"><%= category %></a><% } %>
+</div>
+<% } %>
+</article>
+<% } %>
+</div>
+```

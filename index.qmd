@@ -1,23 +1,62 @@
 ---
-title: "cfblog"
-subtitle: "Cell-free DNA and RNA diagnostics: news, papers, and commentary"
+pagetitle: "cfblog"
+# Single centered column (see .home rules in styles.scss); no Quarto page grid.
+page-layout: custom
+body-classes: home
 listing:
-  id: recent-posts
-  contents: posts
-  sort: "date desc"
-  type: default
-  max-items: 3
-  categories: false
-  sort-ui: false
-  filter-ui: false
+  # 1. Most recent blog post (the handwritten summary).
+  - id: latest-post
+    contents: posts
+    sort: "date desc"
+    max-items: 1
+    template: _templates/home-post.ejs
+    date-format: "MMMM D, YYYY"
+    categories: false
+    sort-ui: false
+    filter-ui: false
+  # 2. Featured article: approved feed item with the latest `featured` date.
+  - id: featured-article
+    contents: featured-listing.yml
+    template: _templates/home-featured.ejs
+    date-format: "MMM D, YYYY"
+    categories: false
+    sort-ui: false
+    filter-ui: false
+  # 3. Five most recent approved feed items.
+  - id: recent-feed
+    contents: feed-listing.yml
+    sort: "date desc"
+    max-items: 5
+    template: _templates/home-feed.ejs
+    date-format: "MMM D, YYYY"
+    categories: false
+    sort-ui: false
+    filter-ui: false
 ---
 
-Placeholder intro. Liquid biopsy, ctDNA, cfRNA, NIPT, donor-derived cfDNA,
-microbial cfDNA, fragmentomics, methylation.
+::: {.home-column}
 
-## Recent posts
+::: {.home-section .home-section-post}
+## Latest summary
 
-:::{#recent-posts}
+::: {#latest-post}
+:::
 :::
 
-[All posts →](blog.qmd) · [Curated feed →](feed.qmd)
+::: {.home-section .home-section-featured}
+## Featured this week
+
+::: {#featured-article}
+:::
+:::
+
+::: {.home-section .home-section-feed}
+## Latest from the feed
+
+::: {#recent-feed}
+:::
+
+[All feed items &rarr;](feed.qmd){.home-more}
+:::
+
+:::
