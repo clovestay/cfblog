@@ -1,4 +1,17 @@
 ```{=html}
+<%
+// Tag filter row (keep in sync with post-listing.ejs). quarto-listing.js wires
+// up any ".quarto-listing-category .category" with a base64 data-category.
+const tagCounts = {};
+for (const item of items) for (const tag of (item.categories || [])) tagCounts[tag] = (tagCounts[tag] || 0) + 1;
+const tags = Object.keys(tagCounts).sort();
+%>
+<% if (tags.length > 0) { %>
+<div class="quarto-listing-category listing-tag-bar">
+<div class="category active" data-category="">All (<%= items.length %>)</div>
+<% for (const tag of tags) { %><div class="category" data-category="<%= utils.b64encode(tag) %>"><%= tag %> (<%= tagCounts[tag] %>)</div><% } %>
+</div>
+<% } %>
 <div class="list quarto-listing-feed">
 <% for (const item of items) { %>
 <article class="feed-item" <%= metadataAttrs(item) %>>

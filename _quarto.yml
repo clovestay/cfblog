@@ -31,6 +31,8 @@ website:
 
 format:
   html:
+    # Every page uses one centered column (styles.scss); no Quarto page grid.
+    page-layout: custom
     theme:
       - cosmo
       - styles.scss

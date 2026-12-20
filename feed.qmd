@@ -13,5 +13,4 @@ listing:
   sort-ui: false
   categories: true
   page-size: 50
-page-layout: full
 ---

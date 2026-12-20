@@ -46,7 +46,7 @@ Live site: https://clovestay.github.io/cfblog/ (repo `clovestay/cfblog`).
 ```
 _quarto.yml              site config; render "*.qmd"; pre-render builds feed listing
 index.qmd                home: one column; latest post, 3 latest featured, 5 newest feed items
-blog.qmd                 blog listing; categories; feed: true -> blog.xml
+blog.qmd                 blog listing (custom template); tag filter; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
 featured.qmd             Featured page: all featured items (same template, featured order)
 about.qmd
@@ -55,6 +55,7 @@ images/                  site-wide images (owner's)
 posts/_metadata.yml      post defaults (author, freeze: true)
 posts/YYYY-MM-DD-slug/index.qmd
 _templates/feed-listing.ejs  Feed item template (keep listing-* classes: search uses them)
+_templates/post-listing.ejs  Blog page item template
 _templates/home-*.ejs    home page slots: home-post, home-featured, home-feed
 config/ingest.yml        sources, PubMed query, lookback, keyword regexes, tag rules
 data/feed.yml            canonical feed items (bot appends; owner edits)
@@ -166,9 +167,18 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   Tag chips must call `quartoListingCategory('<%= utils.b64encode(category) %>')`
   (Quarto 1.11 base64-decodes the argument; plain text throws). Verified on
   1.11.9 (Quarto < 1.4 doesn't decode, so chips wouldn't filter there).
-- **Home page:** `page-layout: custom` + `body-classes: home`; `.home-column`
-  and (on the home page only) the navbar contents share `$home-column-width`
-  in `styles.scss`. Nav links are all under `navbar: right`. Three listings:
+- **Layout:** every page is one centered column. `_quarto.yml` sets
+  `page-layout: custom` for all pages (no Quarto grid; don't set
+  `page-layout: full` on a page). In `styles.scss`, the navbar contents,
+  `#quarto-content`, and the post title banner's inner `.quarto-title` /
+  `.quarto-title-meta` share `$page-column-width` + `$page-gutter` (banner
+  background stays full width). Custom layout has no margin column, so Quarto
+  drops its category sidebar: `feed-listing.ejs` and `post-listing.ejs` draw a
+  `.quarto-listing-category.listing-tag-bar` row from `items` (counts computed
+  in the template; `data-category` = `utils.b64encode(tag)`, All = `""`), which
+  quarto-listing.js wires up on load. Keep `categories: true` on those listings.
+  No margin content (`.column-margin`, margin TOC) in this layout.
+- **Home page:** `body-classes: home`. Nav links are all under `navbar: right`. Three listings:
   latest post (`contents: posts`, `max-items: 1`), the 3 most recently
   featured items (`featured-listing.yml`, `max-items: 3`, `sort: false`), and
   the 5 newest approved items (`feed-listing.yml`, `max-items: 5`; may repeat

@@ -1,10 +1,10 @@
 /*-- scss:defaults --*/
 // Bootstrap/Quarto variable overrides go here.
 
-// Home page column (header contents + body share it). Below this width the
-// column is fluid with $home-gutter on each side.
-$home-column-width: 46rem !default;
-$home-gutter: 1rem !default;
+// Site column: every page (header contents + body) shares it. Below this
+// width the column is fluid with $page-gutter on each side.
+$page-column-width: 46rem !default;
+$page-gutter: 1rem !default;
 
 /*-- scss:rules --*/
 // Custom CSS rules go here.
@@ -25,15 +25,32 @@ $home-gutter: 1rem !default;
 .feed-abstract { font-size: .875rem; margin-top: .4rem; }
 .feed-item .listing-categories { margin-top: .4rem; }
 
-// Home page (index.qmd, body class "home"): one centered column.
-// Minimal structural rules only; restyle freely.
-body.home .navbar > .navbar-container,
-.home-column {
-  max-width: $home-column-width + 2 * $home-gutter;
+// One centered column on every page (page-layout: custom in _quarto.yml).
+// Post title banners keep a full-width background; their contents align.
+.navbar > .navbar-container,
+#quarto-content,
+.quarto-title-banner > .quarto-title,
+#title-block-header > .quarto-title-meta {
+  max-width: $page-column-width + 2 * $page-gutter;
   margin-inline: auto;
-  padding-inline: $home-gutter;
+  padding-inline: $page-gutter;
 }
-.home-column { padding-block: 2rem 3rem; }
+#quarto-content { padding-block: 2rem 3rem; }
+
+// Tag filter row above listings (drawn by the listing templates; Quarto's
+// own category sidebar needs a margin column, which this layout doesn't have).
+.listing-tag-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .9rem;
+  margin: 0 0 1rem;
+  font-size: .85rem;
+  .category { cursor: pointer; color: $text-muted; }
+  .category.active { color: $body-color; font-weight: 600; }
+}
+
+// Home page (index.qmd, body class "home").
+// Minimal structural rules only; restyle freely.
 .home-section + .home-section {
   margin-top: 1.5rem;
   padding-top: 2rem;
@@ -70,6 +87,12 @@ body.home .navbar > .navbar-container,
 .home-tag { margin-right: .75rem; }
 .home-more { display: inline-block; margin-top: .75rem; }
 .home-empty { color: $text-muted; font-style: italic; }
+
+// Blog listing (_templates/post-listing.ejs).
+.post-item { padding: 1rem 0; border-bottom: 1px solid $border-color; }
+.post-item-title { font-size: 1.25rem; margin: .2rem 0 .35rem; }
+.post-item-description { margin: 0; }
+.post-item .listing-categories { margin-top: .4rem; }
 
 .home-section-hero {
   margin-top: 1.5rem;

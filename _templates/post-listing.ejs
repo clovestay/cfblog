@@ -1,0 +1,29 @@
+```{=html}
+<%
+// Tag filter row (keep in sync with feed-listing.ejs).
+const tagCounts = {};
+for (const item of items) for (const tag of (item.categories || [])) tagCounts[tag] = (tagCounts[tag] || 0) + 1;
+const tags = Object.keys(tagCounts).sort();
+%>
+<% if (tags.length > 0) { %>
+<div class="quarto-listing-category listing-tag-bar">
+<div class="category active" data-category="">All (<%= items.length %>)</div>
+<% for (const tag of tags) { %><div class="category" data-category="<%= utils.b64encode(tag) %>"><%= tag %> (<%= tagCounts[tag] %>)</div><% } %>
+</div>
+<% } %>
+<div class="list quarto-listing-posts">
+<% if (items.length === 0) { %><p class="home-empty">No posts yet.</p><% } %>
+<% for (const item of items) { %>
+<article class="post-item" <%= metadataAttrs(item) %>>
+<p class="home-meta"><span class="listing-date"><%= item.date %></span></p>
+<h3 class="no-anchor post-item-title listing-title"><a href="<%- item.path %>"><%= item.title %></a></h3>
+<% if (item.description) { %><p class="post-item-description listing-description"><%= item.description %></p><% } %>
+<% if (item.categories) { %>
+<div class="listing-categories">
+<% for (const category of item.categories) { %><div class="listing-category" onclick="window.quartoListingCategory('<%= utils.b64encode(category) %>'); return false;"><%= category %></div><% } %>
+</div>
+<% } %>
+</article>
+<% } %>
+</div>
+```
