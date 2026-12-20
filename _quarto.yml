@@ -10,7 +10,7 @@ project:
 website:
   title: "cfblog"                                  # TODO: site name
   description: "News and notes on cell-free DNA and RNA diagnostics."
-  site-url: "https://clovestay.github.io/cfblog"
+  site-url: "https://haystack.blog"
   search: true                                     # built-in Quarto search (posts + pages)
   navbar:
     # Site title on the left, all navigation right-aligned.

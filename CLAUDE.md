@@ -13,7 +13,11 @@ with scaffolding, the ingestion pipeline, and CI.
 
 Work in phases and pause for review after each one.
 
-Live site: https://clovestay.github.io/cfblog/ (repo `clovestay/cfblog`).
+Live site: https://haystack.blog/ (repo `clovestay/cfblog`; custom domain set in
+the repo's Pages settings, DNS at GoDaddy: 4 GitHub A + 4 AAAA records on `@`,
+`www` CNAME -> clovestay.github.io, HTTPS enforced). The old
+clovestay.github.io/cfblog/ URLs redirect there. No CNAME file is needed
+(Pages deploys via Actions).
 
 ## Stack (fixed)
 
