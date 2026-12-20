@@ -38,8 +38,12 @@ listing:
 
 ::: {.home-column}
 
+::: {.home-section .home-section-hero}
+cellfreeverse
+:::
+
 ::: {.home-section .home-section-post}
-## Latest summary
+## Haystack
 
 ::: {#latest-post}
 :::

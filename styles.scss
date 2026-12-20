@@ -35,9 +35,12 @@ body.home .navbar > .navbar-container,
 }
 .home-column { padding-block: 2rem 3rem; }
 .home-section + .home-section {
-  margin-top: 2.5rem;
+  margin-top: 1.5rem;
   padding-top: 2rem;
-  border-top: 1px solid $border-color;
+  //border-top: 1px solid $border-color;
+}
+.home-section:first {
+  margin-top: 0;
 }
 .home-section h2 {  // section labels ("Latest summary", ...)
   font-size: .8rem;
@@ -58,3 +61,16 @@ body.home .navbar > .navbar-container,
 .home-tag { margin-right: .75rem; }
 .home-more { display: inline-block; margin-top: .75rem; }
 .home-empty { color: $text-muted; font-style: italic; }
+
+.home-section-hero {
+  margin-top: 1.5rem;
+  height: 400px;
+  background: url('images/2x/space.png') center/cover no-repeat; 
+  overflow: visible;
+  > p {
+    font-size: 6rem;
+    color: white;
+    text-wrap: break-word;
+    max-width: 50%;
+  }
+}
