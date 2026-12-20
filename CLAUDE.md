@@ -37,6 +37,7 @@ Live site: https://clovestay.github.io/cfblog/ (repo `clovestay/cfblog`).
   `yaml::read_yaml()` and plain `writeLines()` mangle UTF-8 under a C locale.
 - **No front-end dependencies without asking the owner.** Use built-in Quarto
   features (listings, EJS templates, built-in search, list.js filtering).
+  Google Fonts is owner-approved (via `_includes/google-fonts.html`).
 - New R packages: use them via `pkg::` (or add to `_dependencies.R`), then
   `renv::snapshot()` and commit `renv.lock`.
 - Keep this file updated whenever layout, commands, or conventions change.
@@ -50,7 +51,8 @@ blog.qmd                 blog listing (custom template); tag filter; feed: true 
 feed.qmd                 Feed page: listing of approved items (custom template)
 featured.qmd             Featured page: all featured items (same template, featured order)
 about.qmd
-styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules
+styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules; font variables
+_includes/google-fonts.html  Google Fonts <link> tags, in every page's <head> (include-in-header)
 images/                  site-wide images (owner's)
 posts/_metadata.yml      post defaults (author, freeze: true)
 posts/YYYY-MM-DD-slug/index.qmd
@@ -190,7 +192,10 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   featured items to be approved and rejects `note: feature` (notes are public).
   The bot writes `featured: ~` on new items; existing items were given the same
   empty slot (2026-12-20). Optional `takeaway` renders as an outlined
-  `.home-takeaway` box under each featured item on the home page only.
+  `.takeaway` box (label "Clove's take:") on the home page's featured items
+  and on the Featured page. The shared `feed-listing.ejs` shows it only when
+  the listing sets `template-params: show-takeaway: true` (featured.qmd does;
+  feed.qmd doesn't). Templates read that as `templateParams`.
   Home tag links go to `feed.html#category=<encodeURIComponent(tag)>`, which
   the Feed page applies on load. Don't put classes on `##` headings inside
   these divs: Pandoc moves them onto the enclosing section.

@@ -33,6 +33,8 @@ format:
   html:
     # Every page uses one centered column (styles.scss); no Quarto page grid.
     page-layout: custom
+    # Google Fonts <link> tags go in this file (loaded on every page).
+    include-in-header: _includes/google-fonts.html
     theme:
       - cosmo
       - styles.scss

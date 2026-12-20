@@ -9,9 +9,11 @@ listing:
   template: _templates/feed-listing.ejs
   sort: false
   date-format: "MMM D, YYYY"
-  fields: [title, date, source, authors, note, abstract, categories]
-  filter-ui: [title, source, authors, note, abstract]
+  fields: [title, date, source, authors, note, takeaway, abstract, categories]
+  filter-ui: [title, source, authors, note, takeaway, abstract]
   sort-ui: false
   categories: true
   page-size: 50
+  template-params:
+    show-takeaway: true   # takeaway box (the Feed page leaves this off)
 ---

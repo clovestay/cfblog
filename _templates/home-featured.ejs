@@ -11,7 +11,7 @@
 <% if (item.pubmed) { %><a class="feed-pubmed" href="<%= item.pubmed %>">PubMed</a><% } %>
 </div>
 <% if (item.note) { %><p class="home-featured-note listing-note"><%= item.note %></p><% } %>
-<% if (item.takeaway) { %><p class="home-takeaway"><strong class="home-takeaway-label">Clove's take:</strong> <%= item.takeaway %></p><% } %>
+<% if (item.takeaway) { %><p class="takeaway"><strong class="takeaway-label">Clove's take:</strong> <span class="listing-takeaway"><%= item.takeaway %></span></p><% } %>
 <% if (item.categories) { %>
 <div class="home-tags">
 <% for (const category of item.categories) { %><a class="home-tag" href="feed.html#category=<%= encodeURIComponent(category) %>"><%= category %></a><% } %>
