@@ -35,6 +35,8 @@ validate_items <- function(items, vocabulary) {
     list(!is.na(items$ingested_date) & !is_date(items$ingested_date), "ingested_date not YYYY-MM-DD"),
     list(!is.na(items$featured) & !is_date(items$featured), "featured not YYYY-MM-DD"),
     list(!is.na(items$featured) & items$status %in% c("pending", "rejected"), "featured item must be approved"),
+    list(!is.na(items$note) & grepl("^\\s*feature(d)?\\s*$", items$note, ignore.case = TRUE),
+         "note says 'feature': set featured: \"YYYY-MM-DD\" instead (notes are shown publicly)"),
     list(!is.na(items$url) & !grepl("^https?://", items$url), "url must start with http(s)://")
   )
   flagged <- purrr::map(checks, \(chk) problem(id[chk[[1]]], rep(chk[[2]], sum(chk[[1]]))))

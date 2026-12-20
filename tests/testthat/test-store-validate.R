@@ -91,16 +91,24 @@ test_that("featured must be a date on an approved item", {
   expect_true(any(grepl("featured not YYYY-MM-DD", validate_items(items, VOCAB)$problem)))
 })
 
-test_that("featured_item picks the latest featured date among approved items", {
+test_that("featured_items keeps approved featured items, latest first", {
   items <- sample_items()
   items$status <- "approved"
-  expect_equal(nrow(featured_item(items)), 0)
+  expect_equal(nrow(featured_items(items)), 0)
 
   items$featured <- c("2026-12-13", "2026-12-20")
-  expect_equal(featured_item(items)$id, items$id[2])
+  expect_equal(featured_items(items)$id, items$id[2:1])
 
   items$status[2] <- "rejected"
-  expect_equal(featured_item(items)$id, items$id[1])
+  expect_equal(featured_items(items)$id, items$id[1])
+})
+
+test_that("a note used as a feature flag is flagged", {
+  items <- sample_items()
+  items$note[1] <- "Feature"
+  expect_true(any(grepl("note says 'feature'", validate_items(items, VOCAB)$problem)))
+  items$note[1] <- "Featured in a news piece about MRD."
+  expect_equal(nrow(validate_items(items, VOCAB)), 0)
 })
 
 test_that("existing items without a featured field read as NA", {

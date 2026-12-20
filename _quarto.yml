@@ -21,6 +21,8 @@ website:
         text: Blog
       - href: feed.qmd
         text: Feed
+      - href: featured.qmd
+        text: Featured
       - href: about.qmd
         text: About
       - icon: rss

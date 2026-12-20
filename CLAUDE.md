@@ -45,9 +45,10 @@ Live site: https://clovestay.github.io/cfblog/ (repo `clovestay/cfblog`).
 
 ```
 _quarto.yml              site config; render "*.qmd"; pre-render builds feed listing
-index.qmd                home: one column; latest post, featured article, 5 newest feed items
+index.qmd                home: one column; latest post, 3 latest featured, 5 newest feed items
 blog.qmd                 blog listing; categories; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
+featured.qmd             Featured page: all featured items (same template, featured order)
 about.qmd
 styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules
 posts/_metadata.yml      post defaults (author, freeze: true)
@@ -66,7 +67,7 @@ R/
   triage.R               rule tagging + triage_llm() hook (stub)
   store.R                read/append feed.yml, ledger
   validate.R             schema checks (field typos, status, tags, dates, ids)
-  listing.R              approved items -> feed-listing.yml; featured_item()
+  listing.R              approved items -> feed-listing.yml; featured_items()
   summary.R              run summary Markdown (PR body)
 scripts/
   ingest.R               CLI: fetch -> filter -> dedupe -> triage -> append
@@ -126,7 +127,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
     - cancer/MRD
   status: pending                          # pending | approved | rejected
   note: ~                                  # owner's optional one-liner
-  featured: ~                              # owner: "YYYY-MM-DD" to feature on the home page
+  featured: ~                              # owner: "YYYY-MM-DD" (date featured) to feature it
 ```
 
 ## Pipeline behavior
@@ -166,10 +167,17 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 - **Home page:** `page-layout: custom` + `body-classes: home`; `.home-column`
   and (on the home page only) the navbar contents share `$home-column-width`
   in `styles.scss`. Nav links are all under `navbar: right`. Three listings:
-  latest post (`contents: posts`, `max-items: 1`), featured article
-  (`featured-listing.yml`: approved item with the latest `featured` date;
-  validation requires featured items to be approved), and the 5 newest approved
-  items (`feed-listing.yml`, `max-items: 5`; may repeat the featured item).
+  latest post (`contents: posts`, `max-items: 1`), the 3 most recently
+  featured items (`featured-listing.yml`, `max-items: 3`, `sort: false`), and
+  the 5 newest approved items (`feed-listing.yml`, `max-items: 5`; may repeat
+  featured items).
+- **Featuring:** `featured: "YYYY-MM-DD"` (the date featured) on an approved
+  item. Pre-render writes all featured items to `featured-listing.yml`, sorted
+  by featured date desc (listings use `sort: false` to keep that order);
+  `featured.qmd` lists them all with tag filter + search. Validation requires
+  featured items to be approved and rejects `note: feature` (notes are public).
+  The bot writes `featured: ~` on new items; existing items were given the same
+  empty slot (2026-12-20).
   Home tag links go to `feed.html#category=<encodeURIComponent(tag)>`, which
   the Feed page applies on load. Don't put classes on `##` headings inside
   these divs: Pandoc moves them onto the enclosing section.

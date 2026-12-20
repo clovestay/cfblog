@@ -2,8 +2,9 @@
 #
 # Review workflow: change `status` (pending -> approved | rejected), fix `tags`
 # (from config/ingest.yml vocabulary), and optionally add a one-line `note`.
-# To feature an approved item on the home page, add `featured: "YYYY-MM-DD"`
-# (the date you featured it); the item with the latest date is shown.
+# To feature an approved item, set `featured: "YYYY-MM-DD"` (the date you
+# featured it). Featured items get their own page; the home page shows the 3
+# most recently featured. Leave `featured: ~` otherwise.
 # Deleting an item is fine: data/seen.csv stops it from being re-ingested.
 #
 # Fields: id, doi, pmid, title, authors, source, source_type (preprint|journal),
@@ -47,6 +48,7 @@
     - cancer/MRD
   status: rejected
   note: ~
+  featured: ~
 - id: "doi:10.2147/jhc.s648218"
   doi: "10.2147/jhc.s648218"
   pmid: "43217543"
@@ -90,8 +92,9 @@
   tags:
     - cancer/MRD
     - cfRNA
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.2147/cmar.s659739"
   doi: "10.2147/cmar.s659739"
   pmid: "43217502"
@@ -120,6 +123,7 @@
     - cancer/MRD
   status: rejected
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.isci.2026.118472"
   doi: "10.1016/j.isci.2026.118472"
   pmid: "43217402"
@@ -150,8 +154,9 @@
     discovery and disease monitoring."
   tags:
     - cancer/MRD
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.1093/gastro/goag123"
   doi: "10.1093/gastro/goag123"
   pmid: "43217048"
@@ -186,8 +191,9 @@
     future enhancements."
   tags:
     - cancer/MRD
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.1021/acsmeasuresciau.6c00279"
   doi: "10.1021/acsmeasuresciau.6c00279"
   pmid: "43214639"
@@ -227,6 +233,7 @@
     - cancer/MRD
   status: rejected
   note: ~
+  featured: ~
 - id: "doi:10.7759/cureus.119878"
   doi: "10.7759/cureus.119878"
   pmid: "43214634"
@@ -259,6 +266,7 @@
     - infectious disease
   status: rejected
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.jlb.2026.100671"
   doi: "10.1016/j.jlb.2026.100671"
   pmid: "43214418"
@@ -295,8 +303,9 @@
     prospective cohorts."
   tags:
     - cancer/MRD
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.5500/wjt.126281"
   doi: "10.5500/wjt.126281"
   pmid: "43214326"
@@ -340,8 +349,9 @@
     cohorts is required before any clinical application."
   tags:
     - transplant
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.1038/s12276-026-01916-8"
   doi: "10.1038/s12276-026-01916-8"
   pmid: "43212301"
@@ -392,8 +402,9 @@
     and minimal residual disease monitoring."
   tags:
     - cancer/MRD
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.trecan.2026.11.008"
   doi: "10.1016/j.trecan.2026.11.008"
   pmid: "43212144"
@@ -419,8 +430,9 @@
     to establish their clinical utility."
   tags:
     - cancer/MRD
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.1371/journal.pcbi.1015017"
   doi: "10.1371/journal.pcbi.1015017"
   pmid: "43210847"
@@ -451,8 +463,9 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: accepted
-  note: feature
+  status: approved
+  note: ~
+  featured: "2026-12-20"
 - id: "doi:10.1021/acs.analchem.6c05370"
   doi: "10.1021/acs.analchem.6c05370"
   pmid: "43210717"
@@ -493,8 +506,9 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.1039/d6lc00847j"
   doi: "10.1039/d6lc00847j"
   pmid: "43210650"
@@ -528,6 +542,7 @@
     - infectious disease
   status: rejected
   note: ~
+  featured: ~
 - id: "doi:10.62347/lmji3410"
   doi: "10.62347/lmji3410"
   pmid: "43208101"
@@ -559,8 +574,9 @@
     risk markers for 30-day mortality in patients with SIC and AKI."
   tags:
     - infectious disease
-  status: accepted
-  note: feature
+  status: approved
+  note: ~
+  featured: "2026-12-20"
 - id: "doi:10.2147/ijn.s666170"
   doi: "10.2147/ijn.s666170"
   pmid: "43208082"
@@ -598,8 +614,9 @@
     nanomedicine."
   tags:
     - cancer/MRD
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.3389/fcell.2026.1972659"
   doi: "10.3389/fcell.2026.1972659"
   pmid: "43207826"
@@ -637,8 +654,9 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: accepted
+  status: approved
   note: ~
+  featured: ~
 - id: "doi:10.56434/j.arch.esp.urol.aeu066"
   doi: "10.56434/j.arch.esp.urol.aeu066"
   pmid: "43207430"
@@ -681,6 +699,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/ijgo.71575"
   doi: "10.1002/ijgo.71575"
   pmid: "43207118"
@@ -721,6 +740,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1186/s13019-026-04644-2"
   doi: "10.1186/s13019-026-04644-2"
   pmid: "43207023"
@@ -760,6 +780,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1038/s41423-026-01502-y"
   doi: "10.1038/s41423-026-01502-y"
   pmid: "43206482"
@@ -803,6 +824,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1038/s43856-026-01898-8"
   doi: "10.1038/s43856-026-01898-8"
   pmid: "43206480"
@@ -852,6 +874,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1038/s41698-026-01689-3"
   doi: "10.1038/s41698-026-01689-3"
   pmid: "43206478"
@@ -887,6 +910,7 @@
     - methods/technology
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1038/s41408-026-01631-7"
   doi: "10.1038/s41408-026-01631-7"
   pmid: "43206395"
@@ -923,6 +947,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.2967/jnumed.126.273125"
   doi: "10.2967/jnumed.126.273125"
   pmid: "43206090"
@@ -973,6 +998,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.jmoldx.2026.12.001"
   doi: "10.1016/j.jmoldx.2026.12.001"
   pmid: "43205497"
@@ -1012,6 +1038,7 @@
     - methods/technology
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.jmoldx.2026.11.004"
   doi: "10.1016/j.jmoldx.2026.11.004"
   pmid: "43205496"
@@ -1049,6 +1076,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.freeradbiomed.2026.12.011"
   doi: "10.1016/j.freeradbiomed.2026.12.011"
   pmid: "43205471"
@@ -1101,6 +1129,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.ccell.2026.11.012"
   doi: "10.1016/j.ccell.2026.11.012"
   pmid: "43205378"
@@ -1126,6 +1155,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.semradonc.2026.151078"
   doi: "10.1016/j.semradonc.2026.151078"
   pmid: "43205208"
@@ -1163,6 +1193,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1200/po-26-00766"
   doi: "10.1200/po-26-00766"
   pmid: "43204797"
@@ -1206,6 +1237,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1093/oncolo/oyag500"
   doi: "10.1093/oncolo/oyag500"
   pmid: "43204472"
@@ -1245,6 +1277,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1001/jamaoncol.2026.5393"
   doi: "10.1001/jamaoncol.2026.5393"
   pmid: "43203449"
@@ -1294,6 +1327,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/cam4.72542"
   doi: "10.1002/cam4.72542"
   pmid: "43202916"
@@ -1335,6 +1369,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/pd.70334"
   doi: "10.1002/pd.70334"
   pmid: "43202888"
@@ -1371,6 +1406,7 @@
     - prenatal
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.23736/s2724-6051.26.07366-0"
   doi: "10.23736/s2724-6051.26.07366-0"
   pmid: "43202470"
@@ -1414,6 +1450,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s12609-026-00677-7"
   doi: "10.1007/s12609-026-00677-7"
   pmid: "43202304"
@@ -1452,6 +1489,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fimmu.2026.1966852"
   doi: "10.3389/fimmu.2026.1966852"
   pmid: "43201951"
@@ -1496,6 +1534,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.isci.2026.118417"
   doi: "10.1016/j.isci.2026.118417"
   pmid: "43201864"
@@ -1525,6 +1564,7 @@
     - other
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fbioe.2026.1868196"
   doi: "10.3389/fbioe.2026.1868196"
   pmid: "43201058"
@@ -1600,6 +1640,7 @@
     - prenatal
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1136/jitc-2026-015924"
   doi: "10.1136/jitc-2026-015924"
   pmid: "43199071"
@@ -1653,6 +1694,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1056/nejmoa2612603"
   doi: "10.1056/nejmoa2612603"
   pmid: "43198042"
@@ -1699,6 +1741,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s12094-026-04619-8"
   doi: "10.1007/s12094-026-04619-8"
   pmid: "43197379"
@@ -1744,6 +1787,7 @@
     - infectious disease
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s00106-026-01842-1"
   doi: "10.1007/s00106-026-01842-1"
   pmid: "43197189"
@@ -1776,6 +1820,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/cncr.70665"
   doi: "10.1002/cncr.70665"
   pmid: "43196370"
@@ -1792,6 +1837,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fonc.2026.1940179"
   doi: "10.3389/fonc.2026.1940179"
   pmid: "43195903"
@@ -1829,6 +1875,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1136/egastro-2026-100683"
   doi: "10.1136/egastro-2026-100683"
   pmid: "43195821"
@@ -1861,6 +1908,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fimmu.2026.2019877"
   doi: "10.3389/fimmu.2026.2019877"
   pmid: "43195338"
@@ -1901,6 +1949,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1017/ash.2026.10909"
   doi: "10.1017/ash.2026.10909"
   pmid: "43195283"
@@ -1923,6 +1972,7 @@
     - infectious disease
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1017/ash.2026.10944"
   doi: "10.1017/ash.2026.10944"
   pmid: "43195227"
@@ -1944,6 +1994,7 @@
     - infectious disease
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1017/ash.2026.10988"
   doi: "10.1017/ash.2026.10988"
   pmid: "43195168"
@@ -1966,6 +2017,7 @@
     - infectious disease
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fphar.2026.1946004"
   doi: "10.3389/fphar.2026.1946004"
   pmid: "43195118"
@@ -2012,6 +2064,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fmed.2026.1954994"
   doi: "10.3389/fmed.2026.1954994"
   pmid: "43195106"
@@ -2057,6 +2110,7 @@
     - prenatal
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/cncr.70666"
   doi: "10.1002/cncr.70666"
   pmid: "43194651"
@@ -2073,6 +2127,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.4193/rhin26.426"
   doi: "10.4193/rhin26.426"
   pmid: "43194588"
@@ -2109,6 +2164,7 @@
     - other
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s11864-026-01435-8"
   doi: "10.1007/s11864-026-01435-8"
   pmid: "43193763"
@@ -2149,6 +2205,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s00604-026-08646-8"
   doi: "10.1007/s00604-026-08646-8"
   pmid: "43193682"
@@ -2176,6 +2233,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1111/tan.71156"
   doi: "10.1111/tan.71156"
   pmid: "43192986"
@@ -2206,6 +2264,7 @@
     - infectious disease
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1200/op-26-00984"
   doi: "10.1200/op-26-00984"
   pmid: "43191941"
@@ -2250,6 +2309,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1096/fj.202604480r"
   doi: "10.1096/fj.202604480r"
   pmid: "43191403"
@@ -2291,6 +2351,7 @@
     - prenatal
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s41061-026-00581-9"
   doi: "10.1007/s41061-026-00581-9"
   pmid: "43190835"
@@ -2345,6 +2406,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1021/acs.analchem.6c05725"
   doi: "10.1021/acs.analchem.6c05725"
   pmid: "43190453"
@@ -2386,6 +2448,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1039/d6tb02156e"
   doi: "10.1039/d6tb02156e"
   pmid: "43190293"
@@ -2421,6 +2484,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1093/biomethods/bpag071"
   doi: "10.1093/biomethods/bpag071"
   pmid: "43190278"
@@ -2456,6 +2520,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fonc.2026.2026689"
   doi: "10.3389/fonc.2026.2026689"
   pmid: "43189761"
@@ -2493,6 +2558,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/clc.70537"
   doi: "10.1002/clc.70537"
   pmid: "43189039"
@@ -2536,6 +2602,7 @@
     - other
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/cnr2.70803"
   doi: "10.1002/cnr2.70803"
   pmid: "43188623"
@@ -2569,6 +2636,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1186/s12967-026-09090-1"
   doi: "10.1186/s12967-026-09090-1"
   pmid: "43188257"
@@ -2609,6 +2677,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1186/s12885-026-17005-y"
   doi: "10.1186/s12885-026-17005-y"
   pmid: "43188070"
@@ -2646,6 +2715,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1186/s12885-026-17047-2"
   doi: "10.1186/s12885-026-17047-2"
   pmid: "43188046"
@@ -2693,6 +2763,7 @@
     - methods/technology
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1186/s12885-026-16983-3"
   doi: "10.1186/s12885-026-16983-3"
   pmid: "43188038"
@@ -2751,6 +2822,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s10911-026-09614-x"
   doi: "10.1007/s10911-026-09614-x"
   pmid: "43187842"
@@ -2793,6 +2865,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s00604-026-08625-z"
   doi: "10.1007/s00604-026-08625-z"
   pmid: "43187811"
@@ -2828,6 +2901,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1038/s41408-026-01585-w"
   doi: "10.1038/s41408-026-01585-w"
   pmid: "43187562"
@@ -2864,6 +2938,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1111/ctr.70745"
   doi: "10.1111/ctr.70745"
   pmid: "43187238"
@@ -2899,6 +2974,7 @@
     - infectious disease
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.clgc.2026.102725"
   doi: "10.1016/j.clgc.2026.102725"
   pmid: "43186605"
@@ -2926,6 +3002,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.neo.2026.101436"
   doi: "10.1016/j.neo.2026.101436"
   pmid: "43186457"
@@ -2968,6 +3045,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1182/blood.2026035968"
   doi: "10.1182/blood.2026035968"
   pmid: "43185216"
@@ -3007,6 +3085,7 @@
     - transplant
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s11864-026-01428-7"
   doi: "10.1007/s11864-026-01428-7"
   pmid: "43184847"
@@ -3053,6 +3132,7 @@
     - methods/technology
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1007/s00280-026-04990-x"
   doi: "10.1007/s00280-026-04990-x"
   pmid: "43184747"
@@ -3093,6 +3173,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1021/acs.analchem.6c05952"
   doi: "10.1021/acs.analchem.6c05952"
   pmid: "43184675"
@@ -3130,6 +3211,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1021/acs.analchem.6c04262"
   doi: "10.1021/acs.analchem.6c04262"
   pmid: "43183174"
@@ -3165,6 +3247,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.jlb.2026.100696"
   doi: "10.1016/j.jlb.2026.100696"
   pmid: "43182537"
@@ -3209,6 +3292,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.7759/cureus.119572"
   doi: "10.7759/cureus.119572"
   pmid: "43182236"
@@ -3245,6 +3329,7 @@
     - infectious disease
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/advs.79279"
   doi: "10.1002/advs.79279"
   pmid: "43182041"
@@ -3282,6 +3367,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.2183/pjab.102.030"
   doi: "10.2183/pjab.102.030"
   pmid: "43181936"
@@ -3319,6 +3405,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.bbagen.2026.131036"
   doi: "10.1016/j.bbagen.2026.131036"
   pmid: "43181314"
@@ -3352,6 +3439,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.lungcan.2026.109722"
   doi: "10.1016/j.lungcan.2026.109722"
   pmid: "43181175"
@@ -3391,6 +3479,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1093/gastro/goag121"
   doi: "10.1093/gastro/goag121"
   pmid: "43180791"
@@ -3430,6 +3519,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1002/mco2.71214"
   doi: "10.1002/mco2.71214"
   pmid: "43180683"
@@ -3466,6 +3556,7 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1016/j.euo.2026.10.023"
   doi: "10.1016/j.euo.2026.10.023"
   pmid: "43180377"
@@ -3525,6 +3616,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1093/nar/gkag1359"
   doi: "10.1093/nar/gkag1359"
   pmid: "43179126"
@@ -3560,6 +3652,7 @@
     - other
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fimmu.2026.2031857"
   doi: "10.3389/fimmu.2026.2031857"
   pmid: "43178878"
@@ -3599,6 +3692,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fimmu.2026.2000106"
   doi: "10.3389/fimmu.2026.2000106"
   pmid: "43178856"
@@ -3635,6 +3729,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.3389/fimmu.2026.1999809"
   doi: "10.3389/fimmu.2026.1999809"
   pmid: "43178833"
@@ -3676,6 +3771,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.1177/15353508261515432"
   doi: "10.1177/15353508261515432"
   pmid: "43178535"
@@ -3713,6 +3809,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.64898/2026.12.17.775012"
   doi: "10.64898/2026.12.17.775012"
   pmid: ~
@@ -3744,6 +3841,7 @@
     - other
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.64898/2026.12.07.772109"
   doi: "10.64898/2026.12.07.772109"
   pmid: ~
@@ -3777,6 +3875,7 @@
     - cfRNA
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.64898/2026.12.10.772671"
   doi: "10.64898/2026.12.10.772671"
   pmid: ~
@@ -3828,6 +3927,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.64898/2026.12.14.26368994"
   doi: "10.64898/2026.12.14.26368994"
   pmid: ~
@@ -3860,6 +3960,7 @@
     - cancer/MRD
   status: pending
   note: ~
+  featured: ~
 - id: "doi:10.64898/2026.12.14.26370349"
   doi: "10.64898/2026.12.14.26370349"
   pmid: ~
@@ -3899,3 +4000,4 @@
     - fragmentomics/methylation
   status: pending
   note: ~
+  featured: ~

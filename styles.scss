@@ -51,6 +51,7 @@ body.home .navbar > .navbar-container,
 .home-featured-title { font-size: 1.3rem; margin: 0 0 .35rem; }
 .home-meta { font-size: .875rem; color: $text-muted; margin: 0; }
 .home-featured-note { margin: .5rem 0 0; }
+.home-featured-item + .home-featured-item { margin-top: 1.75rem; }
 .home-feed-item { padding: .75rem 0; border-bottom: 1px solid $border-color; }
 .home-feed-title { font-size: 1.05rem; margin: 0 0 .2rem; }
 .home-tags { margin-top: .4rem; font-size: .8rem; }

@@ -1,6 +1,6 @@
 ```{=html}
 <div class="list home-featured-list">
-<% if (items.length === 0) { %><p class="home-empty">No featured article yet.</p><% } %>
+<% if (items.length === 0) { %><p class="home-empty">No featured articles yet.</p><% } %>
 <% for (const item of items) { %>
 <article class="home-featured-item" <%= metadataAttrs(item) %>>
 <h3 class="no-anchor home-featured-title listing-title"><a href="<%= item.url %>"><%= item.title %></a></h3>

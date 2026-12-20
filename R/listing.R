@@ -24,13 +24,12 @@ approved_items <- function(items) {
     dplyr::arrange(dplyr::desc(published_date), title)
 }
 
-# The home page's featured article: the approved item with the latest
-# `featured` date (0 or 1 rows).
-featured_item <- function(items) {
+# Featured items (approved, with a `featured` date), most recently featured
+# first. The home page shows the first few; the Featured page shows all.
+featured_items <- function(items) {
   items |>
     dplyr::filter(status == "approved", !is.na(featured)) |>
-    dplyr::arrange(dplyr::desc(featured), dplyr::desc(published_date)) |>
-    utils::head(1)
+    dplyr::arrange(dplyr::desc(featured), dplyr::desc(published_date), title)
 }
 
 # Write the listing YAML ("[]" when empty: Quarto needs an array).
