@@ -8,11 +8,12 @@ project:
   pre-render: scripts/build_feed_listing.R
 
 website:
-  title: "cfblog"                                  # TODO: site name
+  title: "Haystack"                                  # TODO: site name
   description: "News and notes on cell-free DNA and RNA diagnostics."
   site-url: "https://haystack.blog"
   search: true                                     # built-in Quarto search (posts + pages)
   navbar:
+    logo: "images/SVG/logo.svg"
     # Site title on the left, all navigation right-aligned.
     right:
       - href: index.qmd
