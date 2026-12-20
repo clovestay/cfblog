@@ -45,7 +45,7 @@
     when clinical suspicion persists despite previously reassuring breast imaging."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
 - id: "doi:10.2147/jhc.s648218"
   doi: "10.2147/jhc.s648218"
@@ -90,7 +90,7 @@
   tags:
     - cancer/MRD
     - cfRNA
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.2147/cmar.s659739"
   doi: "10.2147/cmar.s659739"
@@ -118,7 +118,7 @@
     circulating tumor DNA as exploratory measures."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
 - id: "doi:10.1016/j.isci.2026.118472"
   doi: "10.1016/j.isci.2026.118472"
@@ -150,7 +150,7 @@
     discovery and disease monitoring."
   tags:
     - cancer/MRD
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.1093/gastro/goag123"
   doi: "10.1093/gastro/goag123"
@@ -186,7 +186,7 @@
     future enhancements."
   tags:
     - cancer/MRD
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.1021/acsmeasuresciau.6c00279"
   doi: "10.1021/acsmeasuresciau.6c00279"
@@ -225,7 +225,7 @@
     monitoring."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
 - id: "doi:10.7759/cureus.119878"
   doi: "10.7759/cureus.119878"
@@ -257,7 +257,7 @@
     preventing diagnostic delays and unnecessary immunosuppressive therapy."
   tags:
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
 - id: "doi:10.1016/j.jlb.2026.100671"
   doi: "10.1016/j.jlb.2026.100671"
@@ -295,7 +295,7 @@
     prospective cohorts."
   tags:
     - cancer/MRD
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.5500/wjt.126281"
   doi: "10.5500/wjt.126281"
@@ -340,7 +340,7 @@
     cohorts is required before any clinical application."
   tags:
     - transplant
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.1038/s12276-026-01916-8"
   doi: "10.1038/s12276-026-01916-8"
@@ -392,7 +392,7 @@
     and minimal residual disease monitoring."
   tags:
     - cancer/MRD
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.1016/j.trecan.2026.11.008"
   doi: "10.1016/j.trecan.2026.11.008"
@@ -419,7 +419,7 @@
     to establish their clinical utility."
   tags:
     - cancer/MRD
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.1371/journal.pcbi.1015017"
   doi: "10.1371/journal.pcbi.1015017"
@@ -451,8 +451,8 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
-  note: ~
+  status: accepted
+  note: feature
 - id: "doi:10.1021/acs.analchem.6c05370"
   doi: "10.1021/acs.analchem.6c05370"
   pmid: "43210717"
@@ -493,7 +493,7 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.1039/d6lc00847j"
   doi: "10.1039/d6lc00847j"
@@ -526,7 +526,7 @@
     workflow for decentralized molecular diagnostics."
   tags:
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
 - id: "doi:10.62347/lmji3410"
   doi: "10.62347/lmji3410"
@@ -559,8 +559,8 @@
     risk markers for 30-day mortality in patients with SIC and AKI."
   tags:
     - infectious disease
-  status: pending
-  note: ~
+  status: accepted
+  note: feature
 - id: "doi:10.2147/ijn.s666170"
   doi: "10.2147/ijn.s666170"
   pmid: "43208082"
@@ -598,7 +598,7 @@
     nanomedicine."
   tags:
     - cancer/MRD
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.3389/fcell.2026.1972659"
   doi: "10.3389/fcell.2026.1972659"
@@ -637,7 +637,7 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: pending
+  status: accepted
   note: ~
 - id: "doi:10.56434/j.arch.esp.urol.aeu066"
   doi: "10.56434/j.arch.esp.urol.aeu066"
