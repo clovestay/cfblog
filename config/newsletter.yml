@@ -9,9 +9,9 @@ max_new_items: 8                         # cap for "Also new in the feed"
 intro: >
   Sending you the newest updates in liquid biopsy for this week!
 
-outro: >
+outro: |
   Send me a reply with your thoughts or articles you'd like to see featured!
-  - Clove
+  — Clove
 
 buttondown:
   api_url: "https://api.buttondown.com/v1/emails"

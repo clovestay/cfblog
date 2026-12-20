@@ -1,10 +1,9 @@
 ---
 title: "Newsletter"
-description: "A weekly email with the papers I featured, my take on each, and new posts."
+description: ""
 ---
 
-Each week: the featured papers and preprints with a short take on why they
-matter, any new posts, and a few other notable items from the feed.
+Subscribe to get a weekly feed of updates from the liquid biopsy field, with my perspective on featured articles!
 
 {{< include _includes/subscribe.md >}}
 

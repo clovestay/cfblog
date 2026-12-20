@@ -5,13 +5,12 @@
 ::: {.subscribe}
 ```{=html}
 <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/{{< meta newsletter.buttondown >}}" method="post">
-<label class="subscribe-label" for="subscribe-email">Get the week's featured papers by email</label>
+<label class="subscribe-label" for="subscribe-email">Sign up for the Haystack newsletter</label>
 <div class="subscribe-row">
 <input class="subscribe-input" type="email" id="subscribe-email" name="email" placeholder="you@example.com" autocomplete="email" required>
 <input type="hidden" name="embed" value="1">
 <button class="subscribe-button" type="submit">Subscribe</button>
 </div>
-<p class="subscribe-fineprint">Weekly, free, unsubscribe anytime.</p>
 </form>
 ```
 :::

@@ -19,7 +19,7 @@ website:
       - href: index.qmd
         text: Home
       - href: blog.qmd
-        text: Haystack
+        text: Blog
       - href: feed.qmd
         text: Feed
       - href: featured.qmd

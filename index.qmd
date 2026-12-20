@@ -1,5 +1,5 @@
 ---
-pagetitle: "cfblog"
+pagetitle: "Latest in liquid biopsy"
 # Single centered column (see .home rules in styles.scss); no Quarto page grid.
 page-layout: custom
 body-classes: home

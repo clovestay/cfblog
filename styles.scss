@@ -12,8 +12,26 @@ $page-gutter: 1rem !default;
 // $headings-font-family: "Fraunces", Georgia, serif;
 // $font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace;
 
+// Palette
+$primary:      #2f6f5e;   // links, buttons, takeaway box, active tags
+$secondary:    #6c757d;
+$body-bg:      #f4f0e8;   // page background
+$body-color:   #1f2328;   // body text
+$link-color:   $primary;  // defaults to $primary; set to override
+$border-color: #e3e0d8;   // dividers between feed items, inputs
+
+// Navbar
+$navbar-bg: $body-bg;     // background
+$navbar-fg: #1f2328;      // links and title
+$navbar-hl: $primary;     // hovered and current-page link
+
 /*-- scss:rules --*/
 // Custom CSS rules go here.
+
+// Navbar logo: fixed height so the tall SVG doesn't collapse inside Quarto's
+// flex brand link (which has overflow: hidden and shrinks to fit).
+.navbar-brand.navbar-brand-logo { flex-shrink: 0; overflow: visible; }
+.navbar-logo { height: 36px; max-height: none; width: auto; }
 
 // Feed page (_templates/feed-listing.ejs): minimal functional layout only.
 // Restyle freely; keep the listing-* classes (used by search/filtering).
@@ -83,8 +101,8 @@ $page-gutter: 1rem !default;
 .takeaway {
   margin: .75rem 0 0;
   padding: .6rem .85rem;
-  border: 1px solid $primary;
-  border-radius: $border-radius;
+  border-left: 1px solid $primary;
+  //border-radius: $border-radius;
   background: rgba($primary, .07);
 }
 .takeaway-label { color: $primary; }
@@ -132,3 +150,4 @@ $page-gutter: 1rem !default;
   color: #fff;
 }
 .subscribe-fineprint { font-size: .8rem; color: $text-muted; margin: .4rem 0 0; }
+.form-control { background: white !important; }
