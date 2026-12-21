@@ -236,7 +236,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   featured items to be approved and rejects `note: feature` (notes are public).
   The bot writes `featured: ~` on new items; existing items were given the same
   empty slot (2026-12-20). Optional `takeaway` renders as an outlined
-  `.takeaway` box (label "Clove's take:") on the home page's featured items
+  `.takeaway` box (label "Clove:") on the home page's featured items
   and on the Featured page. The shared `feed-listing.ejs` shows it only when
   the listing sets `template-params: show-takeaway: true` (featured.qmd does;
   feed.qmd doesn't). Templates read that as `templateParams`.

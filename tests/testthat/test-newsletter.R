@@ -38,7 +38,7 @@ test_that("markdown has sections, escaped links and the takeaway", {
   md <- newsletter_markdown(content, NL_CONFIG, "https://x.org/")
   expect_true("## Featured this week" %in% md)
   expect_true(any(grepl("Featured \\[MRD\\] paper", md, fixed = TRUE)))
-  expect_true(any(grepl("^> \\*\\*Clove's take:\\*\\* Worth reading\\.$", md)))
+  expect_true(any(grepl("^> \\*\\*Clove:\\*\\* Worth reading\\.$", md)))
   expect_true("- [Post](https://x.org/posts/p/)" %in% md)
   expect_false(grepl("^---", md[1]))               # Buttondown rejects front matter
 })
