@@ -22,7 +22,9 @@ $headings-font-weight: 700;
 // Palette
 $primary:      #2f6f5e;   // links, buttons, takeaway box, active tags
 $secondary:    #6c757d;
+$tertiary: #f6edb5;
 $body-bg:      #f4f0e8;   // page background
+$post-bg: #ebe6dd;
 $body-color:   #1f2328;   // body text
 $link-color:   $primary;  // defaults to $primary; set to override
 $border-color: #e3e0d8;   // dividers between feed items, inputs
@@ -65,7 +67,6 @@ $navbar-hl: $primary;     // hovered and current-page link
 }
 .feed-note { margin: .4rem 0 0; }
 .feed-abstract { font-size: .875rem; margin-top: .4rem; }
-.feed-item .listing-categories { margin-top: .4rem; }
 
 // One centered column on every page (page-layout: custom in _quarto.yml).
 // Post title banners keep a full-width background; their contents align.
@@ -109,11 +110,21 @@ $navbar-hl: $primary;     // hovered and current-page link
   margin: 0 0 1rem;
   border: 0;
 }
+.home-section-post {
+  background: $post-bg;
+  padding: 1rem;
+}
 .home-post-title { font-size: 1.6rem; margin: .25rem 0 .5rem; }
 .home-featured-title { font-size: 1.3rem; margin: 0 0 .35rem; }
 .home-meta { font-size: .875rem; color: $text-muted; margin: 0; }
 .home-featured-note { margin: .5rem 0 0; }
-.home-featured-item + .home-featured-item { margin-top: 1.75rem; }
+.home-featured-item { 
+  padding: 1rem;
+  background: $post-bg;
+}
+.home-featured-item + .home-featured-item { 
+  margin-top: 1.75rem;
+}
 // Takeaway box (from `takeaway` in data/feed.yml): featured items on the
 // home page and the Featured page.
 .takeaway {
@@ -127,7 +138,12 @@ $navbar-hl: $primary;     // hovered and current-page link
 .home-feed-item { padding: .75rem 0; border-bottom: 1px solid $border-color; }
 .home-feed-title { font-size: 1.05rem; margin: 0 0 .2rem; }
 .home-tags { margin-top: .4rem; font-size: .8rem; }
-.home-tag { margin-right: .75rem; }
+.home-tag, .listing-category { 
+  margin-right: .75rem; 
+  background: $tertiary;
+  padding: .2rem .5rem;
+  border-radius: $border-radius;
+}
 .home-more { display: inline-block; margin-top: .75rem; }
 .home-empty { color: $text-muted; font-style: italic; }
 
@@ -135,7 +151,6 @@ $navbar-hl: $primary;     // hovered and current-page link
 .post-item { padding: 1rem 0; border-bottom: 1px solid $border-color; }
 .post-item-title { font-size: 1.25rem; margin: .2rem 0 .35rem; }
 .post-item-description { margin: 0; }
-.post-item .listing-categories { margin-top: .4rem; }
 
 // Hero image (index.qmd): an <img>, scaled to the column, capped at 400px tall.
 .home-section-hero {
@@ -177,3 +192,10 @@ $navbar-hl: $primary;     // hovered and current-page link
 }
 .subscribe-fineprint { font-size: .8rem; color: $text-muted; margin: .4rem 0 0; }
 .form-control { background: white !important; }
+
+
+h2 {
+  font-size: 2rem !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}

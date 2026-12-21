@@ -46,8 +46,6 @@ listing:
 :::
 
 ::: {.home-section .home-section-post}
-## Haystack
-
 ::: {#latest-post}
 :::
 :::

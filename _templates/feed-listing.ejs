@@ -26,8 +26,8 @@ const tags = Object.keys(tagCounts).sort();
 <% const showTakeaway = typeof templateParams !== "undefined" && templateParams && templateParams["show-takeaway"]; %>
 <% if (showTakeaway && item.takeaway) { %><p class="takeaway"><strong class="takeaway-label">Clove's take:</strong> <span class="listing-takeaway"><%= item.takeaway %></span></p><% } %>
 <% if (item.categories) { %>
-<div class="listing-categories">
-<% for (const category of item.categories) { %><div class="listing-category" onclick="window.quartoListingCategory('<%= utils.b64encode(category) %>'); return false;"><%= category %></div><% } %>
+<div class="home-tags">
+<% for (const category of item.categories) { %><a class="home-tag" href="#category=<%= encodeURIComponent(category) %>" onclick="window.quartoListingCategory('<%= utils.b64encode(category) %>'); return false;"><%= category %></a><% } %>
 </div>
 <% } %>
 <% if (item.abstract) { %>
