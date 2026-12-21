@@ -12,6 +12,7 @@ website:
   title: "Haystack"                                  # TODO: site name
   description: "News and notes on cell-free DNA and RNA diagnostics."
   site-url: "https://haystack.blog"
+  favicon: images/Hay.png
   search: true                                     # built-in Quarto search (posts + pages)
   navbar:
     # Site title on the left, all navigation right-aligned.
