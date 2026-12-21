@@ -221,7 +221,11 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   in the template; `data-category` = `utils.b64encode(tag)`, All = `""`), which
   quarto-listing.js wires up on load. Keep `categories: true` on those listings.
   No margin content (`.column-margin`, margin TOC) in this layout.
-- **Home page:** `body-classes: home`. Nav links are all under `navbar: right`. Listings:
+- **Navbar:** all items under `navbar: right`; the last one, "Subscribe"
+  (`newsletter.qmd`), is styled as a button in `styles.scss` by matching
+  `.nav-link[href$="newsletter.html"]` (Quarto nav items can't take a class;
+  its `li` is flex-centered on desktop via `:has()`).
+- **Home page:** `body-classes: home`. Listings:
   latest post (`contents: posts`, `max-items: 1`), the 3 most recently
   featured papers (`featured-feed-listing.yml`, `max-items: 3`, `sort: false`;
   featured news is not on the home page), and

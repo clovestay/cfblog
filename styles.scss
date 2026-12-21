@@ -192,6 +192,32 @@ $navbar-hl: $primary;     // hovered and current-page link
   background: $primary;
   color: #fff;
 }
+// Navbar "Subscribe" button (the newsletter.qmd nav item; Quarto nav items
+// can't take a class, so match the link). Same look as .subscribe-button.
+.navbar .nav-link[href$="newsletter.html"] {
+  display: inline-block;
+  margin-left: .5rem;
+  padding: .35rem .95rem;
+  border: 1px solid $primary;
+  border-radius: $border-radius;
+  background: $primary;
+  color: #fff;
+  line-height: 1.2;
+  &:hover, &:focus, &.active {
+    background: shade-color($primary, 15%);
+    border-color: shade-color($primary, 15%);
+    color: #fff;
+  }
+}
+@include media-breakpoint-up(lg) {  // center it on the row of text links
+  .navbar .nav-item:has(> .nav-link[href$="newsletter.html"]) {
+    display: flex;
+    align-items: center;
+  }
+}
+@include media-breakpoint-down(lg) {  // collapsed menu: sit under the links
+  .navbar .nav-link[href$="newsletter.html"] { margin: .5rem 0; }
+}
 .subscribe-fineprint { font-size: .8rem; color: $text-muted; margin: .4rem 0 0; }
 .form-control { background: white !important; }
 
