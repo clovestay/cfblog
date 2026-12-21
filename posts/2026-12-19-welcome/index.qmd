@@ -1,5 +1,5 @@
 ---
-title: "Enter the cfverse"
+title: "Welcome to the farm!"
 description: "I'm a Stanford PhD candidate in computational immunology, using this site to keep up to date on developments in liquid biopsy while providing my own takes on interesting articles."
 date: "2026-12-19"
 categories: [meta]
