@@ -1,6 +1,15 @@
 ```{=html}
+<%
+// template-params (optional):
+//   tag-page      page the tag links filter (default feed.html)
+//   in-page-tags  true: tags filter the listing on this page instead
+//   empty         text when there are no items ("" shows nothing)
+const params = (typeof templateParams !== "undefined" && templateParams) || {};
+const tagPage = params["tag-page"] || "feed.html";
+const emptyText = params["empty"] !== undefined ? params["empty"] : "No featured articles yet.";
+%>
 <div class="list home-featured-list">
-<% if (items.length === 0) { %><p class="home-empty">No featured articles yet.</p><% } %>
+<% if (items.length === 0 && emptyText) { %><p class="home-empty"><%= emptyText %></p><% } %>
 <% for (const item of items) { %>
 <article class="home-featured-item" <%= metadataAttrs(item) %>>
 <h3 class="no-anchor home-featured-title listing-title"><a href="<%= item.url %>"><%= item.title %></a></h3>
@@ -14,7 +23,7 @@
 <% if (item.takeaway) { %><p class="takeaway"><strong class="takeaway-label">Clove:</strong> <span class="listing-takeaway"><%= item.takeaway %></span></p><% } %>
 <% if (item.categories) { %>
 <div class="home-tags">
-<% for (const category of item.categories) { %><a class="home-tag" href="feed.html#category=<%= encodeURIComponent(category) %>"><%= category %></a><% } %>
+<% for (const category of item.categories) { %><% if (params["in-page-tags"]) { %><a class="home-tag" href="#category=<%= encodeURIComponent(category) %>" onclick="window.quartoListingCategory('<%= utils.b64encode(category) %>'); return false;"><%= category %></a><% } else { %><a class="home-tag" href="<%= tagPage %>#category=<%= encodeURIComponent(category) %>"><%= category %></a><% } %><% } %>
 </div>
 <% } %>
 <% if (item.abstract) { %>

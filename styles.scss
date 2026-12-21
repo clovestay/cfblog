@@ -144,6 +144,8 @@ $navbar-hl: $primary;     // hovered and current-page link
   padding: .2rem .5rem;
   border-radius: $border-radius;
 }
+// News page: the Featured section stays hidden until a news item is featured.
+.news-featured:not(:has(.home-featured-item)) { display: none; }
 .home-more { display: inline-block; margin-top: .75rem; }
 .home-empty { color: $text-muted; font-style: italic; }
 

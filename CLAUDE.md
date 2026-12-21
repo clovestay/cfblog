@@ -54,7 +54,7 @@ _quarto.yml              site config; render "*.qmd"; pre-render builds feed lis
 index.qmd                home: one column; latest post, 3 latest featured, 5 newest feed items
 blog.qmd                 blog listing (custom template); tag filter; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
-news.qmd                 News page: approved news items (feed-listing.ejs)
+news.qmd                 News page: featured news (home-featured.ejs) + all approved news (feed-listing.ejs)
 featured.qmd             Featured page: all featured items (same template, featured order)
 newsletter.qmd           Newsletter page: signup form + Buttondown archive link
 about.qmd
@@ -104,7 +104,8 @@ renv.lock, renv/, .Rprofile
   newsletter.yml         Fridays 14:00 UTC + manual (dry_run) -> Buttondown DRAFT
 ```
 
-Generated, gitignored: `feed-listing.yml`, `news-listing.yml`, `featured-listing.yml` (must NOT
+Generated, gitignored: `feed-listing.yml`, `news-listing.yml`, `featured-listing.yml`,
+`featured-feed-listing.yml`, `featured-news-listing.yml` (must NOT
 start with `_`: Quarto skips underscore files as listing contents), `_ingest_summary.md`,
 `_ingest_preview.yml`, `_news_summary.md`, `_news_preview.yml`, `_newsletter_preview.md`, `_site/`.
 
@@ -220,17 +221,26 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   in the template; `data-category` = `utils.b64encode(tag)`, All = `""`), which
   quarto-listing.js wires up on load. Keep `categories: true` on those listings.
   No margin content (`.column-margin`, margin TOC) in this layout.
-- **Home page:** `body-classes: home`. Nav links are all under `navbar: right`. Three listings:
+- **Home page:** `body-classes: home`. Nav links are all under `navbar: right`. Listings:
   latest post (`contents: posts`, `max-items: 1`), the 3 most recently
-  featured items (`featured-listing.yml`, `max-items: 3`, `sort: false`), and
+  featured papers (`featured-feed-listing.yml`, `max-items: 3`, `sort: false`;
+  featured news is not on the home page), and
   the 5 newest approved items (`feed-listing.yml`, `max-items: 5`; may repeat
   featured items), then "Latest news": 5 newest approved news items
   (`news-listing.yml`). `home-feed.ejs` takes `template-params` `tag-page`
   (where tag links go; default `feed.html`, news uses `news.html`) and `empty`.
-  News items can be featured too (pre-render builds `featured-listing.yml`
-  from feed + news); their home tag links still go to the Feed page.
+  `home-featured.ejs` takes `tag-page`, `in-page-tags` (tags call
+  `quartoListingCategory` on the same page) and `empty` (`""` = no text).
+- **News page:** a "Featured" section first (3 most recently featured news,
+  `featured-news-listing.yml`, `home-featured.ejs`, same settings as the home
+  Featured section, `in-page-tags: true`), then "All news". A tag click
+  filters both listings. `.news-featured:not(:has(.home-featured-item))` hides
+  the section while no news is featured.
 - **Featuring:** `featured: "YYYY-MM-DD"` (the date featured) on an approved
-  item. Pre-render writes all featured items to `featured-listing.yml`, sorted
+  item (paper or news). Pre-render writes all featured items (papers + news;
+  Featured page) to `featured-listing.yml`, papers only to
+  `featured-feed-listing.yml` (home), news only to `featured-news-listing.yml`
+  (News page), each sorted
   by featured date desc (listings use `sort: false` to keep that order);
   `featured.qmd` lists them all with tag filter + search. Validation requires
   featured items to be approved and rejects `note: feature` (notes are public).

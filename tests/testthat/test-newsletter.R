@@ -1,5 +1,5 @@
 NL_CONFIG <- list(
-  days = 7, subject = "Weekly: {date}", takeaway_label = "Clove's take", max_new_items = 2,
+  days = 7, subject = "Weekly: {date}", takeaway_label = "Clove", max_new_items = 2,
   intro = "Intro.", outro = "Outro.",
   buttondown = list(api_url = "https://api.buttondown.com/v1/emails", api_version = "2026-11-10")
 )
