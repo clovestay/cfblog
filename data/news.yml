@@ -4,3 +4,2334 @@
 # a `note`, `featured: "YYYY-MM-DD"` (shows on Featured + home page) and a
 # `takeaway`. Deleting an item is fine: data/news_seen.csv stops it returning.
 # Links from Google News point to news.google.com and redirect to the article.
+
+# --- ingested 2026-12-21: 126 item(s) ---
+- id: "title:6e01657d9fa1"
+  doi: ~
+  pmid: ~
+  title: "MRD and Liquid Biopsies"
+  authors: ~
+  source: "Inside Precision Medicine"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUzZvWGx3NG9RbTdMZHZyTms4LWhXaUJZeXA5ME1IX2p3WGFDclBRV1Fhc3M0aUpveE1NZkZXR0lLZDdqb1VEVGZFTjJzLXNhUTNpa2VzVmYzSE52UXBPYlhZSHlSTGlndnFSNVBZTFVUanp3V2xkMmtIeDlSMDRKLTJwTGxwenZFZFhzR1RyNDc2ZEE?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:49f9a1ed6adb"
+  doi: ~
+  pmid: ~
+  title: "Combining Imaging and Liquid Biopsy Predicts Prostate Cancer Recurrence"
+  authors: ~
+  source: "Clinical Lab Products"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTVuOHdIRWliQzNkTkNJVG5PZkFmY25neXhzU3pPZDRnUFE1SXN0UDMyZGgxd2ZYN1FiUzZFem82dzVVSjV2cHFjbFpEcjU3U1dQblJMbElDZVRiTFBQMVZMMTFFY1VpSnUyWFRMR19nZE9Lbm1rQ3labE9aMXlNRi1RT0tLVmlyQlg1T0Nsby0ybEpldld5TndDMTFmZU5BcU5yYUVBVnNiN3dYSnJmejBpRDBQZ28xOGZKSlo4ZVI?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:fe6bedb88ede"
+  doi: ~
+  pmid: ~
+  title: "Prostate cancer: Combining imaging and liquid biopsy could better predict
+    the risk of recurrence"
+  authors: ~
+  source: "Medical Xpress"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjE4Z2VwRFU3RXR5QThHazlCV2hBSTgxVFZLWXJrMC15U1ZtbElPOFpvb19qd0xQbGo2dlNjZGpJaVY2cUVpLV9YN0dGT2ZVOU9mU3VTVDFsWW5PbkVDSlgzU251WHVyYWdKWXBMei10LTBhQWp2cURfX1FfMDMwd3E4U0Q3M3RZVUJERg?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:4fd49222fd34"
+  doi: ~
+  pmid: ~
+  title: "Grail’s Galleri gains FDA approval as first multi-cancer detection test"
+  authors: ~
+  source: "Fierce Biotech"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUZ2RVQ3d04yMlVYMmtGQWxQQlVENXMtTGd2cXRjVGlVWk5uYW5IQnNaaGd4TFhBd3NEMXVoYTlSenBmeHpTZzYxT2JMSmNEWDd5NVJqM2J5TWxkSFRVUWRJbFRnMkM3RXBrMVhsZ1NEVDhyN3RETXV1YlVLOWFXeTVxa0d6RlM1Q2x4bWxiRVBwR1BIQjRJYlNQRlRFTnhTa1hOeXZGajY?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:40fda92920ef"
+  doi: ~
+  pmid: ~
+  title: "Analysis of Liquid Biopsy Market Segmentation Highlights Significant Growth
+    Opportunities Through 2030"
+  authors: ~
+  source: "EIN News"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb1JpNFZLVjN0Q0V0endwenVFb0xaS3ZhU3lrdG85MHdFTFNCZlBUUklOdmVKY2dfVnVjQ05NWlZxYnZ1VW9CdW5sSzNOMjZPU3R0TzA0ZEo5X1VaUkR6X0VqbXA3MnRsZklGU1pvTmItQzFUcElsb0lfT0pNc0hJcHlTWXdfQndPbHg4LU94TzNSdmNidk8yV2NfUVp4UE9YT0laYjRNSk85Y0t2OEU0aEhic2NLcW9KSFBocE5wRUQ0RlZqT2lMb0tOUFdWWHdWNV9YYlg4MDgxQ3lN?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:48b817174a81"
+  doi: ~
+  pmid: ~
+  title: "Guardant Health, Pheast Therapeutics Partner on Immunotherapy Early Clinical
+    Development"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3VhQWFTejBSdWdUSmNHd183QzFWejQ4bFBEbWVnWXBIVmltaE9hMnM1a2UwRVdZWlhMVmhMc2JMZlZlWm50TFZNZFIwWnZwYVRCNFRFVnZGbzhZM016dzQxWTdLUkNMeFJOOFdORDk1NklXVm53cVd3b0psd1o1c0N3dkZ2dlNjeVRxSkxQUlhQQzdYXzdvalJ0anpRQXlIeHdvUWYyUkFlXzg1eXVmVTF1bHRjVzQzX3Qw?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:2d201be97a23"
+  doi: ~
+  pmid: ~
+  title: "What are multi-cancer detection (MCD) tests, and should you get one?"
+  authors: ~
+  source: "UT MD Anderson"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHlvZjN1akJZWElYYnVKeVJrX1VPd0ZmcHhoSUZTV3NXVjZ4SDlRRkhxcmpMOVhubGs2SE5JSVQwWUU0cWhsV3ZTd2xFRE44WElxTGZEb0ZNMGNLN2tuSXhGcXgxZzlpdWs0a3lQMWMwYVg3WHdtREpLdU5KcTVaS0RYV0pRSDRGb1QyV0ZRTkNtZm9QbUg4QnJWUldYdkQwYlJhZ1h2dWlfM0FndXhZUDBuTE1Cc3pCZHpTUmZ3?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:fe2089455308"
+  doi: ~
+  pmid: ~
+  title: "Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic
+    Pancreatic Adenocarcinoma: A Case Report"
+  authors: ~
+  source: "CancerNetwork"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmhNcHFybkppTmk1aUF4aGdEbm05Sy1OdDNYTDE1ajNVVjhuRWxiajZDbVpDamxFTDhRVndkS0VEVVVuTzFkOXk1S0VCSU9XTFdtdVE1Mmo0MnhiWm5ZeWxTNFBFYmRMQjk2ckdXNk9rd0dBWm1yWkx4TG1UU2oySlFqOGxkd3UxZ2g0UVAtazE2NGdaZ2tXc0NrV3hEbzBnQ1pHVjJrWGZ6TlMwV2NxZW1ROFhvdWc0WXJ6aFBHSkJRYXdmS3ZjTlVhazZRNlBINkloTklabHAxOFY0b3FiUmMyOEdCSms?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a9f57f3f6415"
+  doi: ~
+  pmid: ~
+  title: "FDA Decision Makes Grail’s Galleri the First Approved Multi-Cancer Detection
+    Test"
+  authors: ~
+  source: "MedCity News"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLWdMQmJ4RXFVRVc0LXdFcUZwUXVQVlBWcWdRTkhrdFR4QjJVeV8zLWJHNFd1eXpEb21lN2VRa0ZSUzRRX2VfOHRCd0QtemlaaU50cWdFby1YWXpDcVJMaFVYNjBOTUdSMXFTVjVOZzlxNFVnTDRUMUkzMGJxUEJ1dlFkMlFwMmN0TVJYTmJPYXB6OG5fM0RfbFpCN1NmWnpBMk1NVXNVVURfa2ZJeHJ4MQ?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:985ff7d6f558"
+  doi: ~
+  pmid: ~
+  title: "U.S. FDA approves first multi-cancer blood test"
+  authors: ~
+  source: "CBC"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFRqc1NyMTFpN1ZBamM0RWp6SFFXWEI0OTZlcVJoNWVTYV9YLXQ4aVlPLWJQVmNxTUZjVFR6WGJhdGVFdnZoYm5uWXpIOGxra203VEI5cFpZVDZFRlBwMXM0Ul9oWFY2SkJaLWdxNEh1bWttSFU2SWp0LUw0OFpYTkxmU1FqdDRyWW5uN2Z6TUhiN0otRmtsOXRpVQ?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:67dc0bacad12"
+  doi: ~
+  pmid: ~
+  title: "Blood and Urine Tests Found Tumor DNA in About Half of 77 Men Newly Diagnosed
+    With Prostate Cancer"
+  authors: ~
+  source: "Medical Daily"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHhRTml3UEpuUVoxb2pfaG5hZ0wwZnhrN0VBS2xRcWtyQ2FhbU5MWEcwS2dPZlRfMmt0ZjlYUnZGa1U5S2hDcXM1RU9HVVVXTWVSR3Z3VWZpYWRIWGdpYkRwbF80U1c5amI5RFVCa2l0TktVdk1UTmNqSGhRNU03cGdKRXFTdUVicmtORA?oc=5"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:5f77e74f077a"
+  doi: ~
+  pmid: ~
+  title: "Key Takeaways From SABCS 2026"
+  authors: ~
+  source: "Breast Cancer.org"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BQ3lILVNSLTdFQ2hnVGlQdUF6R3l3NWNZSTMyUmxBM3hiUzMwSEVOSkFOdW9Xb3hFN25nM1czaGpCM1hEdEtWNUpWSUVWSENMM1h1OWU4VjNoWmtPQkhRMHJUWTc4QQ?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:9b5648310405"
+  doi: ~
+  pmid: ~
+  title: "FDA Approves First Multi-Cancer Blood Test Galleri"
+  authors: ~
+  source: "조선일보"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGdzMGFmMWx2V2tmTjlNQkprS0xwTXpXZE9ldTRFV0ZIYUN3al9DdEhBZnJzUEN1cnhZTDlCOTZXSWlJSlpXaHhiajdqWXFpdmtpNmZRVDZ0Ymx3elRhb3dRTzVmM1JBcUt5SjktS2wyNklicGZVdnFOal83S014UEs3VWt3QzVa?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:7362096da83a"
+  doi: ~
+  pmid: ~
+  title: "Liquid Biopsy for Cancer Diagnostics Market Is Projected to Reach $22.99
+    Bn by 2030 Driven by Robust Industry Expansion"
+  authors: ~
+  source: "EIN Presswire"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMmh3TlBKVU5CQ0lWczYwTnpOVGJuc0xlc3VkeGZLTV9mV1hyTk1qb3gtRVJkOGtiZGx4ZkRvc0RER3BzeUhyY2tkWlJKQ2NUazV1a0ZyX0VPeXIzcWpzbU9iT2NwemRRa2pDcWFlZV9YWG9IVy1rWkVsRzNpX3JOUnNEUzIydTFocU5CazdOWjVLTldOMHJtS2c3SlFaQ1ZySE8zcXNCU2syWDFPRENMOU9yWWY0Tm14MWJSaHdmbmJmT2JfUlRjLVNtS2FiWjlPVzg1eU1xUmNJMzVLd1dtUzNOaklJZnlJSlNtTERLbGg1UTUwSjRVVg?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:b3d6118a4ce1"
+  doi: ~
+  pmid: ~
+  title: "Review Maps How Blood DNA Could Track Diffuse Large B-Cell Lymphoma"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY0lfZmxvZGlEemlpM1lJUlhyLUlraVVZdlYwNG9RYk85V3B6djBfdUVURXZmenIzMmJmMExhajRweXZ1MUNHUFVPMUNIcmNIOEZVcjMtcUxkc1pEMU1CbzIwRmV2SzZuS1Z4OHB1Rk5Jb2hmMFh3NXVXQnl1QVRadGFiay1JdkdMdmJBX3pPYnNFa0N6eTA0?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:1f764ae2add3"
+  doi: ~
+  pmid: ~
+  title: "SOPHiA Genetics: Growth Is Accelerating, But Profitability Remains The Real
+    Test"
+  authors: ~
+  source: "Seeking Alpha"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHMyREo5YTV1UEZKSTlIVnQ2WFpRb2NldDROdnp2WE80TE1FQXkwd0s4bVB1d2Y2cGUwNjg0eVY1SnV6RWc3bVR6dXRBVlcxaVhscTVUbmhWenduNWl4V3pPeHhNU2o3UWVfeFY4bEFIM1haUko5czdQTmc2ajVzT0h1NUowQUhxTzF1TUJ0dnNZdEYtLTFVQmRodmpBam5nd2NHV09yTUFXS1U4SHd1bGt1emo2NGxwcTRJ?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:2b87ac5d8299"
+  doi: ~
+  pmid: ~
+  title: "New technology detects tumor mutations using just two drops of blood"
+  authors: ~
+  source: "Medical Xpress"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdktFeEhPQTNpS1lxTVhWQUs5SE9uYTdfdHdWYkVvUEg4T2JhdmhzamFIUktCVW4yUWFEbGliem54Vnp6MVVrUTBHYS1EbzZsQ2NpSFp6MndCUlBJOHo1RlFCM2VpWklwdC0xc1BPazNxRklJeExuTFBSZGF1OWtjUGpn?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:6d12083e9fc0"
+  doi: ~
+  pmid: ~
+  title: "Guardant Health and Pheast Partner on PHST001 Cancer Trial"
+  authors: ~
+  source: "Voice of Healthcare"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVIzRlhIODh1YURha0ZiOTRnUkxPcHRjdEl3OXF1ejRpUHpqY3Z3RWQyMTgwQUpid3F5UmdlaVU3ckh4bXBRdUZqREY3Njc3NVE1TEJmZWgyeDNqb0FWM1BScVJjZW4zVjFuUDFCY2Q0OF81M2pVTVFzZXlxbTAtc0V4RUZtMEtVQUw2cENoblFKTUpPSUl4YVp1ZTE2XzhhXzZYcVA3YjhaSG5yYnZoOXNTWWtHVzhDMy1FdENlYWttMEwx?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:f04d4dda60dd"
+  doi: ~
+  pmid: ~
+  title: "Dankook University Hospital Opens Precision Medicine Lung Cancer Center
+    to Reduce Tissue Biopsy Burden"
+  authors: ~
+  source: "헬스조선"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOTFGNXlGQXgxWk9aQjBPWUVMbWV6WGpYLWtUdF9YZEItdzRrOUtTd1FSMDNkdmlLZHM0NHpSYTJzWmtybHd5dS1TZUJfeTl2Z2V1M0duSkxKRzJjS3Mtcnhzam80WEJXRXhDRmlMQV9IczZDTDZPeG9EN0UyTm4teG5uQ0VwSEFnS2c?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:8ec12c21e101"
+  doi: ~
+  pmid: ~
+  title: "According to the Latest Research by The Business Research Company, the Global
+    Lung Cancer Liquid Biopsy Market"
+  authors: ~
+  source: "EIN Presswire"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZVpYdHZIRVlzSkR1MnBCMEhpWVJKbGJUQVVGZEdyMm52X1cyVWIzVmJtZkdfUWw3aUZSQnBwYnNIYnJWMDd4aWNZS3Bua1VFc1h6OFB3dFo3dTljYlpXNEpqdXktME9jeUNCT002dFB3ZVQ2QWFZRWtxTWhRNDE3RTRsUUcwUjVGRXZHUVlzdVFPZ1FBZWc0WXlZNDdOWTh1cjF3SGI3aEt2UzlwRHVqZ1R6STdNNXNYTHhoTjhneWFxal81ZExnZ01iU3lkbkN4VWxsOGFQTVNJRG9STG9sQ0dhc1UwdmhxTnZaNQ?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:69fe517b2839"
+  doi: ~
+  pmid: ~
+  title: "Guardant Health partners with Pheast to guide solid tumor drug trial"
+  authors: ~
+  source: "StreetInsider"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanZaeXpLWGRrV0lkUjhGSG5QcUd4NF81anhtMmcwSXNMb2NGbEVBNy1KMVNfN0gzb3loVXJINmhKWFNDY2RrcXNOSjdNeHgyU3k0S25tT0NDWDFDQU85akJHbzVvZE1yazMzbTZ0eE9GV3pOREx1Mkpjemc4LU1oS2VGcDRBWVZjc3BBTUFoX3pYQVVGYlByLWExTXpBcGdsbDB1MUxlc1VJWndNNElTUXlhWFQycnZvYnVMWExGNGtVejJQVkE?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:662c8eff5e10"
+  doi: ~
+  pmid: ~
+  title: "Cytogen Signs Exclusive South Korea Deal With Mentis for Three Medical Devices"
+  authors: ~
+  source: "매일경제"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53ZTRnTERPaVh2Zm5UZ2FVNDRieEY2blc0dEFJeG9kd1Q3bUFPdTJuTG5obmotOUowTEtLRlY1aUtNV29RS2g5U2FaUmg2Yjg?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:e90a106a2649"
+  doi: ~
+  pmid: ~
+  title: "Grail's Multi-Cancer Early Detection Blood Test Receives US…"
+  authors: ~
+  source: "Longbridge"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yeTdIOU1QVnVDTjRMYy1XLVRJd1hYVFVocC1TNTN0aDhacFNidzA3cDYtVVl4RjYwS2tROTgwRkwxRG9uaDNjMzZyMGlxSGpZdWc?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:6a1cf02d514b"
+  doi: ~
+  pmid: ~
+  title: "A blood test that hunts 100 cancers: Galleri gets landmark US FDA approval"
+  authors: ~
+  source: "India Today"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVDM5NV9HRlhQeUVlYmlvdlowNk1vRzV6d0FUaHo0TzVhRFYxa3ZPcloyTml3Yk1NbnFONHpSZnVhMzBxOS1iYnBXT0tjbFk0Ml84Y2pXWHRfcUNQY1hGWFMzTE1iUUZVLVM5Rk9UU2tlV0JuZHhuQnpJemZ2SXkxU3ViSHoxN3RpdmZhVHFVLThGS1V1NERiUlA4eU5sUmlLaFJfQ3dNT2xNa0FySTJ6RmtYSdIBuAFBVV95cUxQdlB0a1BDcnpoNFRaemItQ3FqZ254WmtQZWdhZmktOG5vRkpsZW5ETEk2TVFraEEzdllHcTFWTDJQel9CelpEZVFHcWVHaVlGYkgtLTlsRWJmUDlEemxUaXFpQVl0UXFMVWNlcWRadXBrNXdjOHVoV3BVT2J6WFJsMU1mZUVzWGdPYTIzUzJhVXd4UzgyU3hvWmJBcXB5RFplVEhRVVpwVlpUQ0hSaWgtX3diMlpXcmpR?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d80e7ad5c374"
+  doi: ~
+  pmid: ~
+  title: "Peptron Jumps 11% on IT-CHEM Deal…Rznomics Weighs CB Issue[K-Bio Pulse]"
+  authors: ~
+  source: "팜이데일리"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN25FWWp1eEY2ZmNCaUVIZEcteTZMS1p6bmRPR015ckFwemdIVGhTYmxDbm1KN1VMOERHaUlEdloyaWNyb3V6S2c1TVQ2dVYxOWZ1ZEdlYXNKZzFxR3prMzdTdlQ1eW9qcjRzT181WmNYWElDbmVDYzFLbE9JSS1wVmdyWQ?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:f1c3dcc672e5"
+  doi: ~
+  pmid: ~
+  title: "Iovance Biotherapeutics Presents ESMO-IO Data on IOV-3001 and Lifileucel
+    Comparisons in Advanced Melanoma"
+  authors: ~
+  source: "Quiver Quantitative"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaDJNdU1mVWtUanhhTXB5M0tvTGxjcEtTclhYQmNfT3U2ZzFCODN6b3RnTWZQbmFLeXVFX0pnY3pNWllkSjk4cEpwM01ta09nSG1oTVB2VHZmZHg2Z2V2Z3lYUG41Tm9xSU8wekF1MkFZOVhfaTJvTUtyVWZwNzhmenNfS0VBa1VGUVhsLWUyaEpXdGg5dW41T3BUSjAzUE51NGRTVnBTQW5tRk1XRDQ1dW94RHpiM1dveGR1N1BwUk1HRmo2S0RlTUJQNXNGeWNlWWNqSg?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:2e51920ef43d"
+  doi: ~
+  pmid: ~
+  title: "Beyond Routine Blood Tests: New Biomarkers Offer Clues to Cancer, Alzheimer’s
+    and Heart Disease"
+  authors: ~
+  source: "The Indian Practitioner"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTEF6X2x3TnBVQmdQYU5wRGtlMXZLOEdLVW1heGlpaDJ6RURWQ092NmIzTElLenBJYW1JanBLcWlfeUE3YnJOaDE3UDh0OHQ3NTUybEJIanNfTFB5OGdFM0VBaS02OGxZQTBxdTJkLWxnOUROV2JIR01rLUNkdmhmMnpONXU1YWh1NFJVZzJFMVplMDlMemI1OC02Q2FzMEZOYVNVQ3FmR0VCWHpwQzJFTTRHaUs5UnIyY0FoWUJfdGdaR1gzZkE?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:1bad54d29812"
+  doi: ~
+  pmid: ~
+  title: "Galleri Multi-Cancer Detection Test"
+  authors: ~
+  source: "ClearIAS"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCRlBsNmhPX0NEeW5KRXpKUE9IZUpoVFhvdFlUeV9DbXlNTUszN0Z6TkZIVFVuZ1pTN2VTdXlqVGtNS00tU2hwS0ItS2JjMGNLMkRlUnN0VzlTM2k5QkllOGV0NlRyMC0tTTVNQUdn?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:bf567efc99f7"
+  doi: ~
+  pmid: ~
+  title: "Somatic Genetic Testing Market: Industry Growth Driven"
+  authors: ~
+  source: "openPR.com"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3RWdjIxdGVjeVRFZDVGdnAzSTlqTjAzLWVuNkpvczZ2c2hNdV93RzJMSEhhTWJDT0ZlTEZrRFJ0LVExREVJUlZPaFN2MFpTM3ZQcnZrZ0ZYWk1ab1JseG93QkNBYy1EWERPa3RiUGpBdWFRVlpaeDA3NERpcXRZY2dYNGk3NUdUakZ5VUdmVDdRdnc?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:5bb2630f4c9b"
+  doi: ~
+  pmid: ~
+  title: "ctDNA Drop by Week 5 Linked to Longer rPFS in HRR-Mutated mCSPC"
+  authors: ~
+  source: "Oncology News Central"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblYwN1lpVW5nRDhhQ0JfT2dDTnJxSi03Y2lEVjN2NEJRNkU4eXZhdlR0TFlaT3BaRGxDUVllOUdOTWNTVF9YOTZJanRHTFkzMTkxLTVUN2pNWlZNNExFT1pjXzJieUJNSnY1TDIwamJlN1kycTBaRWI2dGllSy1DQ2d5d0V4Yk1lYjhEZ2xGRWxRX1lIT0tPSUtxS3FwZHpTcl9oZjR1ZGdIdWxveTRXZl82YXM2Snc4b1k4eFdIOTYtdw?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:08fb64fbd8a7"
+  doi: ~
+  pmid: ~
+  title: "Tumor-Informed ctDNA Assay Performance in Head and Neck Cancer"
+  authors: ~
+  source: "OncLive"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+    - methods/technology
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ada025ba31be"
+  doi: ~
+  pmid: ~
+  title: "Despite FDA Approval of New ctDNA Therapy Approaches in 2026, Implementation
+    Remains Challenging"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGl5MjUzeHlZSEVleU5nc2JtNDJyR29sT0hzTzJaa1d6LVZySDN6V3lmQ2ZvQzJBOE5JWGRPUGlpenE5bmExNVYzVWNzUC1UclNPQUJCN1pOb0lCcGM2UVFwOTJOMG16MGw4azd0eXhDUm14NzlaTmY0WUxrRE5jQUVrZVZHT2VHRlVraU1BanR4Z2M1Njc3aU14cjRkQzZKanlaa3ZwTUMtTUNVRGdQeEx4UFd5YVk?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:deb689ae406f"
+  doi: ~
+  pmid: ~
+  title: "Venetoclax Duration in AML: Dr Borate on ctDNA Findings From OPTI-AML"
+  authors: ~
+  source: "Targeted Onc"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zTVVvWElhMjd6WTNBT2NJRnJ2UUNwTVliMzBNWUJYTUlYZkZYWmhRMHNVMGY1alFzWTdVUk9FSFIzcjdJT2tCbjZLa0o5b0pVSWFaMHp5QkVia0EyUXFXeFVRYkVZOTdVUlFfLURZcE40QWpEZmhRVw?oc=5"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:62c906f4f546"
+  doi: ~
+  pmid: ~
+  title: "ctDNA, Oral Therapies and Cost in Breast Cancer"
+  authors: ~
+  source: "Oncology Nursing News"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzNaRTBuWjY0aWZYNW1lZlpFMHczdkw1TnpIbnBPWmJSTkhndFVxeEJhamhIWGh4THBIc2xzX19FMVBTbTlISzhWNGc5SG53UTB5N21YNmE3MmxpSVZpdUpZb19Yb3RRNDliWlhTVlBIQlVkVXUyOXlkUHZFRXBGZlRiRGVHSWVwbVE?oc=5"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:3872394041d2"
+  doi: ~
+  pmid: ~
+  title: "Yelena Janjigian: ctDNA-Guided Adjuvant Immunotherapy Achieves 85% ctDNA
+    Clearance in dMMR/MSI-H Solid Tumors"
+  authors: ~
+  source: "Oncodaily"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04MUNYbk9BRW52Vi1qckV2NkVQSWcyWFZUQlVPOE1GNU1GM2t6VGRtczBOQWh3MXI5d2pHX2NQZ1VlLVdqb0xaTEJxUFRRSFpibGdaZWVvMThma1BmRkdDRzl6WXozVGtT?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:c56bd51cdf03"
+  doi: ~
+  pmid: ~
+  title: "Hybrid biomarker score stratifies high-grade recurrence risk in NMIBC"
+  authors: ~
+  source: "Urology Times"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3dUc2JFZWNHRFQzeTNkUXI1OFJ2TlFQYWhLaEM1cEE1Y2o2VllXRjVlR1MxdGFOS3Azdkd3Nk1YVTZ3aGt2WWtOeDdEUzdDdXQxeWhBbmd4UVRGSDdGVGZxSUE5Q0pGYkFhMnI4WWVBUlpoVUhXX0NEQXpEay0wdkJGWThjdHZNSFRMcy01cUl0TEI5VXpUTjl2aEllV3N6V2F5dGZB?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:1d50fdf2cfd0"
+  doi: ~
+  pmid: ~
+  title: "Choosing Tumor-Informed vs HPV-Directed ctDNA Assays"
+  authors: ~
+  source: "OncLive"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU0TGZ4WWttZHZGREdnMk5nRXc3dnBTeDM4MjBEbHoxNW13U3p0d0tJTHFXX1FNOWZCakV1OEkzUVdvZzltYkxRV3A3LWI3cFlZZ295djUxN3F3dHYwbExYaElPQW5jU3NiTXRJNGk0V2tPU292X2xxXzB3YVFqTGc2QUo3Zm5y?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d139580ea7b7"
+  doi: ~
+  pmid: ~
+  title: "Dr Borate on Tailoring Venetoclax Duration in AML With ctDNA"
+  authors: ~
+  source: "Targeted Onc"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQzJjaVc0b0JfdEhhN2FJR3BIaENLYUFJS2NMblRQaFdVMzlBZTVjT0IteThsX0tnS3d0NloyWEE1MGUyYXBUd1JOUW5EMU5nLWpSVEN3UW0xZ01zbUNmdHljWVRCY1VIdXB0ejJCdk1PeXZHTV8zRkxnRmVLRmNpYk5rX05LZUZjNXdqT1lzbG4zb2R6QVNscQ?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:53e8394f4ab5"
+  doi: ~
+  pmid: ~
+  title: "Review Finds Post-Treatment ctDNA Signals Risk After Esophageal Chemoradiotherapy"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUpOMTllOVBueGdwYmIwQnJwTkZHeTZoeHJnX0kybzVMeHREWXFTMlJsa19BR1ZOY3c4MnFLX0xOZDdaaVJKeFZ1eVNoRG5uRHRBNnRteklGeHBYYVFJS3VKc1NyVFBpeGFxRXZlb1JpWTd3S3hiWl9rVXlqcVNpOFlmSDFZaFNOZmhIQ1FyekRWUzJ3OVFWOFk1VEhndGtNYmQ4N1piYnhUUQ?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:eb77c22a65e0"
+  doi: ~
+  pmid: ~
+  title: "Raghda Ibrahim: Circulating tumor DNA analysis for disease monitoring in
+    childhood cancer: Moving towards clinical implementation"
+  authors: ~
+  source: "Göteborgs universitet"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT2xkWGNJSk1sLWpsTUlLOXBWcGt4MnJXUUV2TlpFSUNWX3QyUHhqXzFHa09OTklFNU5JWW44UWRmT1VNMTktX2hVZDFPdEJFRGhJUVY1NzlfemN2a05OSTJvNk4zdmxpQmhuTlRGbkN0N010NS11eGl3Ui1DTnlIemlmMjBGQWFxeUVsRXRWRmx5Nzg1UkR6V2V2MXhvNmxYXzdkWWNUZEdURmtoUG9Cd3NOZDdGcXppeEo2MkJxRjdfN1ktTmRHY3U4c1RBUzFPb3JlLWlhTkRYUElWMTFNWTB5UDlNUGhDdXc?oc=5"
+  published_date: "2026-12-14"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:8d84b4f5a23e"
+  doi: ~
+  pmid: ~
+  title: "When Is It Safe to Stop HER2-Targeted Therapy?"
+  authors: ~
+  source: "Medscape"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUFh6QjdZcElBTGQ0Z2RySGF4YlhpLXlKenFvb2lzSWtNQlVHZ2w2dEFWZHFlcXI1S3VVVHdqOC1hRzl2T1hVOEVlNlJTLWtFRHZBNXRtSzQwdmd3Zm9PX2V1RExhR0dNd3BaSENNb0I2Q0tVSlB3WjQ4Qmd1OXRPc01MREY0Nks2ZmxyOEJVN3d6YW8?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ba11af3e77af"
+  doi: ~
+  pmid: ~
+  title: "MRD Testing Enters New Era in 2026 With First ctDNA CDx Approval, More Sensitive
+    Assays"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHU4NXoyU1pGelRyU3VjeVdjY01LYy1BTjh3NmZHV3FIWmVFeTRJbEFfcEZwaVVYd0VYazkwd3Yyb3B5bVJmNFBvUDF0c2xob1dvQjRvV0p5aFBnU3M0WUFTUDYxbVFnMWdodGtaemFOU3JuLUtucmFVRy02a0hXYUxIREdhYmhMMS1zV3lpME1UUXVER2d6NWpaT0tqTzFPWE9Lc0lBQQ?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:b45d65fdb438"
+  doi: ~
+  pmid: ~
+  title: "6 Key Takeaways from SABCS 2026"
+  authors: ~
+  source: "Breast Cancer Research Foundation | BCRF"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OVVVUdXlWRlVFSDc0c0JMeDZCOE1KbjRNWXM1WUlCWmY0MU8xRmZCYksxZWEzeEVIUjVNallJUDVBWjIzTDFHLVpjMmthNjNGTllHLV83VkdFbURLbEs0TUJZNmNSb2tM?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:cf5a67a42295"
+  doi: ~
+  pmid: ~
+  title: "Emre Baser: Exploring the Role of ctDNA in Guiding Treatment Changes Before
+    Radiographic Progression at PMWC 2027"
+  authors: ~
+  source: "Oncodaily"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNWZZLXlzTE5pQjloSU9TQ0FtSnBXMHh0SHNVck1yTkNtdzNHdERuNFJBbVl3clJQa1JvYWJ4aFZxNGxVQU9LTzdXMF93aEJ6NGItdDhtWTVJQQ?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:2b86943643e5"
+  doi: ~
+  pmid: ~
+  title: "Where Does ctDNA and MRD Testing Fit in Head and Neck Cancer? Decision Points,
+    Adjuvant Therapy, and Surveillance"
+  authors: ~
+  source: "OncLive"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODhTYUJxcG85ZDRVeDFtbWN4c1RxS1Q3V0dtUUxCWVBoMU41UW5hNktLR1hLTTJ6MS13ckxVZURNeDRLd1RsVHdNVElyNzdMSjczeG9OVXppR0FMV1JrdXFtVXYxaXBtak9sdlRpdEFReEk4NDhkQ3Nib2kycDVHZmU2b1F0cU5HY19peEJjeWhqd3VONktOSGd6eHFsRGpnR1EybDRDQkl1TnpsR1BQMkE5aklFeDdpSFhfWUFPOEdQRUlwdkZHVU9B?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:388beda661e2"
+  doi: ~
+  pmid: ~
+  title: "Phased-Variant ctDNA Assay Shows Promise for Ultra-Sensitive DLBCL MRD Monitoring"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2o3Ylp5Q2RZUy16aFFJS2NsQjNSYjZvSF9KeGV0c1dZSDFndnhRRVBLQWNpc1VhRlpwV3k3a1g2UU1BcDdjN3lLN0JWU0RoZGhDOVc5SFFfb2ZuYlQzN0xYMzRoME9OQmdUbG1Xa1RwLWxneU9INGhaWTdubF9OcWxvYTZnb3lMSkJSTXViZm85dw?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+    - methods/technology
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:be6d287e9612"
+  doi: ~
+  pmid: ~
+  title: "Gilberto Lopes: Can ctDNA Detect Lung Cancer Recurrence Before It Appears
+    on Scans?"
+  authors: ~
+  source: "Oncodaily"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE12TXRqVkV5ZXZOaXpPX1ctSUhVczliamZYdDJnUWxQRGptc3FfZUZ3S1RCaGNQV2h1MDJPaEg3RGhiRFl3Z0tPUkJtS0owM2tfUGFYdk9CTFViV1dSdlZjc2o5VDFnZ2t2My10bjRlVDc?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:00c6e473f506"
+  doi: ~
+  pmid: ~
+  title: "WGS-Based Version of Haystack MRD Test Shows Ability to Predict Distant
+    Relapse in Breast Cancer ‘Edge Cases’"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVlfUFZYX1VZYTlseWcwYkFXc3gxeTlQWC1TSHpmNFpTeFFkQV9odDN5YURYQTVrUmtlRGRaeThRWEMyWW1DdlBIUTEzQVJIUGI0WHNPUEVjeGRvNUp5M1hNQ01GMnJtS3hhdzJlNE03NGhqSU9qZmR1QXd5dlV2bGQtTjlLN3FDYTlGdWZ6S2FIU2h5M01iQkpHbHdDTjBWbmZkWnltNzBqeFpEci1VdEV5QW00OHZfZkE?oc=5"
+  published_date: "2026-12-14"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:88aa751d8ec0"
+  doi: ~
+  pmid: ~
+  title: "Myriad Genetics, DoMore Diagnostics Launch Phase III Colon Cancer Trial
+    With Multimodal Dx Strategy"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDNEQ2RWdTB5VTZ6QWZGMkN1eXdqNkRLdy1uYzdaS0hpS0NCblpQbnplSk5fb2NmcWp5SlE5RGFMYUZlRFNvOUpoRGZGMHJfeVMwcjRVamVLTzB6ODRoTjVqWkdyYUtlUDMtZXlNNEk0ejF0MTR0THZqUTRSa0JtQWVIUkR2aDBVVUN5c1dPLVRQUEJKeE1wY013NHJrVzQ?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:99ee78f03c0c"
+  doi: ~
+  pmid: ~
+  title: "Review Links Tumor DNA Signals With NMIBC Outcomes"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYjY1d3dLbFVDNy1UMDFKUFdHMmRaNmx4RFI0REplVzJwTHZsTEIwVnBrMHVSTnFjd3M0N3ZnT1REY19uTkVwTS01ZEVoa1lWTnlrWDduNHNuUFMwa2ZPbU1uOXdWRnU0MlBCZThTSW9LcTR1NXJOSGlCMVZKNkhhWA?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:82c681afec78"
+  doi: ~
+  pmid: ~
+  title: "Chugai wins Japan approval for Tecentriq in ctDNA-guided bladder cancer
+    treatment"
+  authors: ~
+  source: "Indian Pharma Post"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDJQMDVkeGtGbk85SEozcjk3TC1FQXlvZVZVYTFFTzFFV3FRT2ZaMjRBa01UVGgwc3NnU29iQzF0MzhEWXhtU1FUdWRudmpNWWNJTkRBeTU5Q3lXVGplQVRkWDY1TTZYNXFpZHdhUjJEbVZaSE9ReDhoOVRpVDRHMDVWZ2s2d0s1dUdIbmhjOHNGRzJ5bThGd0pMMmk1MVhvMWprMUczVTJyVjZRQWh3NXBkN2I1dmF2S0FPM0ZwVkxQSk3SAdIBQVVfeXFMT1NiNDFIQmhSUFQ0YWlsTGtCSW1vdzZjQ3l0dElEdktZYjVkNUg0bDI2b2REVzgyQkhROW1MTVJjLUp4Ynllb1l1bk8xWXRFZ2JHVTFjcU0zb2loV2VFUTAwUnNzYjFza1Z1T3dYQkVmTVJ4Q1JxN29kZ3NxTW5CTVZ3dnhuTHcybU1tNkRsZ3dzYUd0Nk9sNHk1dlNEc1FNN2VnZm1YcTRjVENiZEpMUndFa2wxRHJpZnNhSXVBM2o2QzVMb0h2a2hOd2ptZUtyVnln?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:dab4d20671ad"
+  doi: ~
+  pmid: ~
+  title: "BillionToOne Launches Tissue-Free MRD Test With 96% Concordance to Tissue-Informed
+    Assays"
+  authors: ~
+  source: "Clinical Lab Products"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzR6UGdiRXA1NjFxSzJDbktTSmttX2M1MjJyb19QZEZsUGI3ekczTEtzTVQwbFVsc3BwX1YtZWVHWFc5NkNDNDZxakxsc0lKalhzNGtDR3VFMzRtWGxsazlTTm5XRGhIMzF3UlNTR3pNVTEwS3g2amczTEhaVjZVZnFDQTdkaEZKWFBkQ2xHemtVUzJBWVltRmFyNEl2WERiQkw5TUt4UGlGZ2s?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:81439b13b0fc"
+  doi: ~
+  pmid: ~
+  title: "Personalis to present NeXT Personal ctDNA data at ESMO 2026"
+  authors: ~
+  source: "scanx.trade"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUk4ejM0OTlZaDFmU2MxbG9rOVA1bUtBRXlVZUozWEpXOEQ4OFMyck5oQmtJMkJlZUlBMjNGazBtVHctRGtBWkxZR3dJVldVMGd4bkxtN3dOQnJ3ZV9ma0xSX2hKeDBzcDdDTHlCbU5QcnNTc2Y4YS1RTkdkTVBrUGRmRU9ZckZpWUJqWXdiVWdkc25MYUtnRlI1VnZkUkI1ZDlfVk4teXdJYnhFcXM0?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:daaf7df51ec8"
+  doi: ~
+  pmid: ~
+  title: "Natera’s ASH Program Adds to Growing Evidence on MRD Utility in Lymphoma"
+  authors: ~
+  source: "BioSpace"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0tLVV8xQ2plbW9JNU9MeVo3MjdLLWp2X2ZkSjN0QWd2TkpCaEhDNHhiMFdkQU4xOTV6Zm5PRWUySWZaNkRzc0xkU1VqdUFONkxTZWRCd01saUtJSE84LXE2dnhoVUpldWpEendkYUpNeVlWZUdzdVRCU1ktbHFQUm0ybDV3ZEk4TXpHdDFzSlJBYUZGRUNQS3FVZ1FtVk42eFpLUmY2UWE0VmIyckN0MA?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:3bb781b7c33a"
+  doi: ~
+  pmid: ~
+  title: "Myriad Genetics and DoMore launch Phase III colon cancer trial"
+  authors: ~
+  source: "StreetInsider"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdHBHTm9xREhheld6V0VUM01TbWdHMlg0aGI5Qk5yand0NVZsMWhadVp2UTBFNTJEdTlWSm9tVmhrZGJWTDd2Vnpjb2xORGE5dzVmSndlaFNtVnJocGw2b0JEaTU5dHZTOGJPMlB4VHVUM2VydnRmLVltOFh3RlR6YWVjZVFHY0ItMTNnX1lpZUNhLXVwbXI4SVNhLUdRNExqVW5HLVZyaFQ2TXBidHU2dTB1OXhyYTVHZmtqNWhR?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:dac7677dfa29"
+  doi: ~
+  pmid: ~
+  title: "One pancreatic cancer case saw five years of targeted disease control"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVl5V25BNThDTDZpQ1BucjRlVENMRXAtUGZRTExBRm1iVDFyWTR4LVJROXktQ0E1SEw2cXZra2dqVUc5dmx6YnQ5WE13TXc5b1hMekRna1lpWVhxMEhraXdxdmd5SHlPZVBmblo5Ym1KVXVTWE1uaTlkRFh3TDNBMUFrcGt5RlREVXE1TDdiNGozT2lvbzU5cG13?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:b0ab327d697f"
+  doi: ~
+  pmid: ~
+  title: "Perspective Frames Sarcoma Limb Salvage Around Tumor Margins"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWNBOHRkWjBlSmNWUlgweGgwZkNRWHBtVEsyY1J5cXJfQUZvWGFNWlpEa2VnUXFxNWtiRVZ3eHROQ1h0WWJXdWlvNGNwdGFTaTI1eTBEc2c1RkVZZmVKRExZUFVWbkxpblNQUEFiZUhXZ3ZNVUY3U3FQX2dBLWJ6ODRXODJiRU5CcDJYTzd3?oc=5"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:761c3ffb2aed"
+  doi: ~
+  pmid: ~
+  title: "Racura Oncology Expands HARNESS-1 Lung Cancer Trial Across Australia"
+  authors: ~
+  source: "BioPharma APAC"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVV5V2pmeWRadERLV3B0SzcxY0k3Nm16SzhFM3VhWUYzVU4xMUM0T2o0NmlhRjRyVW9lOUZISW9kUF80TlphQmI1aWdLS01menpJb2dpSmVUQkF0UVNuTjM1QkIxajZtdkRmbDJEaXBkUERwZ3F3UkE3aUNDOC1ORDVrcGJQd1FzOWdTX1padFpieUdjZ2EzUWotbWowQjQxdTk3RE9MT01FODdaVUtzNU9R?oc=5"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:682a4f87ab76"
+  doi: ~
+  pmid: ~
+  title: "A Perspective urges dynamic patient selection in precision oncology"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2RHaDJwZ2ZxNWo5ZURNc2hpLUs4VmIza3lXYWFiaTdmd1ZVS212V0RMVGNaaEtmaTBOZU1jTUxleElYZnpKSEtxWGRzLWlWb1BoaTRJc1lGOEJ6SURNX0h0SENiZ1lvY29NSHRadEY0bms5R18yeExtc2FoZDVzYlJBVUYyZUZJOEdEYkFNU1BEWUlMV1pr?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:62ff8453ec09"
+  doi: ~
+  pmid: ~
+  title: "Seven Cancer Center Amsterdam research projects receive €4.7 million in
+    KWF funding"
+  authors: ~
+  source: "www.amsterdamumc.org"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYnUxUGl2SVdGWEZTWFA0YXA0XzZnbXNleVY5U2QteHBoLXl2Sjg4RUZ4bllfVk9CZ05FWUR3WkFad09uT1JpemFqNG53cmdFUTNlT1NmUDhRTEVWZ0pwT2xqd0dtUGxBc2E4VHR0SHYwN2lqT3VYOVAwQk4wemlxdWkycVhwU25ESkhpekN1aVlLY1RwWktyd29vY2d4MTVadWZpcFZGellkbnFSU29UbHIyLTl6UXR1R3BrdnJCZENiZGFsT2NvX2d3Zk51QXdBZTZpUnpQQlNVckVGa1F4YWdsUjZnQlhRaEVFTExpZTQxLXRPWWc?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:53494f91f863"
+  doi: ~
+  pmid: ~
+  title: "BillionToOne Launches Northstar Clear™, an Ultrasensitive Tissue-Free MRD
+    Test With Proven Performance Against Both Exome- and Genome-Based Tissue-Informed
+    Testing"
+  authors: ~
+  source: "The Manila Times"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQdlVpZFZLaWc3eW9oTl8xZW9KYXVhUXQ2c1oyUURCeUd2WEtkY0tacTBDdmJsUGt3dTAyQkRMX3JGcmZwSm5KaWIwV0ZOMnAzeDRNcnRGYU9udGtrTExYc1N5dkItcWhlc28xa1kzbXl1TEluRlNUNFJtV0t0RzJnbkxKUnY2aV91T2kyazU0Ti12eFRpS2RGU0lDa0RRcUxRelNJVllCS09Vd2VHM0JuSndLWHE1Umt6S1dWNm5CRGlhbDRVX1VLNlNITndhYThaOTdobkM1V1I2bWVsSGhXS1dNWk1CLXQtRkxmakpLUG9RX1lFUGFPVXZSb3dOczBjQTRrbWY2SzNOTEw1Nm9qb09fTjNXSUdPcU5NMTdGelJWTkhJRmxScm44eUNQOUFySnJ6RjdfUi03MVJJSVNQd2ZlNFhpUWoybC1EN1cyenFSdVlI0gHaAkFVX3lxTE5zY1JnaVN6R1lteWh1NV9HaHJsNF9pNzlrSGNmVURpSW5zSVVmWGMyNUtOTGp5dGJ2Wmlra3NCSjc3elp6VzlIM19wclNyaHJZZ1hkX25Cc29yODZLWnBEbnBVcWdWTmEtdHVTTEcyOTN1T1lGcGJhT2lVcjVPZGE0NFl6WmJuWkNsNXhjUThNbHJIeE93NlEtMXBKRGpzc1NoeTdvRTF1bzJpVUZjd3dkUFdjano5LTVySjM0aHg0aWJGcFNHT3hiS3pSRWtveFNjZVNQNTViM09JQ1RzMC01dEVwZ09oNmhJS0ZWSlhmN2VPbmxVMWJ1a1hLVFhOWU9DTlowdmtiY2N0amtna1E2RHVReWppMDFCNGpmcUJFalgxYzIzdFFGZFpSeVRzclMwSmduY3B4amlHWWVXQms2OUNWU1hFSzFDdWNacVdlNHZ1Y08yUHVzSFE?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ac46270c5c30"
+  doi: ~
+  pmid: ~
+  title: "Natera shares rise 6.4% on KSQ collaboration; BTIG cuts target to $400"
+  authors: ~
+  source: "scanx.trade"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkI0aWk2YjBadXBSOFVjLWhPdHlrelAtd3pyVEtpREp6MnBMSnRCRDBZNFJkcGdMZFBMYURoMHRMRHpuVXpZb1VkWHJYdUhNUFc0ZXNpTTNVOENybThwVDFmSENlRE1yREF0enVZSFZFcXlxZ1FKb1VuVUJCTWg3b2dWUVVXY0Jja2g4dllUUXgzbW83WFVnYU9RS0l2MEo1Sk5yNU00b0RTQkFSUTNGR2htRDQ0RnNxckZVTA?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ad4885af5a14"
+  doi: ~
+  pmid: ~
+  title: "Myriad Genetics and DoMore Diagnostics Launch Global Phase III LIBRA Trial
+    in Colon Cancer"
+  authors: ~
+  source: "GlobeNewswire"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSU1CbnYyYWJRSzVpbWd6VjZySFN0V2xIdGVWWFlveC16LWl2UTc1TkFGYkx6d29oZkZ2MGswWWtyVjB5WmxLUm5xZ1h3UnFCek9kSFJkemh2QW9aYUhtTW44cXE5c3JQaW9QV0c4UnBmVlpBRnBwcWVrS2hheHN6SkhTcERabmQzS2toZEtvWHdQaUZxS0ZqdkQxVXQ2WTVsc0RkQk9leVdWMWcwMW9FQ0NDcjdpalAtNjFnUzc3bjJ2dTlaczBBeXlKM0UzVVRLWHpGR1dtMGp4cVdPS015UGFiY3N1OW1INGViZ244dXdVMERE?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:c36b9e69f257"
+  doi: ~
+  pmid: ~
+  title: "Mechanistic modeling of cfDNA fragmentome dynamics reveals associations
+    with progression under immunotherapy"
+  authors: ~
+  source: "PLOS"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkFrMDdaNTVVMnJVYndwcDB6Z0FJa2VNaGxVdkZxTVZpRFlSY1M0VXVhbjRzWEllSC1hTjFxTkVZQWJEaTFGNEFubUlLTmtyLUlEMHFJR0RWbnZpd2ZINlRfYkYtcDJvRTFsbEVDY0c0aC0tM0lSZmtxdWVGU2pOSGMzWlc4NHc1dmxicHRhUQ?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ee382368ba29"
+  doi: ~
+  pmid: ~
+  title: "Integrating Cell-Free DNA Methylation and Fragmentation for Multicancer
+    Detection in Peripheral Blood"
+  authors: ~
+  source: "EMJ"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSFlSMFk5VkpMdWpMWjFWTHpLb3A4ZHd1MEt2bEVYVzRjYzIyWXlzNVRDazZhX19hTHJ5U2lMTmdtT0xySXFVa053QW81b1pfZTRYcTRJb0otaVB4RGJEZjBORXdQZ05MeGtaaWtFd3Y4YVJUX3ZLMDJtV3QyOS1tV2UwLU55UUdGRS1zWTg2OEdGNjNQcG82T3RZQXlEazI1RzczOXhTaDlBS1RCUkNGOWxGbkwzWjROdHRpMjV4SVVERU1UOGhGc0l6blFHTVpEX2xRQ2UxbUNGUGp6WnItOVlhS28?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:e78cbac3eb49"
+  doi: ~
+  pmid: ~
+  title: "Manish Kohli: New Study Explores cfDNA Methylation as a Biomarker in Advanced
+    Prostate Cancer"
+  authors: ~
+  source: "Oncodaily"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tNHFiQi1hTG5NcnB6U1ByLTRmMGFVbTVUdnl5MHJHRlk3WEY1bVhkOG5BZGtpVzY4bWtsZUlUX0p0cE0tUWF5bWtqTmJIQkFhSnJpeGxoTHFlTnFZMzBWdC1yRUtiTnBjMXd0WWlhd0VNcDlsZV84ZVctNDEwZw?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:c9f47f9b56cd"
+  doi: ~
+  pmid: ~
+  title: "Devyser Gets Feedback From MolDX On TransplantTrace CfDNA Kidney"
+  authors: ~
+  source: "TradingView"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVFJNV2Z5T1hUQkZxcExIVDE5VVZvRG91eGpJYVNOY1B6TnVWYjdDQnRjTWFjdlpMb2hxMWRiclRjV28wMUFiMU80TWY3N19VVWhTOExwbnp6bk90Z2JTSDE2dVN5WDJHRHhjY1hpTm5pZGN3WllmLUhLVFY4NzV0cHhoOWVWb3BiS0p5OUVobWxaVXZxRUZzUjh2N3I1X1lwcU15OWNwMURiTTdFYjhLWTFrazk4cm0zeVdzckRVS1NpNk5JeTREclNKTDBhbFU?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - transplant
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:fda85a7ba1e9"
+  doi: ~
+  pmid: ~
+  title: "How Touchlight scaled cell-free DNA manufacturing for gene therapy"
+  authors: ~
+  source: "Manufacturing Chemist"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSC1kbWFvc3BRSmJaTjdMNjV1T1NZbF9FX2ZsbVBkelY0VlJRSDFUSDRpZ0VFT2lhV1dkYy01OC14b0dfMU82Q05PQUk5dXhVZnllbko4VHZhVGppZG5QUktoUHFKOUdNTUtxOGVUT2FjTDRCWkVfR0ZXclp2U3FfWllYX2dfLXgtUEhBd3FqX2VuaVhM?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:5207c382f308"
+  doi: ~
+  pmid: ~
+  title: "Food and Drug Administration approves first blood-draw cancer-screening
+    test"
+  authors: ~
+  source: "The Guardian"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1MnJ4OV9MUWdzR1o0d1Via3RpdlhBdnNkYmFfbXl1eWJfNzNuSFczMTQ4dnYybWc1OFdMWHFpZ1BvVmtVY25tNDd4QVhHMklieXphRER5SVl0ZFNVOHN3TlVXQk1QUFAtVWZfUWlKWFZ6dHJIZE1nTHp5UXF2QU0?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:07fdb5c224bf"
+  doi: ~
+  pmid: ~
+  title: "FDA approves Grail's Galleri as first multi-cancer test"
+  authors: ~
+  source: "pharmaphorum"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjU5LVRwc19LRHVFRDdLdG53Smh1VHdOUF9NbGpLY1E0NHhPcEM4Sks0ZFptN2ZVQXJQTXdCV09aLTRjaWpCeFdoVlUwbDZkcFQwbE1IaFZBQ19WN2RYb3E5blFFT2d1WnFTZFBmT1VoZDE2QzZnbVJ4T1U5ZWhCUUk2OFpIMGxz?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:8b547b33127a"
+  doi: ~
+  pmid: ~
+  title: "Devyser receives feedback from MolDX on TransplantTrace cfDNA Kidney"
+  authors: ~
+  source: "TradingView"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMW1hUW9aQ2N0Yi1nNU1pV0RoMlhMY3NpMkJpVGxROTFnWEQ3andpemxZeEJqNGpYcnkzcVg0dFNGWHNneXRCTGpjcktEZFpTOHI4b0FjZEFzQnJUSTZ2enV4WWRPSjFXd3loaldpWm1ZaXJNYXMxdEZCTWpmUVdwbGtzNnBzazlmSm9wSnFrdklXSWhSVGRRc3ZET0c1bFI0X2tTck1INGxLTzN0cXlpdEotbmxtXzIwRWZKWERVbzNVUTd3Q1hQTHg4c09NYk0?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - transplant
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:4fdbc4bd7a3a"
+  doi: ~
+  pmid: ~
+  title: "World's First FDA-Approved Multi-Cancer Early Detection Test: Single Blood
+    Draw Screens for 100+ Types of Cancers"
+  authors: ~
+  source: "36Kr"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qeGFadzdUcGJuV1NtYXBZYlFsdkJFLTB1NFg0dUgzWjZXR3VVMlNkU1piRnhISXdPajlSX1E0V284OXhrYzlPazA3azh1T2VyUjFZ?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d02a7d93bcd2"
+  doi: ~
+  pmid: ~
+  title: "FDA approves first multi-cancer blood test for adults 50 and older"
+  authors: ~
+  source: "KSNV"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0tWOFJsUFBYVGx6U2Jzb1N4aUIwR3hWSVZ0elJ2R2FESjFRUHdZQ2ZvdXJrRjBLSVE3aDlDY2VMTFhSTzZmSXV0Qm5FaTVrZWxaQUJlUTEwQnNobTVibWpzXzdRX0JibnNZNzNCc0VESGR2U1htemtES3ZRaVNORGFSQ2RfdDhpaXl0LWEtdHU0SHExTjY1SGlGd1MtMWhOQlo2VWlWOEx1UzBjNnNWQ3RZRUpFQWF1?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:04b8c483e00a"
+  doi: ~
+  pmid: ~
+  title: "Two Blood Markers Linked to Cardiovascular Events in Retrospective OSAS
+    Study"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbFg2d2FMaVlwR1JOWjRVZEdJaHBOV05Gc1FNRWlkMWJzS3oxSnMzTkZDa2dvOVlOUmpqNGQxZVQyY1pDdmJoUk5wUDhlQ3ZoZjFqRTFOSjcwUHlpbEtnWk9tUXJLVmpJVXZIRUpRTHhzQ3JjN29sS19qVkk4NGhlUUN1d3lhZUs3c0dyTXZKQ201em8ycjhSUnZjRVNmOVlhczV0Yw?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d747b43aa657"
+  doi: ~
+  pmid: ~
+  title: "IMBdx Publishes Multicenter Study on Blood-Based Lung Cancer Differentiation
+    in ‘CHEST’… Reclassifying 68% of Intermediate-Risk Patients"
+  authors: ~
+  source: "아이알팜"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94U3NzSWYzSnJrWVdJNWxYZkN3S295TEdack5qUTR6LTl3TkJYeW52M3o0N0Y1OS1PX21xUDR0LUh2LVkxNkRTbXJQdGVkOUVrN0hNeDgyRDNfSnJjWU1mQ0t5ZEFFUW8?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:8a7735a6d0d8"
+  doi: ~
+  pmid: ~
+  title: "Fig 3"
+  authors: ~
+  source: "PLOS"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxORk95dnJ6ZUZfU0pua3E3Z3lKVVhNSHhFMmZ1aXNjRkg5ZTRIVkVKWklMMGVoUloxaHRaTG5zUWV2N2tYUlUxVTZQbTZ6dlNYNTcyY2xGMVVxQ1ZmSm9NT3U2R2hqU1pjcFN0Y1hIT3lra0I1OTBrOXpxX0JkaHRSNW40R2Q0TlpyejNVU3VpTFB1eVJ2?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:89942f385189"
+  doi: ~
+  pmid: ~
+  title: "Takeshi Sugio: Best of ASH 2026 Research on Early Detection of ATLL Using
+    Cell-Free DNA"
+  authors: ~
+  source: "Oncodaily"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Cbko2YUNXUXdreDdiWVJsbG5VUmZBWjBmUE8xc2xUMU9MOHVQT1ZKbEtyWWRaQ0xqR0I5cEhOSWctMENQVlZzSHpmWEdVakt5ZUQ3QU40Tk5JcDgteXNUZ2EzZWstaWdoZ054eUJpLUc?oc=5"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:9d551685b20d"
+  doi: ~
+  pmid: ~
+  title: "FDA approves GRAIL’s Galleri multi-cancer early detection test"
+  authors: ~
+  source: "Indian Pharma Post"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQURPOWM3LUI1RjllVE5mSi1aeVpnY3NwSmRPZjFHVzdiT2c0a3g0RThtR2hJVnBhMXF0dExXeUhrcXp1WFJDSGdMRmZodm5tdTRfX1d0c2hial9vODFUalFZYTczeXFGd3h1cTV3NWN2anBsRElodGRPajYwVFRfOFRHaHp6bUI3Z2I5TjVremJiREtKZ1RDX2piLVVkRlV4aERZWmFnaTDSAa8BQVVfeXFMT2NuY25sOW9kOUVEb1JiZTNubXdXX2xXV0ZEUTVuSm8xVkJPTC1hY1ZLdEx1QUY1a1dQZVVHQ2JGcjNaaXg5aW15alhCM1JTRmgyemdKVktyZGlGRzNvS05xblRLV19KNnB2bnVCMTRYWi0yUG1uTGhyWmowZmMwbDM3dWVHcTdkZUE4M1h5dXpTdk1vOGc2enNLNndscExjRHVKTE1MV19DLXA0MGdiSQ?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:b8229ad5a568"
+  doi: ~
+  pmid: ~
+  title: "Devyser (DVYSR) Receives MolDX Request for Additional Test Information"
+  authors: ~
+  source: "TradingView"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYW1GQV9IUUNkMlBwdUR2Z2dkM2tIUVg3VzE3Q05oR0FUM2RtcEN0UEUzVXFSLXRsRlhTWl84MHM4U3NRS3gxUFIyRU5HV1NNR0RQTmY0dHZVdU1sZTVyOUlBQy10RF9OLXgyRlVmVnJfbWJFN0dNOGV1enp0NTVuVnBmTlhhQnlodG9BaVB5ckJpT3hueGJGQUtldk9xakU0TEtyVTYwamxSTDUwSnhiYi1HYkN2QnhWdGkybXFwWFdTUkQtblhJN2JR?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a8edb9eebe08"
+  doi: ~
+  pmid: ~
+  title: "GRAIL Wins FDA Approval For Galleri Cancer Screening Test, Lowers Price
+    And Updates 2026 Outlook"
+  authors: ~
+  source: "TradingView"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMihgJBVV95cUxQY2tnYnA4aVp3dlN2eGVhSUdCeDUtQ2VmVzB5UFo5Tk1JLVNURTdWdnFTZ2JJb3JjV19YU3NXaXRIZktqOTVmUnp6U1djMjNwMFB2WVQzMG1NRk9Ed04xd0ZCVTBvNkVQVW4zRXlvejctTDRwZXNKM2tnVG51dGlHd0oyX1E2QWtnM2oxTGo4dXdOei1mSHFPdXZLNlRWUFlkZkhrQnF2T2tPS2ZWaFpWWHFBQUNfV0RyRlVKMjVNdllqYkhRLVAwaWR4aVl4QVhaT2tjT2daMmdlbFZELXZZN3ZINVlWNGw1MXBZX1drTXdXeHdwOXVpM0hNQ1EwX2ZhdV93VjN3?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a9e3aebaa47b"
+  doi: ~
+  pmid: ~
+  title: "FDA approves GRAIL’s Galleri, opening the MCED market to AI-diagnostics
+    rivals"
+  authors: ~
+  source: "Cryptopolitan"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWVVRVFPaGRxQjdCd2l0OXV6QzgzbTBidlVUNnVzdjl1eDdqRzFCZ1NxQ3FFT2t5QVdRdG9rUU9XNmZ3SnE0X3NTU3Ewa3ItRm1Cd2pOdnZCd3ZMY28xaTlDV0V0bHl5NE9CaDZwdlNyX1JHRm9CM25DaEpJYUR6aA?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ccf586d74913"
+  doi: ~
+  pmid: ~
+  title: "Freenome to Participate in the 45th Annual J.P. Morgan Healthcare Conference"
+  authors: ~
+  source: "The Manila Times"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR0NZTERrREh4ak1CT0RRajhpdm1pWmtLLUJKUUN1SFBNU3BRV3hXd3dMYWFCVTdKOEVuWjE5YzNVNGVQVW9iVld1eVd0WVphcEVsSUdkX2dUN0x0QnJiUno1R1NnSEdYSkx0LXZMZGIyMFYxakpuWWdHVmFPUGp1eW16VWtuSjdQakM5WTFwaTRTWmgyeFlUb0F0Wk15MjhSMTlteUdXRjlFVE5jd3RJck56M01rNENVTmlDMnRTdF9SVTFFclE2U3liUXlqSU1HamhxamJXaFZrQkdYUTEtRTdn0gHnAUFVX3lxTFBOXzdPVGVubXdJeGtYZlp0VjZWSHJfNmhuTUtjM0JDTjdMeHZQR0JDblJKQUNzaUM2b2pfaTB3R0JMSElMLTJEbEFLRFZqMWx5MnA2NjBHdlczMXRVR20ySGM5MGJTcUJmS3c5eDg2VnFwc1RUM2FlODVVQnhZai1qVTNpM190cE9SekdTYVM0bDJFdFk0NDhFcWVUcjRqRktXZ2xIV2I1R3p3LWhKdmk2OGRaa2tITkV0NVdUcnV2YnlCX2hTRHh3WnpLMnVNYVVUUTBEMHBvNGo0dGh4WDdOWXFzSW92NA?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:3714d6636df7"
+  doi: ~
+  pmid: ~
+  title: "Insight Molecular Diagnostics to Participate in Upcoming Investor Conferences
+    and JPM Week Meetings"
+  authors: ~
+  source: "Quiver Quantitative"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZV9XaXVkU1hOczRzM0JKZXp0Sm9MT1FReDQ0RUdzN3dwWjZIWk9QWHNxR1lMbEhVTmk2Y1lSVWtSUTdOTnZYTm1Fd2VkZ0d6NVEwaWZmM24xZlRVdDRVRW9PM0hic1hTNXJwYlZ6M015RFBGMjVTWUJESXFxdUhhMnNQdGlzVkNScHRqSWphMG00M0ZJY2ZDU2owaFotMlBmSE40U0RzSU12RkxYNTFQWkFjV0d3YXNOUUVsZ0RiQVJiVmRJUTh6blp0NHI?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:5f13ba9d1785"
+  doi: ~
+  pmid: ~
+  title: "FDA Approves GRAIL’s Galleri Blood Test for Multiple Cancers"
+  authors: ~
+  source: "www.tokenpost.com"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fN090aFRkSUhIZ1Azd3JDcnRuZjB5Z0NBVEJQTHhOSGx5Y2Rla3RUd3RUejJtN2JubkJIa3RqMGpXeFpCS1RidG41MC1fa3FzcEw1eDkyLTl1Nlk?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d6cfa83fa25b"
+  doi: ~
+  pmid: ~
+  title: "Galleri Blood Test: One Blood Sample Can Now Detect 100 Types Of Cancer"
+  authors: ~
+  source: "ABP Live English"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTJXTm9TajNYdmRHbGZsSGV0RjhrY1hOVU1yeXdhc1hDaUg4UklZbFZXY0tUVU45TU9qTjVhSjg5c0ZWS09Md2E2TEl0cndLMXg3OHNISVNLdXB0NzJaWWFfTWxqeXFJYTdwY0lRS1BlR0pRWU1LYlpfV0prM2NSTXVSN0JGNEpNS1F5OEdpemFoRzlPZHh6R2lEZmN6WUdlR1pXcFBGc0tqZ2NKVmZj0gG0AUFVX3lxTE9CQWNsQkV0bDhzd0NINXkyM1dUOXExQmxyeGppZDNGZ0dYQ0lHY3F2LWszNC1nb095Wk0ydVpQcFozWktWcmJpZTdJRll4WjFwaG85bVNCTDFJTFdRNEdUWUVGeGtZY2s2dFBCQWtIT0tIVE42QllGNVR2czZrQW5xTUtjZTRlbE5OS0lWMVE2bXFSXzZmeEEzX0NNUk5aUEhQd0VONmtTeUdhVHdMQW5QYjhPbg?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:07a9bc390c5f"
+  doi: ~
+  pmid: ~
+  title: "Daratumumab plus KRd may be associated with higher minimal residual disease
+    negativity in newly diagnosed multiple myeloma"
+  authors: ~
+  source: "2 Minute Medicine"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZmN3clNvNU4wakxzS3g1SmJPZUFZQmR5bDZhTWY2ck9wRjRQTkhDQXF4d2kzWFRpdHNiN3lnUXdmc1JrWFZrOVhDanRHVklZTzJrbnFaQ1pYa2xnbFdUZnNDdGtMYkJrUERYUV9mQUMxZlZTLVk5a2tQOHhBdXlncWdaZWQtZ1l4dG5BeGFSd0tRWWpyNWwzWXFoVmZLcTFNNEl2UjVSYUZXWTVueDQtT0NvMTVoeUVfZ3lCSXVQQk5QM1J2T3VNQ3c2SVFlRWtxZmF4Smg3dFRrZktSVmpKYXBFZVdGWW5PLTNR?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:76a229eeebf2"
+  doi: ~
+  pmid: ~
+  title: "ICYMI ASH26: New CAR Ts, Better MRD Tests Emerge as Hematologists Fight
+    to Sustain Research Funding"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzBHLWtvNW9xX1BiMzZkX0Vac1lVR3dZY2ZQM1k5ZnM1WXRCSzZxMEI5NEJ2cmxjUm81aVJQd2Y2RFZPX09GVE1aSVlYZXFSX1R0cmdxZU1lQUgxV2pMTEJLWkZyWnd0UVB2eGpOOFdteFV6YkF0UWc2V19CVENTQW9oOXF6ZUJ6d1lwanJWWm1oV3c1bFpSRmdGZDk?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:cb7f2f420629"
+  doi: ~
+  pmid: ~
+  title: "The Promise of Multiplexed T-Cell Engagers: A New Investigational Approach
+    to Cancer Treatment"
+  authors: ~
+  source: "Moderna"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmgwNmhpbWpZV3FPMDVSOHIwMkxDWjlDVzhPZnlXY3J6aERSRUVweUpTM2tjeHJMdmhWQjg2U1A1OUhQd01hYlYxdTVmSmVyWlh5aTY0bzJnSC05WnNtUFRtdkZUN2Z1bXRCWFNDSFViX2ZJUXJ3ZmZyTkw1YmR6MHdlTVZlakV4cjYzeG9sVVo?oc=5"
+  published_date: "2026-12-14"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:5ef827cf6399"
+  doi: ~
+  pmid: ~
+  title: "J&J’s trispecific drives 100% overall response rate in multiple myeloma"
+  authors: ~
+  source: "BioSpace"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0ZzenJLMWpyZFpkNXZiUVRJempzWFlfVlY4SlpfZXhtT0RCVEt6cS01SktBTjlTZ2ZyWG5XQklBY0lmRXZ0QnNESTN3NHo3MG5XSVUyTkhVWVZwamlQem5vQlpCNlUzRFNWelY3NE04T21CSWRobTE2SmlVQ2o1bDhtY01nMVY5V3l4YU5tVnpsN3E2MzdnNlEtUklYYlNwVW9SMEx2WVNhYUd4RmRuMw?oc=5"
+  published_date: "2026-12-14"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a5d8cb315b72"
+  doi: ~
+  pmid: ~
+  title: "Bispecific Duo Cuts Progression Risk Almost 90% in Relapsed/Refractory Myeloma"
+  authors: ~
+  source: "MedPage Today"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqeEdLb0VOZ3lCZjJUcGFINUpuV2lHVGozV3hRUkNjUzQtZWVNYUIyVm9mbjFMQV9ZVDBpd3kwaUYzOGdfLUVrbzdhT1hlbUhlbDhiUDVZYlJaUnVRRlFqWVJyZUptWVRyWkFla2xwM2daRUU?oc=5"
+  published_date: "2026-12-14"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:83aa61cd0cc6"
+  doi: ~
+  pmid: ~
+  title: "Curocell taps NGeneBio to validate NGS-based lymphoma test for clinical
+    trials"
+  authors: ~
+  source: "Korea Biomedical Review"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVmhPUzg0TEsyejNNRG1Td2l6c2RieFdxMVNTclVqbVlJUURTcUlwLTBQZnQzOGx2NmpXa0pvRXFwTElsbGdRSXlhVDlPUVJJa1g3MGFGOHh3M2FzWUU2XzNiZExKM2hlM1FSalNn0gFyQVVfeXFMT0JBYjk0emVQZElxUmxiX2dMVWJBeTM3NFFGY1ZHc1pDeFMwZS11NGZNOGV2WFBYdDN0eVJ0ek92M21EWkJfVS1ETndwLUh3QUxwU2ZFWXpkeGVGT29LRWVHSGJxWVZNcUtXdzkyZzJtaGFB?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:61cbf00faab1"
+  doi: ~
+  pmid: ~
+  title: "Is Myriad Genetics Stock Worth Keeping in Your Portfolio Now?"
+  authors: ~
+  source: "TradingView"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNm5rZjJjaFZnYXRCTUliZkJfZmhxVXAtSFRiZHc4UVpyWmJNMGctTTJiWS14X2IwWFROOGIzUnVfRnMtM21scGxRMWpfWmh0X1FiQ3RHek4xaWt3ajdGT09VNGhUQjl5NDQxTEdoZi12TjVFUy1hME5KTWd0RzlBVGpDZ0hRQlhEVHp1UlZ0MDk2NUdsSHdaaGRGcVFfeHljcVV5ZXRZN0RMYzBmb2o0MkJWc1U0c2s?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:de54234bc2a5"
+  doi: ~
+  pmid: ~
+  title: "Nonprofits Evaluating CytoDyn’s CCR5 Inhibitor, Natera’s Signatera in CRC
+    Platform Trial"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV205TVRrczg4RVBHWF8tNWl4MTU4S2VGNjItbjdqalRKMGZFRjg5S1JjTTRPMXdGMlNfRGg1SlVuR1c2bFVYak9XZW0xQ21PQUZLT1V3T0ZmZkNSUGZmelZOZ3ZKWFhNUThLdmhld29JRGRYMEgyQndHLWFtSUxLbGg1VUF4Mk0yZjBhQTQ0NGlFdWFlSGdqbTlzVlJaaEE?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:e4decb59a4e2"
+  doi: ~
+  pmid: ~
+  title: "Immunotherapy made residual disease undetectable in 92% of patients — News-Medical"
+  authors: ~
+  source: "UA.NEWS"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnlnSjhPaklka0pRcmFFX1VNcXowX0xxcjdKQmxYdVpfTEVEN3A0MV9zbFRXZGtWTlEwVUN4N3ZtazVqQzBsSVJrVl9IQng3d3pzUmk3VDVfX09SVmtoWUFHOU9GUWU1aHpyRWthTTEtRlZ3RDl5YTBvbWFZY0lFWEdPMHlGWjdkNVdoMHJmTmtDWFdDSW5rX2tyclhJN0ZSTUE0ZEx5RWZfRUtmbXRKYWY5cEY4bjFlaUZNSlZ3?oc=5"
+  published_date: "2026-12-14"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:6bddcd3c1853"
+  doi: ~
+  pmid: ~
+  title: "Allogene Therapeutics Survey Signals Broader CAR T Access, but Trial Results
+    Remain Pending"
+  authors: ~
+  source: "TradingView"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSHdkS1J3b3c3ZjJJRUlmZlA0R2hGSFg2WnJXVzRxYnNLaTBlaHhFNU03TnoxZ2pGVGxQYlYzdE1xaWJ2N1ZRd0NVUUtmWFFrQ2VCWkVacldhUXZKR183X09EUFJkNjlBQ1dKa1JnRDZxQ05NZ2lTVFBUWkk1Z0FHRGlmaUEzT1FHY3Zqb2JzS3o1eS04d3pPNmYxZ2gtLVdaTEpObF9qZmtVTVAyMUtxYnhMQi03NkNrM25RN0h5a1Z0cjlPa0p5VGxxZHlCYWhvWk1VYm5kQ2VqNWZ3Smt0U1Q0Ul96dw?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:9695fd591bfe"
+  doi: ~
+  pmid: ~
+  title: "Four-drug combination linked to 65% lower risk of myeloma progression —
+    News-Medical"
+  authors: ~
+  source: "UA.NEWS"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN3NDYV9fbTBFbDJUa2NJWDZIV3g5clA3Smt1anB4SHNXOHRIenhYRV84NHFwN05QWHhtMzdFWml4VnJTZWhfYVhoazdRNWJyN1I4dVB3MmptZFpBbzhFbWVaUWQwbFVDYXJCQ2JOQllNQ2l3bFFsazVlYXdpaXlFelhlOWVCbDhFdGd4X2l4QmxoRGFXSWpiY25pMUhkTWtWdFEweGY4SUxya0JTUjJQUm81ZG8yWHlzaGF3RGFyV3RtWXpxdVI2b1RFOENqSlZFVWVpeQ?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:4a42d5c486a1"
+  doi: ~
+  pmid: ~
+  title: "NGeneBio Joins Forces with Curocell to Validate MRD Testing Method"
+  authors: ~
+  source: "아시아경제"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ub3FqWGFPaFFIYlIyTXFvRTlDRFEzN1F6UU5xUU55NHRQWWZmWGNoVmItTGlnZkRqUFlrU3UtNVgzU09XY2ZzQ2FYRzV4dDFBWFdGd2tvbzRPMG0tZlFzWDBYT1I?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:0b4cc8e48a9e"
+  doi: ~
+  pmid: ~
+  title: "Korean biotech Dx&Vx brings prenatal screening test to Hwaseong hospital"
+  authors: ~
+  source: "더파마뉴스"
+  source_type: "news"
+  via: "googlenews:prenatal"
+  url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3B3SklkcjNVVmM1Y19xRHJUQzlRZlpHaVVOeHBNMmZTSXctNTdNWkkxVmRoVHNBYVZWbmhfUy1LSjYzVWg3al9hZ0VOTzRhUlFHVTB1MDMzVHc2RFhkaEZoZkVITzhuS3VIcGtubDMwYlE0SXprRmhyREZSSlNSYS02VWxNcHk1ZWFSaS1OQjdmSzFwQUJwZld1ZFByeXpON3puQkg3R2g4WmlEeVU1NGhGMA?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - prenatal
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:49259aebc38c"
+  doi: ~
+  pmid: ~
+  title: "One Woman Transmitted a 5p Deletion to Two Pregnancies"
+  authors: ~
+  source: "Bioengineer.org"
+  source_type: "news"
+  via: "googlenews:prenatal"
+  url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxOazB6NTBxS2trVGptQXFDSjd1dWtqWHJqdm5xWktvLWgzRmZQaEdvVnJFbnBOT3kwUEF2OXM2NW8tNEhiOE94aUE3QzdqY3U0cHNXU1BZdExJalI5WkJpdUs3bm52M2xUY2xiaDZzUUdSVWhaeFJHM2doMGpHbWVJd08yMU5WQQ?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - prenatal
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ede20b206768"
+  doi: ~
+  pmid: ~
+  title: "Gradually bring the sex ratio at birth back to its natural balance."
+  authors: ~
+  source: "Vietnam.vn"
+  source_type: "news"
+  via: "googlenews:prenatal"
+  url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdmRPOER3eVZnZWRIOHEtV3J1QXdQR0djVUpETS1WVHg4d3RWMFRRaldBaFJLcWpkLUJDal9YOG5GSEUxWGh2WHNQR0NZc2NJam1aVGZYMUtEZVBCTERFZ2stbGF6eU5nS0dPc1VhbTJjOFJFejduUmthT3lfdlQzT0ZzMzNyOUZQZTJEOXVkSnNHUHM?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:e39329d8bf38"
+  doi: ~
+  pmid: ~
+  title: "'They Don't Give That Baby a Chance': Married Couple With Down Syndrome
+    Challenge Mothers Over US OBGYN Prenatal Screening"
+  authors: ~
+  source: "Fashion Times UK"
+  source_type: "news"
+  via: "googlenews:prenatal"
+  url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVENqQU0xOFJmd2UxZ0lEbFZZTlY3VG95R29hNTBsNzlNaEg5YVBrekpDcFo4V3hoM0FfMm9YVlNYX1JPcGZxLXo2Z3NWSmVGbXhzaWxYeU1fbWZzc1oxTFp5d2JyX3lFNC1nUG9uSm03alg3azlWX2RSajRlQVNEMVlPR2Nib2t5N0Y2TllkQWI?oc=5"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - prenatal
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:c821a584110b"
+  doi: ~
+  pmid: ~
+  title: "Two NIPTs, no tax invoice and doing business on forest land/ How the Tax
+    Department and the Municipality of Durrës tolerate the restaurant \"Tek Zefi\""
+  authors: ~
+  source: "Balkanweb.com"
+  source_type: "news"
+  via: "googlenews:prenatal"
+  url: "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNdVNOVnhySjNUZm93ajNHTXcwN1FtbFRUU1o4RmZxQkZReUg2aG5vYXV4RTRYOGRSU2FMWEN2TFd6bW56UE1MSFA0dnk0ZEQteXB4c3l1R0I1Qmkta0xreUJUVkkzMlllT2RjdmNQTjBnc3ZrZmFNY2pBdDlfRlRIaGMwa2JHaTZ1dkVSS0dybEgxa2hOQjhZdHJVa0lVSm0tR1pVX0JGVlIxWnlFSkFlR0xmWHU4Vk84aU1fcV9Ic1N0NVVaS2JIQW5RN1FPbV94Q3NxRVhBWXVDT2E0aVExcV9RckxubEVObUVqa1ZrU1dtbXlmek04ZExSQVpER3RFTFlHbmdKUi0?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:e73a3e01c29e"
+  doi: ~
+  pmid: ~
+  title: "iMDx Announces \"JPM Week” and \"BTIG Snowbird” Conference Participation"
+  authors: ~
+  source: "The Manila Times"
+  source_type: "news"
+  via: "googlenews:transplant"
+  url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWVZRYUpLQVhTS1JuMHdGV2pFTkZuNl9RQWNPaEcxcHlsS3FNVU4weUtaTUppRkQtN1hjd2NwYWhRekk5UFRleHZDdXRoRlFMTF9iUVZ4T0t6akpQN2tEdTFtMHlvY1dXTUtwNVNhSFVyWEl4bDctT044emZoQ3RPNnhuREMtbHFHM3dHSEp6Ykkta3M5RmQxaG9LU2VKb21heWUyMGYxWUQyeC1UZnZHOWtES0tqU3BGOHVJd092T3F0cHloRldIQk05OVI5MTJLMUtXcEFDVdIB3AFBVV95cUxPVEd2NllZV0lhbEl6OFpKOTR5SUhFZjI4aTBTQTFzVDRWRTRWRjU3ZnFYSFAwR1EwdVZMTGhaWnF5VTN4U2FQbENfdlNiWms1blNkSExaN2tGX3dBZGxwZEg4UFd2dXl2RkhlOEVURHBCcFJGZGpqSmFKX0xRcWJUbmRwRHljR3YybGxNR3Q0Y2tiZS01QlVYajNJX2FpQXp5RHRpdmIwbjlJMTF1UVJNQkNmVDIzbTg4V1pwSkxMTzcyOXYxdktKRXZVS283LUhEUXE0dU1jVmgzaE5n?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:e6a0179f843f"
+  doi: ~
+  pmid: ~
+  title: "Galleri Becomes First FDA-Approved Multi-Cancer Early Detection Test - MPR"
+  authors: ~
+  source: "Medical Professionals Reference"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2VUZi1ndlU4MU9pWmY3cDhsZ3FSUEdFS19zOXZIaHZibzhLcFhoU1hldEZJWU85dndlR0lTUUZzSGJPdUhpY3psaEZLV1dBc1B3LTRySmM5MGtyOVp0dW5WTEJsTWgwTzJaSERzMWgtNm1TamlyMDVnWjVPdTdwam1WbnlUblZxaTdvbVFqVW02T25oTXpwMg?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:c8f5bc184e62"
+  doi: ~
+  pmid: ~
+  title: "Sewell celebrates historic FDA approval of first multi-cancer early detection
+    test"
+  authors: ~
+  source: "Alabama Political Reporter"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeGRLYkx5VHFrOC1CSjg1QUFpYmdsVXZ4V0hFRVFfU1gxZnkta3FlTndiaWFKX2NXaW9kQk8walFLOWFSQlkyNjZpc3E5dXF3aWtmYUlkZ0RRdVRhMTM0UE9TS3R2TTVyZnFIUVRHTWp2c3VOZVNpd0ZFM2w3QTlWTHpFb3lMdHdmV01KR1BVc1lGSU9kRGM5d0FrbDBSQk1BeFUyeFFmdVlJVnBSaWUzTU1XVnBUbWlJVjZLaw?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:156042095027"
+  doi: ~
+  pmid: ~
+  title: "FDA approves multi-cancer early detection test: what should employers do?"
+  authors: ~
+  source: "Substack"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNWR3bXlaa2M4ZXJpcXloSWU4UHdwNVRwNkJhOUtlM3FhTXN6ODMwc29WUmZOTDllZWtlRlpNSzNqdEE5S0hSRy1WV2V1SHprelN3NmNDNXRVRGI5bnluV0c2amN6c1dlWWIzWS1rdEJRbzFpRTRWLUFJbk15YXltdHdNd1RqcC0y?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:68e24c12b4be"
+  doi: ~
+  pmid: ~
+  title: "GRAIL (GRAL) Wins FDA Approval For First Multi Cancer Early Detection Blood
+    Test"
+  authors: ~
+  source: "Webull"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBldi1kbExCdVVFMExOZnc1U0R1ejY5UktTSU9mUEtKMFZUMEN5aEVubVdBNVl4a3F0X2VYSWlRSW1PMF82VE41eEtWdWl6aDhwS0w1R25NOXo?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:fe70e10cb7c0"
+  doi: ~
+  pmid: ~
+  title: "FDA Approval of Galleri Marks a New Era in Multi-Cancer Early Detection
+    – City of Hope"
+  authors: ~
+  source: "Oncodaily"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMia0FVX3lxTE04dENYWHBLaG1GaHo2RmxzamVjbEV2cjJ6QTdEUGgwZlBjQ3BpY3h0RFEtbHZrOUZpS3VXZTlIZ1p1UXhnQ1RyRnhGQUladkt6QnpTa3NRSS1DUXAwOEs3X3ZkNURyQXpCQTRF?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ab56ad74af52"
+  doi: ~
+  pmid: ~
+  title: "FDA approves first multi-cancer early detection blood test; Bill…"
+  authors: ~
+  source: "1819 News"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaUE2NnJNRDNkclQ4dDhmSnYyeXAxd093aUQ2SjhIODdTU0JnbEdkSlVPbDRGZzF1dHg0Q0JmMXIyejc1TTFOTlVreElhU1FlOXduc3lLQmlEVERLcDRDekh0dGI2NlZKZmJJaUM1RHNrMkJkZXhVUmQwSVlrSEZ6OHI2dzA1TUlDVHRBVEMzaWR1bmRKajlnMG5MWVUxakxQVURQSmtEc3dqamZnenlBeFU1NExhTmtDQVNMUFlpc0h1bnNRVC1OTTQySkl1bnlVNGc?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:71dbb0749f66"
+  doi: ~
+  pmid: ~
+  title: "Multi-Cancer Detection (MCD) Tests: What You Need to Know"
+  authors: ~
+  source: "Dana-Farber Cancer Institute"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU3JBblVKaHZIeFN0TjdHajg4R1BJczJkWm42WmVDcXVod1BPMlZCREtJUkhmVkI2a3RTeWNabUdjNEJ2X3FzdUdYcTdCNWJTOHdQT1V6NlktYXZjd0Z4OFd0T095SFcyc2JPOGVBZzNjc0NEUzR4dzlEelJUQnp3MWFmS3lrU01PendRUEthUnBMYkhHaWZRMndSVVF5SjZDZGc?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:646680875f9c"
+  doi: ~
+  pmid: ~
+  title: "FDA approves multi-cancer blood test"
+  authors: ~
+  source: "New Hampshire Union Leader"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQazMwUTFMUm9VWmJvcDQxMzVLMFNVNDJBbGNvVmgxZUNDekg5WHhYaUxyN0taTTUtcXNzbnRhOS1rNTBYMWIyRUJYWC1sdm1IOTZCZGRUbkQ1QWdrNmhzYUNqWFJEaU1HVWQ4M19EMS00TWRpQ2U4VFpCVjhkOWtpb2UwZnVCWnJYNC1ETGwxQWhxd2pYZEtzOFJDbmhCb3NpM0tXZFVMMzNFaUg3cGRCWjdpV2FralI5ek5GSGtoVVFWM25LdkJqMnNEb2VMU09Q?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d86975ea0b31"
+  doi: ~
+  pmid: ~
+  title: "FDA approves blood test that screens for dozens of cancers in a single draw"
+  authors: ~
+  source: "News Channel 5 Nashville"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVVVQmpVOWZVTWp4SnBnV2U2WF8yRzlpR3ZDN1I2WnRzRmdkRTRBTDdKZy1NVTRPU09xMHRuVXJjS01CbWFRLV9EZmVuekNBRWVWMXRqRmkzUFZscW1nc3U5cWV5SHNidFFBSjF2VXNDUlQtc0l3T0ltVDFHVVFPUk1vQ3ZMTGY1QUlPQnk1ZnQwa2M0b0tURF9DMkt6UWQwZlhWR1BDNGVuNExaalBqc2t1bFFub2ZQaU9QQg?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:b9c60d674e15"
+  doi: ~
+  pmid: ~
+  title: "New cancer blood tests approved by FDA. How to get one in NC"
+  authors: ~
+  source: "Charlotte Observer"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLUNHb09pS09tUkJRRnZDVTlqU3JXZm5lc0xrSmVjOGFoVXpjaXNiTG4xZEF4SDUwNnpkSks4SVR6MktfMnkzVF8tYWFaTVNRcjc3bW1aQ2ZVRk5LMzMyNDNDRGFXT3l6eTNIcVRBQV94VmlVcHhhMUM3aWdSRHE5anNkZkhtM2My?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a046278e7ad8"
+  doi: ~
+  pmid: ~
+  title: "FDA Grants Landmark Approval to Grail’s Galleri Test Without Endorsing ‘Early
+    Detection’ Claim"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzlCS1ZaVEhHSXFfZXdaRmN5WmZIWmRoZFQ3ZV9pUVRzdktqR3RvMkxMNklOLUlQbjZNU2dYSndXUnBwOUhlQVB6RGp2eHZCYUdEaEdEQVBCaDQtblc0V2lGcTlGblQ5QmpsemxRZXhpUzlHSDFDTEFwVjBjWDMwdGc2ODhwcGFkdjJ4UnVweUY2MDVaZVg3elFtYlA1UFFxR1ZaYXNxOWNoRVk?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:49a30e9d531c"
+  doi: ~
+  pmid: ~
+  title: "FDA approves multi-cancer blood test, the first OK’d in US"
+  authors: ~
+  source: "Post and Courier"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeXVRV0RJQTEwbDNNbmFXYlpvRm01ZkZVRWsweTdnX1pJWm9BRmtpVy00S19FM0tQVTcxUk44WUZSc0k0X1ZUZVluVGRGWVpGbDlvMGw3el9PQkpuMnZrSk1ab29zMWFlTk9FUEVZMmt6WFpHWFpHN21vYzVKd1p1U2RPR0c2eTdKOFVfYnNMMzJuM1R2YTFnS09fZ0NXUFBZN1B0TUJhcndxMEx6ZEhqVkVCZVk4MGp4MkhDRWhSemU0NV9kRFNaSVBueFU1RjZNdENzY0RYYmtXZDhKNDA1VUhtQjlibHN3UWVWLQ?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:2311d8288e02"
+  doi: ~
+  pmid: ~
+  title: "FDA approves first multi-cancer blood test. What that means for you"
+  authors: ~
+  source: "Centre Daily Times"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNTBOaWx5Y1VZZzJGaURrd1ByTU81ZjU3RU1wVXBkbGx0Snl6WHJ6czVwbWpPTTJxX0xGUUktUFY3TUJDNE9ma25maEtSTl9tQVVGOUpVM3oxRFFieXhOX2hER0tWaWJsRmlUQnJUcVZFZkVnenFXYlZUZ0RVSDhybnp3?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:7471bd695b0c"
+  doi: ~
+  pmid: ~
+  title: "The Food and Drug Administration had been likely to approve multi-cancer
+    early detection test Galleri following an advisory panel."
+  authors: ~
+  source: "Winston-Salem Journal"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzl3WXg4dk9YR0k3eEREM014NWtQOUJvd2pVTlhWQUg0TGRFbHNDNzI5bmw0WlFnbDdsMmxEdVJ3eUlHVnhXcGZmcEJyUkFQX1JKSEUySTRaODB4S3VnUTlvc1dZNV9VWC15aVozTUlORldPSmJqc043SGJXVnlEUjVKRDlER3hKUmw5TWQtZkNzYnlyX256eC1BOU1ueXNDRnU1RHotUjc?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:be7a8f438021"
+  doi: ~
+  pmid: ~
+  title: "Grail's cancer blood test gets US approval"
+  authors: ~
+  source: "The Detroit News"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0tYM28tQ1M3WGh6LVdHVUJ4NzUzMlRRQWVLaFZ1V3JqUHM1Rk9fTmVMUGZQMmtVZGNZdWlCYTZjZGxMVTZpQndMbGFIYzFUd2kxZUhiZGNZUTZ3eWl5Rmxzdk5LRmllcW9CdFRENmdJMDkyaWxFRzloWERGLVg4VUpEYmpJbXdYc1hGZjRra0twREhTVEhhUDNNSUVSaElUUHZXMUZ1TQ?oc=5"
+  published_date: "2026-12-15"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ad8a919413ee"
+  doi: ~
+  pmid: ~
+  title: "Roupen Odabashian: FDA Approval Marks a Major Step Forward in Multi-Cancer
+    Early Detection"
+  authors: ~
+  source: "Oncodaily"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMickFVX3lxTE5DVUJ5a2xpbXo4dk1FYjhMQTZ5WmVYMWtVSEVWelF6bGVxU0pBMzVtXzd2ZGFkbGVrSHBfTlF3VVZFT0Znb2ZQYzRFT0Z3NUxkZHhoaV94d0dfM2hQaktKcU9jSEQ1dldNQkJXZGVfWWo5Zw?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:5cd5f85d3a5f"
+  doi: ~
+  pmid: ~
+  title: "What’s next after FDA approves Galleri blood test for 100 cancers: coverage
+    and access"
+  authors: ~
+  source: "KATV"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMisAJBVV95cUxNdUtBU1lNREo3cUVCUUh2YzQ5c3c3S2JMR1dxMGlEMi1mTk5tNGVSdTI5OUdidGVoX252S0pyd1JqUzYtY0VzQnRmcHlYOTdoUThFSExUTW9rRTloZldtZDJVdGEwaWFiSXVZTVkxTl9PY1ZTeVBVYlBxYUdiNUxRaWI0SVdFVDh0YjFxY29jSVg2QTFmUk54X3NRTWJhMnFVM21PZnFSd3V5S3hMVk91cVRHdWVfZUFqcHEyYnBtcW1IUUFfNjRGZkI3V2FYckhZVkJNakpLS01Qc2huUmk4OTJILUViNEh0NDVzdGFSSHEtN09BNUdtQW1qTWNoWVNKVklpbVhGdXloY2dMYzdoWUYtMGNsaVh6M1FvWGVMTzJLU0VPQnc3ZWdhY0R5b2gz?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:59153bf6a686"
+  doi: ~
+  pmid: ~
+  title: "DW News. . The FDA has approved Galleri, a blood test designed to detect
+    signs of up to 100 types of cancer. But massive clinical trials failed to show
+    a significant overall reduction in advanced cancer diagnoses. Here's what you
+    need to know. #dwscience"
+  authors: ~
+  source: "Facebook"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMWJkb1pLeWhmR3FNcWtHeHJ3MXNyVTdyanBtRGlYZ0tqbEpQakxodDhrd1JjU3dwQzMtTTB5OUxiYldTQUwza1ZlRWtFOXNjdzF0ckVBTEFJOGt2eFBYVHZtN2JxSEJib1E5V09oQXV3dUFrMlRXSEVjRTBXUnBrS245XzNJeGpzLWpIVG95WnZWQkRTQ2FOeUZNZ0lUUDdXcjlaRnZmWkZjdGl4WXFLaGxuT0d1ZWwtY0RnNlJRNkRUUmliY2RQOGNsR3d2WXd2bXpUS1Zsb3hhdzNNUHVzaQ?oc=5"
+  published_date: "2026-12-19"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:20566bae3f97"
+  doi: ~
+  pmid: ~
+  title: "FDA approves first blood test to detect multiple cancers: How it works"
+  authors: ~
+  source: "Democrat and Chronicle"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWNfSlA2ZFljMTdvalNhZ1NsakowanZEQU5FTjRsQmNoUVlxWlBhWjBoQll3cXJERkxlSnVTS241dW9LZEs1OWJaaG1uelk3QTNBZWRoQTRweEwzMUx2VHpvdTk0VG93VGR6bjEzTXV6b2cxNV9Sc1F1YWh5VFJianBGbjBMdGhBZGt6SXczT3ZtR3JRcVN3dEV6TGxaMDhyTzFSbDl0MkFsVDdCTXhB?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:7f933c918bf4"
+  doi: ~
+  pmid: ~
+  title: "Bloody good job"
+  authors: ~
+  source: "The Times of India"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMk9xU3VOQVNoc2d4U3lYdlJId2JTOURVanN6M1dFU1M0MW1KQXZmZERrQkVrUXJaT3dNZGRxY0JMdHRmVW1hdm5KU0Z0dkdXbVJ2TmV2Tm0zVERTYTRTcmVITlpsNmxRaG5uZ3UxakNwZXV1WWtES1BkcFJQQ0JRbmo1aUZpZ3owNHpndzh4RV92ZkZoZ3lBTXU5MmhWVWJWLURtWtIBqgFBVV95cUxOTFhvYUxBQ0dLOVpzZ3dmZjk0a3RhVjNMcEZYaEVpREJ4Y3lVbEp3U0hmN2JGNFppc2J3V0ozeXplUXllWjZDZlpmQXlTRUhSbkpnbHV3czlza0c4aDRqZ3ZHVjBIZndxNnRlcWpXdHZnQnBEQnlNVHBnOUdQT1YyTXEwTURCYzR2TmNXR3BlMmdOSjFiZW1XVWRfbmVKaTVkVV9YQUZZVFZxZw?oc=5"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a9da6fb6aabd"
+  doi: ~
+  pmid: ~
+  title: "Grail to present new cancer detection data at EDCC and ESMO Congress"
+  authors: ~
+  source: "scanx.trade"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2kwTVBHUmVpbVZOOWhrVjhLYkJQVVU1QUF5LWt1NkFJTVUwZUZBZVlWWWtuVGU2THFlWVRNVjEtYVdPLXZORG9GazhuMTkwdmpDOTBSTzhjaERGN2gyZFY0c3ZTT2RuclJDVG5ZTlltNDVDWE1xc0JLM2x3bTN1YTRqRkZMV1FiVXhfMXo5azkxdXViS2Y0N2M4TUFYUXVFRm8yS1FKSkwwZ2xOZzdwMHhSNGw3dw?oc=5"
+  published_date: "2026-12-16"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:90be5b694a39"
+  doi: ~
+  pmid: ~
+  title: "Grail: what you need to know"
+  authors: ~
+  source: "Vinay Prasad's Observations and Thoughts"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMia0FVX3lxTE43Y1pncUFVdjNkYlVCeVdCZk9sbU1uWGFQVHdBakRzcThEMEJSSS1nVDRQcFJoaUVEYlBHNktaWEw5QTlxR2kxeU9BQUlaTHVMNl9uQUtMNE9zMjlzd3BfZUlUTDFlRkNkT2pr?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:3d7344ea9d78"
+  doi: ~
+  pmid: ~
+  title: "Multi-Cancer Early Detection Market to Reach US$32.75 Billion"
+  authors: ~
+  source: "openPR.com"
+  source_type: "news"
+  via: "googlenews:mced"
+  url: "https://news.google.com/rss/articles/CBMingFBVV95cUxObm04NTVYeW84QnpiQ1pTdUZNMmJWVWlJTS1Zdi00UDlBbFR2YnZvbjc4R1Y5QVo5OXBoc1Z0cGFodVVCMDJRVkJUYndVRnhvSmtqd1RZMzNNNGFhdk4ycWt6dndTTlNwSXFTYThkVEVPWTlPcktmR3ZkWFprQXFvWExEYWVBYXdtcU1CNEppNHkxME5ROE8wd1RMZnZOUQ?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-21"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
