@@ -48,7 +48,7 @@ $icon-home-newsletter: url("images/Cat_3.png");    // "Newsletter"
 // Home page cards (top left)
 $icon-home-post: url("images/Rabbit.png");          // latest blog post
 $icon-home-featured-item: url("images/Iridium_Quality.png"); // each featured article
-$icon-size-featured-item: 32px; // featured cards' icon size (others: $icon-size)
+$icon-size-featured-item: 24px; // featured cards' icon size (others: $icon-size)
 // Page titles, by the page's body class (page-<name>, set in each .qmd)
 $icon-page-titles: (
   "blog": url("images/Rabbit.png"),
