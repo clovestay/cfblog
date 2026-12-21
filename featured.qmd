@@ -1,5 +1,6 @@
 ---
 title: "Featured"
+body-classes: page-featured   # icon slot: $icon-page-titles in styles.scss
 description: ""
 listing:
   id: featured

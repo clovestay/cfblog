@@ -1,5 +1,6 @@
 ---
 title: "Blog"
+body-classes: page-blog   # icon slot: $icon-page-titles in styles.scss
 listing:
   contents: posts
   sort: "date desc"

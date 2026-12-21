@@ -1,5 +1,6 @@
 ---
 title: "Feed"
+body-classes: page-feed   # icon slot: $icon-page-titles in styles.scss
 description: "The newest articles on cell-free technologies"
 listing:
   id: feed
