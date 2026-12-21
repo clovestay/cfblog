@@ -212,6 +212,16 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   Home tag links go to `feed.html#category=<encodeURIComponent(tag)>`, which
   the Feed page applies on load. Don't put classes on `##` headings inside
   these divs: Pandoc moves them onto the enclosing section.
+- **Fonts:** headings + navbar use `$condensed-font-family` (styles.scss):
+  an `@font-face` "Haystack Condensed" mapped via `local()` to the installed
+  Helvetica Neue Condensed Bold (macOS/iOS; bold only, nothing downloaded),
+  then Archivo Narrow (Google Fonts, in `_includes/google-fonts.html`), then
+  Arial Narrow. Archivo Narrow is width-matched (within ~2%).
+- **Hero:** `index.qmd` uses an `<img class="home-hero-image">` of
+  `images/SVG/hero.svg` (not a CSS background), capped at 400px tall. The SVG
+  sets its text in HelveticaNeue-CondensedBold; inside `<img>` it can only use
+  installed fonts, so outline the text when exporting for non-Apple devices.
+  No navbar logo.
 - **Assets:** post images live in the post folder; site-wide images in
   `images/`. `url()` paths in `styles.scss` are resolved from the project root
   and Quarto copies those files next to the compiled CSS

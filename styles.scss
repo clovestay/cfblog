@@ -10,6 +10,13 @@ $page-gutter: 1rem !default;
 // uncomment and set the family names here.
 // $font-family-sans-serif: "Inter", system-ui, -apple-system, sans-serif;
 // $headings-font-family: "Fraunces", Georgia, serif;
+
+// Condensed headings + header: Helvetica Neue Condensed Bold where installed
+// (macOS/iOS, via the @font-face below), else Archivo Narrow (Google Fonts,
+// loaded in _includes/google-fonts.html), else Arial Narrow.
+$condensed-font-family: "Haystack Condensed", "Archivo Narrow", "Arial Narrow", sans-serif;
+$headings-font-family: $condensed-font-family;
+$headings-font-weight: 700;
 // $font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace;
 
 // Palette
@@ -28,10 +35,21 @@ $navbar-hl: $primary;     // hovered and current-page link
 /*-- scss:rules --*/
 // Custom CSS rules go here.
 
-// Navbar logo: fixed height so the tall SVG doesn't collapse inside Quarto's
-// flex brand link (which has overflow: hidden and shrinks to fit).
-.navbar-brand.navbar-brand-logo { flex-shrink: 0; overflow: visible; }
-.navbar-logo { height: 36px; max-height: none; width: auto; }
+// The installed Helvetica Neue Condensed Bold, by its PostScript and full names
+// (only a bold weight exists). Nothing is downloaded.
+@font-face {
+  font-family: "Haystack Condensed";
+  src: local("HelveticaNeue-CondensedBold"), local("Helvetica Neue Condensed Bold");
+  font-weight: 700;
+  font-style: normal;
+}
+
+// Header (navbar title + links) uses the condensed face too.
+.navbar-brand,
+.navbar .nav-link {
+  font-family: $condensed-font-family;
+  font-weight: 700;
+}
 
 // Feed page (_templates/feed-listing.ejs): minimal functional layout only.
 // Restyle freely; keep the listing-* classes (used by search/filtering).
@@ -119,10 +137,10 @@ $navbar-hl: $primary;     // hovered and current-page link
 .post-item-description { margin: 0; }
 .post-item .listing-categories { margin-top: .4rem; }
 
+// Hero image (index.qmd): an <img>, scaled to the column, capped at 400px tall.
 .home-section-hero {
   margin-top: 1.5rem;
-  height: 400px;
-  background: url('images/2x/space.png') center/cover no-repeat; 
+  background: white;
   overflow: visible;
   > p {
     font-size: 6rem;
@@ -130,6 +148,13 @@ $navbar-hl: $primary;     // hovered and current-page link
     text-wrap: break-word;
     max-width: 50%;
   }
+}
+.home-hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
 }
 // Newsletter signup (_includes/subscribe.md). Minimal; restyle freely.
 .subscribe { margin: 1.5rem 0; }

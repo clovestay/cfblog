@@ -39,7 +39,10 @@ listing:
 ::: {.home-column}
 
 ::: {.home-section .home-section-hero}
-cellfreeverse
+```{=html}
+<img class="home-hero-image" src="images/SVG/hero.svg" width="999" height="569"
+     alt="the haystack: weekly updates on liquid biopsy and cell-free nucleic acid technologies">
+```
 :::
 
 ::: {.home-section .home-section-post}

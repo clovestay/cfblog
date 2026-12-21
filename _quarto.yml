@@ -13,7 +13,6 @@ website:
   site-url: "https://haystack.blog"
   search: true                                     # built-in Quarto search (posts + pages)
   navbar:
-    logo: "images/SVG/logo.svg"
     # Site title on the left, all navigation right-aligned.
     right:
       - href: index.qmd
