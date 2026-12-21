@@ -912,7 +912,7 @@
     - cancer/MRD
     - fragmentomics/methylation
     - methods/technology
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1038/s41408-026-01631-7"
@@ -1239,7 +1239,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1093/oncolo/oyag500"
@@ -1279,7 +1279,7 @@
     for integrating this technology into routine oncology practice and shared decision-making."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1001/jamaoncol.2026.5393"
@@ -1877,7 +1877,7 @@
     oncology."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1136/egastro-2026-100683"
@@ -1951,7 +1951,7 @@
   tags:
     - infectious disease
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1017/ash.2026.10909"
@@ -1996,7 +1996,7 @@
     the need for cautious interpretation."
   tags:
     - infectious disease
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1017/ash.2026.10988"
