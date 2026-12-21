@@ -29,6 +29,113 @@ google_news:
     - label: mced
       q: '"multi-cancer early detection" OR "blood-based cancer screening"'
 
+  # Publisher allowlist for Google News results: keep an item only if its
+  # `source` is one of `sources` (exact name, case-insensitive) or matches one
+  # of `patterns` (regex, case-insensitive). Remove both lists to keep all.
+  # Built from the first review (2026-12-21): approved items came from major
+  # outlets, established oncology/diagnostics trade press, and cancer centers
+  # or universities. Not listed: aggregators and markets sites (TradingView,
+  # StreetInsider, Webull, scanx.trade), press-release wires (EIN Presswire,
+  # GlobeNewswire, openPR), social/self-published (Facebook, Substack,
+  # Oncodaily), local TV/papers, and low-authority sites (Bioengineer.org,
+  # Medical Daily, Indian Pharma Post). Add a name here to start keeping it.
+  allowed:
+    sources:
+      # General news
+      - Reuters
+      - Associated Press
+      - AP News
+      - The New York Times
+      - The Washington Post
+      - The Wall Street Journal
+      - Bloomberg
+      - Bloomberg.com
+      - Financial Times
+      - The Economist
+      - The Guardian
+      - BBC
+      - BBC News
+      - CBC
+      - CNN
+      - CNBC
+      - NPR
+      - NBC News
+      - ABC News
+      - CBS News
+      - PBS
+      - Axios
+      - The Atlantic
+      - TIME
+      - Los Angeles Times
+      - The Boston Globe
+      - USA Today
+      - The Telegraph
+      - The Independent
+      - The Times
+      - India Today
+      - The Times of India
+      - The Hindu
+      # Science
+      - Nature
+      - Science
+      - Scientific American
+      - New Scientist
+      - The Scientist
+      - MIT Technology Review
+      - ScienceDaily
+      - EurekAlert!
+      - Medical Xpress
+      # Health, biotech, diagnostics and oncology trade press
+      - STAT
+      - Endpoints News
+      - Fierce Biotech
+      - Fierce Healthcare
+      - Fierce Pharma
+      - BioSpace
+      - BioPharma Dive
+      - MedTech Dive
+      - GenomeWeb
+      - 360Dx
+      - Precision Oncology News
+      - Inside Precision Medicine
+      - GEN - Genetic Engineering and Biotechnology News
+      - MedPage Today
+      - Medscape
+      - Healio
+      - OncLive
+      - Targeted Onc
+      - Targeted Oncology
+      - CancerNetwork
+      - Oncology News Central
+      - The ASCO Post
+      - Cancer Today
+      - Urology Times
+      - Clinical Lab Products
+      - CAP TODAY
+      - The Pathologist
+      - Dark Daily
+      - MedCity News
+      - pharmaphorum
+      - Labiotech.eu
+      - Korea Biomedical Review
+      - KFF Health News
+      - Modern Healthcare
+      - Becker's Hospital Review
+    patterns:
+      # Universities, cancer centers, hospitals, agencies, societies
+      - 'universit'
+      - 'cancer (center|centre|institute)'
+      - 'medical (center|centre)'
+      - 'hospital'
+      - '\bclinic\b'
+      - 'school of medicine'
+      - 'MD Anderson'
+      - 'Memorial Sloan Kettering'
+      - 'Johns Hopkins'
+      - '\bNIH\b|National Institutes of Health'
+      - '\bFDA\b|Food and Drug Administration'
+      - '\b(ASCO|AACR|ESMO)\b'
+
 # Open RSS feeds, always keyword-filtered (title + summary). Many trade sites
 # (GenomeWeb, 360Dx, Fierce, Endpoints) block automated fetches; Google News
 # covers them instead.
