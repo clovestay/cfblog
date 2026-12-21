@@ -37,6 +37,22 @@ test_that("filter_news applies window, exclusions, and keywords to RSS only", {
                  filter_news(dplyr::bind_rows(g, r), as.Date("2026-12-14"), excl, CONFIG$keywords)$title)
 })
 
+test_that("source allowlist matches names and patterns, and only filters Google", {
+  allow <- list(sources = list("STAT", "Example Trade News"), patterns = list("universit", "cancer (center|institute)"))
+  expect_equal(source_allowed(c("stat", " STAT ", "Statnews", "Goteborgs universitet",
+                                "Dana-Farber Cancer Institute", "TradingView", NA), allow),
+               c(TRUE, TRUE, FALSE, TRUE, TRUE, FALSE, FALSE))
+  expect_true(all(source_allowed(c("Anything", NA), list())))         # no allowlist = keep all
+  expect_false(source_allowed("Anything", list(sources = list("STAT"))))  # names only
+
+  g <- parse_rss_items(xml2::read_xml(test_path("fixtures", "googlenews.xml")), "googlenews:t", google = TRUE)
+  r <- parse_rss_items(xml2::read_xml(test_path("fixtures", "news-rss.xml")), "rss:t")
+  cfg <- NEWS_CONFIG
+  cfg$google_news$allowed <- list(sources = list("Some Other Outlet"))
+  kept <- filter_news(dplyr::bind_rows(g, r), as.Date("2026-12-14"), cfg, CONFIG$keywords)
+  expect_equal(kept$title, "Hospitals weigh cell-free DNA screening costs")   # RSS item unaffected
+})
+
 test_that("news items finalize, triage and validate like papers", {
   g <- parse_rss_items(xml2::read_xml(test_path("fixtures", "googlenews.xml")), "googlenews:t", google = TRUE)
   items <- finalize_items(g[1, ], as.Date("2026-12-19")) |> triage_items(CONFIG)

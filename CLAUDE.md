@@ -183,10 +183,14 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   description (Google gives none), `doi`/`pmid` = `~`, id `title:<hash12>`.
   RSS feeds are always keyword-filtered (shared regexes from
   `config/ingest.yml`); Google results only if `keyword_filter: true` (the
-  queries are already specific). `exclude_sources` drops publishers by name.
+  queries are already specific). Google results must also come from an
+  allowed publisher (`google_news: allowed:` = exact `sources` names, or
+  `patterns` regexes for universities, cancer centers, agencies, societies;
+  case-insensitive; `source_allowed()`). RSS feeds skip the allowlist.
+  `exclude_sources` drops publishers by name for every channel.
   Same dedupe + tag rules; own ledger `data/news_seen.csv`. Writes
-  `new_news=N` to `$GITHUB_OUTPUT`. Expect ~10-25 items/day, incl. press
-  releases and several outlets covering the same story (owner rejects extras).
+  `new_news=N` to `$GITHUB_OUTPUT`. Expect ~5 items/day; several outlets may
+  cover the same story (owner rejects extras).
 
 ## Decisions
 
@@ -279,6 +283,15 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (429). Google links are news.google.com redirects (they open the article in a
   browser); resolving them would need per-article fetches. STAT and Dark Daily
   RSS work directly.
+- **News allowlist** (2026-12-21): from the first review (16 approved of 126),
+  approved items came from major outlets, oncology/diagnostics trade press,
+  and cancer centers/universities; unfiltered Google results were ~70%
+  aggregators, markets sites, press-release wires, local news and
+  self-published posts. The allowlist kept 11/16 approved and dropped 84/110
+  rejected; a live run went from 156 to 36 items/week. Low-authority sites
+  the owner approved once (Medical Daily, Oncodaily, scanx.trade, Indian
+  Pharma Post) were left off deliberately. A headline keyword filter was
+  tested and rejected: it dropped 8/11 approved headlines.
 
 ## CI (GitHub Actions)
 

@@ -87,13 +87,30 @@ build_news_channels <- function(config, days) {
   c(google, rss)
 }
 
-# Window, publisher exclusions, and keyword filter (RSS always; Google News
-# only when google_news$keyword_filter is true).
+# TRUE for publishers on the allowlist: a case-insensitive exact name in
+# `sources`, or a match to one of the regexes in `patterns`. An empty
+# allowlist allows everything.
+source_allowed <- function(source, allowlist) {
+  names <- tolower(trimws(unlist(allowlist$sources)))
+  patterns <- unlist(allowlist$patterns)
+  if (length(names) == 0 && length(patterns) == 0) return(rep(TRUE, length(source)))
+  src <- trimws(dplyr::coalesce(source, ""))
+  by_name <- tolower(src) %in% names
+  # matches_any() with no patterns would match everything.
+  by_pattern <- if (length(patterns) > 0) matches_any(src, patterns) else FALSE
+  by_name | by_pattern
+}
+
+# Window, publisher exclusions, then per channel type: Google News items must
+# come from an allowed publisher (google_news$allowed) and, if
+# google_news$keyword_filter is true, match the keywords; RSS items (feeds are
+# hand-picked) must always match the keywords.
 filter_news <- function(items, from, news_config, keywords) {
   items <- items |>
     dplyr::filter(!is.na(published_date), as.Date(published_date) >= from,
                   !source %in% unlist(news_config$exclude_sources))
   is_google <- startsWith(items$via, "googlenews:")
+  allowed <- !is_google | source_allowed(items$source, news_config$google_news$allowed)
   needs_match <- !is_google | isTRUE(news_config$google_news$keyword_filter)
-  items[!needs_match | matches_any(item_text(items), keywords), ]
+  items[allowed & (!needs_match | matches_any(item_text(items), keywords)), ]
 }
