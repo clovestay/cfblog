@@ -29,6 +29,15 @@ test_that("the week's featured and new items are selected without overlap", {
   expect_equal(week_new_items(items, as.Date("2026-11-25"), as.Date("2026-12-02"))$title, "Old paper")
 })
 
+test_that("consecutive weekly windows don't overlap", {
+  mondays <- as.Date(c("2026-12-14", "2026-12-21"))
+  dates <- c("2026-12-14", "2026-12-15", "2026-12-21")   # featured on Mondays + a Tuesday
+  first <- in_window(dates, mondays[1] - 7, mondays[1])
+  second <- in_window(dates, mondays[2] - 7, mondays[2])
+  expect_equal(first, c(TRUE, FALSE, FALSE))
+  expect_equal(second, c(FALSE, TRUE, TRUE))
+})
+
 test_that("markdown has sections, escaped links and the takeaway", {
   items <- week_items()
   content <- list(featured = week_featured(items, as.Date("2026-12-13"), as.Date("2026-12-20")),

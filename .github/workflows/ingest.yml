@@ -1,4 +1,4 @@
-# Daily ingest of papers (data/feed.yml) and news (data/news.yml) -> one
+# Weekly (Saturday) ingest of papers (data/feed.yml) and news (data/news.yml) -> one
 # rolling PR on branch ingest/auto. If that PR is open, new items are committed
 # on top of it (review edits are kept); otherwise the branch is recreated from
 # main and a new PR is opened.
@@ -7,7 +7,7 @@ name: Ingest feed
 
 on:
   schedule:
-    - cron: "17 12 * * *"  # daily 12:17 UTC (off the hour: less queueing)
+    - cron: "17 12 * * 6"  # Saturdays 12:17 UTC (4-5am Pacific; off the hour: less queueing)
   workflow_dispatch:
     inputs:
       dry_run:

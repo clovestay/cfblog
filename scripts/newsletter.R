@@ -45,7 +45,7 @@ newsletter_main <- function(args = commandArgs(trailingOnly = TRUE)) {
     news = week_new_items(news, from, today, exclude_ids = featured$id)
   )
   cli::cli_alert_info(
-    "Window {from} to {today}: {nrow(content$featured)} featured, {nrow(content$posts)} post{?s}, {nrow(content$new_items)} other new item{?s}, {nrow(content$news)} news item{?s}"
+    "Window {from + 1} to {today}: {nrow(content$featured)} featured, {nrow(content$posts)} post{?s}, {nrow(content$new_items)} other new item{?s}, {nrow(content$news)} news item{?s}"
   )
 
   subject <- sub("{date}", pretty_date(today), config$subject, fixed = TRUE)
