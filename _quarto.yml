@@ -4,7 +4,8 @@ project:
   # Files and folders starting with "_" or "." are ignored by Quarto anyway.
   render:
     - "*.qmd"
-  # Validates data/feed.yml; writes feed-listing.yml + featured-listing.yml.
+  # Validates data/feed.yml + data/news.yml; writes feed-listing.yml,
+  # news-listing.yml, featured-listing.yml.
   pre-render: scripts/build_feed_listing.R
 
 website:
@@ -21,6 +22,8 @@ website:
         text: Blog
       - href: feed.qmd
         text: Feed
+      - href: news.qmd
+        text: News
       - href: featured.qmd
         text: Featured
       - href: newsletter.qmd

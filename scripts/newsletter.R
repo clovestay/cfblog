@@ -35,14 +35,17 @@ newsletter_main <- function(args = commandArgs(trailingOnly = TRUE)) {
   from <- today - (opts$days %||% config$days %||% 7)
 
   items <- read_feed("data/feed.yml")
-  featured <- week_featured(items, from, today)
+  news <- read_feed("data/news.yml")
+  # Featured can be papers or news; featured items aren't repeated below.
+  featured <- week_featured(dplyr::bind_rows(items, news), from, today)
   content <- list(
     featured = featured,
     posts = week_posts("posts", from, site_url, today),
-    new_items = week_new_items(items, from, today, exclude_ids = featured$id)
+    new_items = week_new_items(items, from, today, exclude_ids = featured$id),
+    news = week_new_items(news, from, today, exclude_ids = featured$id)
   )
   cli::cli_alert_info(
-    "Window {from} to {today}: {nrow(content$featured)} featured, {nrow(content$posts)} post{?s}, {nrow(content$new_items)} other new item{?s}"
+    "Window {from} to {today}: {nrow(content$featured)} featured, {nrow(content$posts)} post{?s}, {nrow(content$new_items)} other new item{?s}, {nrow(content$news)} news item{?s}"
   )
 
   subject <- sub("{date}", pretty_date(today), config$subject, fixed = TRUE)
@@ -63,12 +66,6 @@ newsletter_main <- function(args = commandArgs(trailingOnly = TRUE)) {
     httr2::req_perform()
   draft <- httr2::resp_body_json(resp)
   cli::cli_alert_success("Draft created in Buttondown: {subject} (id {draft$id %||% '?'})")
-}
-
-# Expose a value to later GitHub Actions steps (no-op locally).
-set_gh_output <- function(name, value) {
-  out <- Sys.getenv("GITHUB_OUTPUT")
-  if (nzchar(out)) cat(sprintf("%s=%s\n", name, value), file = out, append = TRUE)
 }
 
 if (sys.nframe() == 0L) newsletter_main()

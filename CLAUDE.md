@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Quarto website = blog + curated news feed on cell-free DNA/RNA diagnostics
+Quarto website = blog + curated paper feed + news feed on cell-free DNA/RNA diagnostics
 (liquid biopsy, ctDNA, cfRNA, NIPT, donor-derived cfDNA, microbial cfDNA,
 fragmentomics, methylation). The owner does design and writing; Claude helps
 with scaffolding, the ingestion pipeline, and CI.
@@ -10,6 +10,7 @@ with scaffolding, the ingestion pipeline, and CI.
 - [x] Phase 1: Quarto scaffold, blog listing + RSS, placeholder Feed page, sample post, renv
 - [x] Phase 2: ingestion pipeline (dry-run mode), Feed page listing, validation, tests
 - [x] Phase 3: GitHub Actions (daily ingest -> rolling PR, deploy on main, PR validation)
+- [x] News feed: Google News searches + open RSS -> data/news.yml, News page, home section
 
 Work in phases and pause for review after each one.
 
@@ -53,6 +54,7 @@ _quarto.yml              site config; render "*.qmd"; pre-render builds feed lis
 index.qmd                home: one column; latest post, 3 latest featured, 5 newest feed items
 blog.qmd                 blog listing (custom template); tag filter; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
+news.qmd                 News page: approved news items (feed-listing.ejs)
 featured.qmd             Featured page: all featured items (same template, featured order)
 newsletter.qmd           Newsletter page: signup form + Buttondown archive link
 about.qmd
@@ -66,14 +68,19 @@ _templates/feed-listing.ejs  Feed item template (keep listing-* classes: search 
 _templates/post-listing.ejs  Blog page item template
 _templates/home-*.ejs    home page slots: home-post, home-featured, home-feed
 config/ingest.yml        sources, PubMed query, lookback, keyword regexes, tag rules
+config/news.yml          news sources (Google News queries, RSS feeds), lookback, exclusions
 config/newsletter.yml    newsletter window, subject, intro/outro, Buttondown API settings
 data/feed.yml            canonical feed items (bot appends; owner edits)
 data/seen.csv            append-only ledger: id, doi, title_key, first_seen
+data/news.yml            news items (same schema, source_type: news)
+data/news_seen.csv       news ledger (same columns as seen.csv)
 R/
   utils.R                constants (FEED_FIELDS...), UTF-8 IO, load_pipeline()
   normalize.R            clean_text, normalize_doi, title_key, make_id, authors, finalize_items
   fetch_preprints.R      bioRxiv/medRxiv details API (30 records/page, cursor paging)
   fetch_pubmed.R         E-utilities esearch (edat window) + efetch XML parsing
+  fetch_news.R           Google News RSS search + plain RSS feeds; filter_news()
+  pipeline.R             run_channels() (per-channel error capture), set_gh_output()
   filter_dedupe.R        keyword filter, in-batch dedupe, drop_seen
   triage.R               rule tagging + triage_llm() hook (stub)
   store.R                read/append feed.yml, ledger
@@ -83,22 +90,23 @@ R/
   newsletter.R           week's featured/new items + posts -> Markdown; Buttondown draft request
 scripts/
   ingest.R               CLI: fetch -> filter -> dedupe -> triage -> append
-  validate_feed.R        CLI: validate data/feed.yml (non-zero exit on problems)
-  build_feed_listing.R   Quarto pre-render: validate + write feed-listing.yml, featured-listing.yml
+  ingest_news.R          CLI: same flow for news -> data/news.yml
+  validate_feed.R        CLI: validate data/feed.yml + data/news.yml (non-zero exit on problems)
+  build_feed_listing.R   Quarto pre-render: validate; write feed-, news-, featured-listing.yml
   newsletter.R           CLI: build the weekly issue; --dry-run or create a Buttondown draft
 tests/testthat/          unit tests + synthetic fixtures (no network)
 _dependencies.R          packages renv should track that no script uses via pkg::
 renv.lock, renv/, .Rprofile
 .github/workflows/
-  ingest.yml             daily 12:17 UTC + manual (dry_run, days inputs) -> rolling PR
+  ingest.yml             daily 12:17 UTC + manual (dry_run, days inputs): papers + news -> rolling PR
   deploy.yml             push to main -> quarto render -> GitHub Pages
   validate.yml           pull_request + manual: tests, validate feed, render
   newsletter.yml         Fridays 14:00 UTC + manual (dry_run) -> Buttondown DRAFT
 ```
 
-Generated, gitignored: `feed-listing.yml`, `featured-listing.yml` (must NOT
+Generated, gitignored: `feed-listing.yml`, `news-listing.yml`, `featured-listing.yml` (must NOT
 start with `_`: Quarto skips underscore files as listing contents), `_ingest_summary.md`,
-`_ingest_preview.yml`, `_newsletter_preview.md`, `_site/`.
+`_ingest_preview.yml`, `_news_summary.md`, `_news_preview.yml`, `_newsletter_preview.md`, `_site/`.
 
 ## Run locally
 
@@ -108,11 +116,14 @@ Rscript scripts/ingest.R --dry-run                 # fetch + preview, writes not
 Rscript scripts/ingest.R                           # append new items to data/feed.yml
 Rscript scripts/ingest.R --days=3 --source=pubmed  # options: --source=all|preprints|pubmed,
                                                    #   --data-dir=DIR, --config=FILE
-Rscript scripts/validate_feed.R                    # check data/feed.yml
+Rscript scripts/ingest_news.R --dry-run            # news: preview only (-> _news_preview.yml)
+Rscript scripts/ingest_news.R                      # append new news to data/news.yml (--days, --data-dir, --config)
+Rscript scripts/validate_feed.R                    # check data/feed.yml + data/news.yml
 Rscript -e 'testthat::test_dir("tests/testthat")'  # unit tests (offline)
 quarto preview                                     # live preview (runs pre-render)
 quarto render                                      # full build into _site/
 CFBLOG_FEED=path/to/other.yml quarto render        # render Feed from another file
+CFBLOG_NEWS=path/to/news.yml quarto render         # render News from another file
 Rscript scripts/newsletter.R --dry-run             # weekly issue -> _newsletter_preview.md
 Rscript scripts/newsletter.R --dry-run --date=2026-12-25 --days=7   # a specific week
 ```
@@ -134,7 +145,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   title: "..."
   authors: "Last FI, Last FI, et al."      # first max_authors names
   source: "medRxiv"                        # server or journal (ISO abbreviation)
-  source_type: "preprint"                  # preprint | journal
+  source_type: "preprint"                  # preprint | journal | news
   via: "medrxiv:oncology"                  # channel that found it ("pubmed", "<server>:<category>")
   url: "https://..."                       # preprint page, else doi.org, else PubMed
   published_date: "2026-12-18"             # preprint post date / PubMed epub date (fallback: entry date)
@@ -164,6 +175,18 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 - Tag rules: every matching rule adds its tag; `field: title` limits a rule to
   the title. LLM hook: implement `triage_llm()` in `R/triage.R` (contract in
   comments) and set `triage: method: llm`.
+- **News** (`scripts/ingest_news.R`, `config/news.yml`): channels
+  `googlenews:<label>` (Google News RSS search, `q ... when:<days>d`) and
+  `rss:<label>` (plain RSS). Items keep the paper schema with
+  `source_type: news`, `via` = channel, `source` = publisher (Google's
+  `<source>`; the " - Publisher" title suffix is stripped), `abstract` = RSS
+  description (Google gives none), `doi`/`pmid` = `~`, id `title:<hash12>`.
+  RSS feeds are always keyword-filtered (shared regexes from
+  `config/ingest.yml`); Google results only if `keyword_filter: true` (the
+  queries are already specific). `exclude_sources` drops publishers by name.
+  Same dedupe + tag rules; own ledger `data/news_seen.csv`. Writes
+  `new_news=N` to `$GITHUB_OUTPUT`. Expect ~10-25 items/day, incl. press
+  releases and several outlets covering the same story (owner rejects extras).
 
 ## Decisions
 
@@ -197,7 +220,11 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   latest post (`contents: posts`, `max-items: 1`), the 3 most recently
   featured items (`featured-listing.yml`, `max-items: 3`, `sort: false`), and
   the 5 newest approved items (`feed-listing.yml`, `max-items: 5`; may repeat
-  featured items).
+  featured items), then "Latest news": 5 newest approved news items
+  (`news-listing.yml`). `home-feed.ejs` takes `template-params` `tag-page`
+  (where tag links go; default `feed.html`, news uses `news.html`) and `empty`.
+  News items can be featured too (pre-render builds `featured-listing.yml`
+  from feed + news); their home tag links still go to the Feed page.
 - **Featuring:** `featured: "YYYY-MM-DD"` (the date featured) on an approved
   item. Pre-render writes all featured items to `featured-listing.yml`, sorted
   by featured date desc (listings use `sort: false` to keep that order);
@@ -232,7 +259,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (`newsletter: buttondown:`) and reaches the form via `{{< meta >}}`.
   `scripts/newsletter.R` builds the issue from the last `days` (window ends on
   the run date): items featured in the window (with takeaways), posts dated in
-  it, and other approved items ingested in it; then POSTs to
+  it, other approved papers ingested in it, and an "In the news" list of
+  approved news ingested in it (`max_news_items`); then POSTs to
   `https://api.buttondown.com/v1/emails` with `Authorization: Token`,
   `X-API-Version`, and **`status: "draft"` always** (the API default
   `about_to_send` emails everyone immediately; a test guards this). Empty week
@@ -243,7 +271,14 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 - **Search:** Quarto's built-in site search covers posts/pages (and indexes the
   Feed page as one page). Per-item pages are a possible later addition.
 - **Ingest PR:** one rolling branch `ingest/auto`; runs commit on top of an open
-  PR instead of resetting it, so unmerged review edits are never lost.
+  PR instead of resetting it, so unmerged review edits are never lost. Papers
+  and news share it.
+- **News sources:** Google News RSS search, because most trade sites
+  (GenomeWeb, 360Dx, Precision Oncology News, Fierce, Endpoints, GlobeNewswire)
+  return 403 to automated fetches and BioSpace's feed 404s; GDELT rate-limits
+  (429). Google links are news.google.com redirects (they open the article in a
+  browser); resolving them would need per-article fetches. STAT and Dark Daily
+  RSS work directly.
 
 ## CI (GitHub Actions)
 
@@ -254,12 +289,16 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (keep the two in sync; bump deliberately).
 - **ingest.yml:** if an open PR from `ingest/auto` exists, check out that branch
   and merge `main` into it (a conflict fails the run with an error pointing at
-  the PR); otherwise reset `ingest/auto` to `main`. Run `scripts/ingest.R`;
-  if `new_items > 0`, commit `data/feed.yml` + `data/seen.csv` and either push
-  (open PR; summary posted as a PR comment) or force-push with lease and
-  `gh pr create` (summary as PR body). 0 new items -> no commit. Dry run uploads
-  `_ingest_summary.md` + `_ingest_preview.yml` as an artifact. Every run adds the
-  summary to the job page. Closing the PR unmerged discards its items (they may
+  the PR); otherwise reset `ingest/auto` to `main`. Run `scripts/ingest.R`,
+  then `scripts/ingest_news.R` (`continue-on-error`: it runs even if papers
+  failed, and its failure never blocks papers). Both summaries are combined
+  into `_run_summary.md`. If `new_items > 0` or `new_news > 0`, commit
+  `data/feed.yml`, `data/seen.csv`, `data/news.yml`, `data/news_seen.csv` and
+  either push (open PR; summary posted as a PR comment) or force-push with
+  lease and `gh pr create` (summary as PR body). 0 new items -> no commit. Dry
+  run uploads both summaries + previews as an artifact. Every run adds the
+  summary to the job page. Actions expressions have no `+`: compare each count
+  with `> 0`. Closing the PR unmerged discards its items (they may
   return while inside the lookback window).
 - Bot PRs (opened with `GITHUB_TOKEN`) don't trigger other workflows, so
   `validate.yml` doesn't run on them automatically; the owner's pushes to the

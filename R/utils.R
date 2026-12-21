@@ -17,7 +17,7 @@ FEED_FIELDS <- c(
 SCALAR_FIELDS <- setdiff(FEED_FIELDS, "tags")
 
 STATUSES <- c("pending", "approved", "rejected")
-SOURCE_TYPES <- c("preprint", "journal")
+SOURCE_TYPES <- c("preprint", "journal", "news")
 
 # Today's date in UTC (CI runs in UTC; keep local runs consistent).
 today_utc <- function() {

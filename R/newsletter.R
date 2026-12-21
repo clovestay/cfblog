@@ -61,12 +61,19 @@ featured_block <- function(item, label) {
   )
 }
 
-# Markdown body for the issue. `content` = list(featured, posts, new_items).
+# "- [title](url) (source)" lines.
+item_bullets <- function(items) {
+  sprintf("- %s (%s)", purrr::map2_chr(items$title, items$url, md_link), items$source)
+}
+
+# Markdown body for the issue. `content` = list(featured, posts, new_items,
+# news); `news` is optional.
 newsletter_markdown <- function(content, config, site_url) {
   site <- sub("/$", "", site_url)
   featured <- content$featured
   posts <- content$posts
   new_items <- utils::head(content$new_items, config$max_new_items %||% 8)
+  news <- utils::head(content$news %||% new_items[0, ], config$max_news_items %||% 5)
 
   c(
     trimws(config$intro), "",
@@ -80,18 +87,19 @@ newsletter_markdown <- function(content, config, site_url) {
       "## Featured this week", "",
       unlist(purrr::map(seq_len(nrow(featured)), \(i) featured_block(featured[i, ], config$takeaway_label)))
     ),
-    if (nrow(new_items) > 0) c(
-      "## Also new in the feed", "",
-      sprintf("- %s (%s)", purrr::map2_chr(new_items$title, new_items$url, md_link), new_items$source),
-      ""
-    ),
+    if (nrow(new_items) > 0) c("## Also new in the feed", "", item_bullets(new_items), ""),
+    if (nrow(news) > 0) c("## In the news", "", item_bullets(news), ""),
     trimws(config$outro), "",
-    sprintf("[Featured](%s/featured.html) \u00b7 [Feed](%s/feed.html) \u00b7 [Blog](%s/blog.html)", site, site, site)
+    sprintf(
+      "[Featured](%s/featured.html) \u00b7 [Feed](%s/feed.html) \u00b7 [News](%s/news.html) \u00b7 [Blog](%s/blog.html)",
+      site, site, site, site
+    )
   )
 }
 
 has_content <- function(content) {
-  nrow(content$featured) + nrow(content$posts) + nrow(content$new_items) > 0
+  n_news <- if (is.null(content$news)) 0L else nrow(content$news)
+  nrow(content$featured) + nrow(content$posts) + nrow(content$new_items) + n_news > 0
 }
 
 # Buttondown create-email request. status is ALWAYS "draft": the API default

@@ -1,6 +1,7 @@
 # Run summary (console + Markdown used as the ingest PR body).
 
-summarize_run <- function(items, channels, window, dry_run = FALSE, max_listed = 200) {
+summarize_run <- function(items, channels, window, dry_run = FALSE, max_listed = 200,
+                          title = "Feed ingest", feed_file = "data/feed.yml") {
   channel_rows <- purrr::pmap_chr(channels, \(channel, fetched, kept, error) {
     status <- if (is.na(error)) "ok" else paste("FAILED:", error)
     sprintf("| %s | %d | %d | %s |", channel, fetched, kept, gsub("[|\n]", " ", status))
@@ -18,11 +19,11 @@ summarize_run <- function(items, channels, window, dry_run = FALSE, max_listed =
   more <- if (nrow(items) > max_listed) sprintf("\n_...and %d more._", nrow(items) - max_listed)
 
   c(
-    sprintf("## Feed ingest%s: %s", if (dry_run) " (dry run)" else "", format(window$to)),
+    sprintf("## %s%s: %s", title, if (dry_run) " (dry run)" else "", format(window$to)),
     "",
     sprintf("Window %s to %s | **%d new item(s)** marked `pending`.", window$from, window$to, nrow(items)),
     "",
-    "Review in `data/feed.yml`: set `status: approved` or `rejected`, fix `tags`, add an optional `note`.",
+    sprintf("Review in `%s`: set `status: approved` or `rejected`, fix `tags`, add an optional `note`.", feed_file),
     "",
     "| Channel | Fetched | Kept after filters | Status |", "|---|---|---|---|",
     channel_rows,

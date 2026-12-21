@@ -1,30 +1,40 @@
 #!/usr/bin/env Rscript
 # Quarto pre-render step: validate data/feed.yml, then write
 #   feed-listing.yml      approved items, newest first (Feed page, home page)
-#   featured-listing.yml  featured items, most recently featured first
+#   news-listing.yml      approved news items, newest first (News page, home page)
+#   featured-listing.yml  featured papers + news, most recently featured first
 #                         (Featured page, home page)
 # Set CFBLOG_FEED=path/to/other.yml to preview with a different feed file.
 
 source("R/utils.R")
 load_pipeline("R")
 
-build_listing_main <- function() {
-  feed_path <- Sys.getenv("CFBLOG_FEED", "data/feed.yml")
-  vocabulary <- yaml::read_yaml("config/ingest.yml")$tags$vocabulary
-
-  problems <- validate_feed_file(feed_path, vocabulary)
+# Validate one feed file; stop the render on problems.
+check_feed_file <- function(path, vocabulary) {
+  problems <- validate_feed_file(path, vocabulary)
   if (nrow(problems) > 0) {
     purrr::walk2(problems$id, problems$problem, \(id, msg) cli::cli_bullets(c(x = "{id}: {msg}")))
-    cli::cli_alert_danger("{feed_path} is invalid; fix it before rendering.")
+    cli::cli_alert_danger("{path} is invalid; fix it before rendering.")
     quit(status = 1)
   }
+  read_feed(path)
+}
 
-  feed <- read_feed(feed_path)
+build_listing_main <- function() {
+  feed_path <- Sys.getenv("CFBLOG_FEED", "data/feed.yml")
+  news_path <- Sys.getenv("CFBLOG_NEWS", "data/news.yml")
+  vocabulary <- read_yaml_utf8("config/ingest.yml")$tags$vocabulary
+
+  feed <- check_feed_file(feed_path, vocabulary)
+  news <- check_feed_file(news_path, vocabulary)
   items <- approved_items(feed)
-  featured <- featured_items(feed)
+  news_items <- approved_items(news)
+  featured <- featured_items(dplyr::bind_rows(feed, news))
   write_feed_listing(items, "feed-listing.yml")
+  write_feed_listing(news_items, "news-listing.yml")
   write_feed_listing(featured, "featured-listing.yml")
   cli::cli_alert_info("Feed listing: {nrow(items)} approved item{?s} from {feed_path}")
+  cli::cli_alert_info("News listing: {nrow(news_items)} approved item{?s} from {news_path}")
   cli::cli_alert_info("Featured listing: {nrow(featured)} item{?s}")
 
   # Subscribe forms post to Buttondown; warn while the username is a placeholder.

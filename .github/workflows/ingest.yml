@@ -1,6 +1,7 @@
-# Daily feed ingest -> one rolling PR on branch ingest/auto.
-# If that PR is open, new items are committed on top of it (review edits are
-# kept); otherwise the branch is recreated from main and a new PR is opened.
+# Daily ingest of papers (data/feed.yml) and news (data/news.yml) -> one
+# rolling PR on branch ingest/auto. If that PR is open, new items are committed
+# on top of it (review edits are kept); otherwise the branch is recreated from
+# main and a new PR is opened.
 
 name: Ingest feed
 
@@ -82,9 +83,32 @@ jobs:
           fi
           Rscript scripts/ingest.R "${args[@]}"
 
-      - name: Add run summary to the job page
+      # News runs even if the papers ingest failed, and its failure never
+      # blocks committing papers.
+      - name: Run news ingest
+        id: news
+        if: ${{ !cancelled() && steps.branch.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          DAYS: ${{ inputs.days }}
+        run: |
+          args=()
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [[ "$DAYS" =~ ^[0-9]+$ ]]; then args+=("--days=$DAYS"); fi
+          Rscript scripts/ingest_news.R "${args[@]}"
+
+      - name: Combine run summaries
         if: always()
-        run: if [ -f _ingest_summary.md ]; then cat _ingest_summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+        run: |
+          : > _run_summary.md
+          for f in _ingest_summary.md _news_summary.md; do
+            if [ -f "$f" ]; then cat "$f" >> _run_summary.md; echo >> _run_summary.md; fi
+          done
+          if [ "${{ steps.news.outcome }}" = "failure" ]; then
+            echo "**News ingest failed**; see the job log." >> _run_summary.md
+          fi
+          cat _run_summary.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload dry-run preview
         if: inputs.dry_run
@@ -94,26 +118,32 @@ jobs:
           path: |
             _ingest_summary.md
             _ingest_preview.yml
+            _news_summary.md
+            _news_preview.yml
+          if-no-files-found: ignore
 
       - name: Commit, then open or update the PR
-        if: ${{ !inputs.dry_run && fromJSON(steps.ingest.outputs.new_items || '0') > 0 }}
+        if: >-
+          ${{ !cancelled() && steps.branch.outcome == 'success' && !inputs.dry_run &&
+          (fromJSON(steps.ingest.outputs.new_items || '0') > 0 || fromJSON(steps.news.outputs.new_news || '0') > 0) }}
         env:
           PR: ${{ steps.branch.outputs.pr }}
-          NEW_ITEMS: ${{ steps.ingest.outputs.new_items }}
+          NEW_ITEMS: ${{ steps.ingest.outputs.new_items || '0' }}
+          NEW_NEWS: ${{ steps.news.outputs.new_news || '0' }}
         run: |
-          git add data/feed.yml data/seen.csv
-          git commit -m "Feed ingest $(date -u +%F): $NEW_ITEMS new item(s)"
+          git add data/feed.yml data/seen.csv data/news.yml data/news_seen.csv
+          git commit -m "Ingest $(date -u +%F): $NEW_ITEMS paper(s), $NEW_NEWS news item(s)"
           if [ -n "$PR" ]; then
             git push origin "$BRANCH"
-            gh pr comment "$PR" --body-file _ingest_summary.md
+            gh pr comment "$PR" --body-file _run_summary.md
           else
             git push --force-with-lease origin "$BRANCH"
             {
-              echo "Automated feed ingest. Review the new items in \`data/feed.yml\`, then merge."
+              echo "Automated ingest. Review the new items in \`data/feed.yml\` (papers) and \`data/news.yml\` (news), then merge."
               echo "Later runs add commits to this PR and post their summary as a comment."
               echo "Closing without merging discards these items (they may return while still in the lookback window)."
               echo
-              cat _ingest_summary.md
+              cat _run_summary.md
             } > _pr_body.md
             gh pr create --base "$BASE" --head "$BRANCH" \
               --title "Feed ingest: new items to review" --body-file _pr_body.md

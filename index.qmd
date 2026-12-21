@@ -34,6 +34,19 @@ listing:
     categories: false
     sort-ui: false
     filter-ui: false
+  # 4. Five most recent approved news items (data/news.yml).
+  - id: recent-news
+    contents: news-listing.yml
+    sort: "date desc"
+    max-items: 5
+    template: _templates/home-feed.ejs
+    template-params:
+      tag-page: news.html
+      empty: "No news yet."
+    date-format: "MMM D, YYYY"
+    categories: false
+    sort-ui: false
+    filter-ui: false
 ---
 
 ::: {.home-column}
@@ -60,12 +73,21 @@ listing:
 :::
 
 ::: {.home-section .home-section-feed}
-## Latest from the feed
+## Recent articles
 
 ::: {#recent-feed}
 :::
 
 [All feed items &rarr;](feed.qmd){.home-more}
+:::
+
+::: {.home-section .home-section-news}
+## Latest news
+
+::: {#recent-news}
+:::
+
+[All news &rarr;](news.qmd){.home-more}
 :::
 
 ::: {.home-section .home-section-newsletter}

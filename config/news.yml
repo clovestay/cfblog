@@ -1,0 +1,42 @@
+# News ingest (scripts/ingest_news.R). Keyword regexes, tag vocabulary and
+# tag rules are shared with papers: see config/ingest.yml.
+
+lookback_days: 7
+max_authors: 3
+
+google_news:
+  # Each query becomes one channel ("googlenews:<label>"). Google's own
+  # relevance is used; set keyword_filter: true to also require the
+  # config/ingest.yml keywords in the headline.
+  keyword_filter: false
+  params:
+    hl: en-US
+    gl: US
+    ceid: "US:en"
+  queries:
+    - label: liquid-biopsy
+      q: '"liquid biopsy" OR "liquid biopsies"'
+    - label: ctdna
+      q: 'ctDNA OR "circulating tumor DNA"'
+    - label: cfdna
+      q: '"cell-free DNA" OR cfDNA OR "cell-free RNA" OR cfRNA'
+    - label: mrd
+      q: '"minimal residual disease" OR "molecular residual disease"'
+    - label: prenatal
+      q: 'NIPT OR "noninvasive prenatal" OR "non-invasive prenatal" OR "cell-free fetal DNA"'
+    - label: transplant
+      q: '"donor-derived cell-free DNA" OR "dd-cfDNA"'
+    - label: mced
+      q: '"multi-cancer early detection" OR "blood-based cancer screening"'
+
+# Open RSS feeds, always keyword-filtered (title + summary). Many trade sites
+# (GenomeWeb, 360Dx, Fierce, Endpoints) block automated fetches; Google News
+# covers them instead.
+rss:
+  - label: stat
+    url: "https://www.statnews.com/feed/"
+  - label: darkdaily
+    url: "https://www.darkdaily.com/feed/"
+
+# Publishers to drop (exact names as they appear in `source`).
+exclude_sources: []

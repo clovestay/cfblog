@@ -43,6 +43,25 @@ test_that("markdown has sections, escaped links and the takeaway", {
   expect_false(grepl("^---", md[1]))               # Buttondown rejects front matter
 })
 
+test_that("news gets its own capped section and counts as content", {
+  items <- week_items()
+  news <- items[c(3, 3), ]
+  news$title <- c("News one", "News two")
+  news$source <- "STAT"
+  base <- list(featured = items[0, ], posts = tibble::tibble(), new_items = items[0, ])
+  base$posts <- tibble::tibble(title = character(), description = character(),
+                               date = character(), url = character())
+  expect_false(has_content(base))                  # news is optional
+  content <- c(base, list(news = news))
+  expect_true(has_content(content))
+  md <- newsletter_markdown(content, utils::modifyList(NL_CONFIG, list(max_news_items = 1)), "https://x.org")
+  expect_true("## In the news" %in% md)
+  expect_true(any(grepl("News one", md)))
+  expect_false(any(grepl("News two", md)))         # capped
+  expect_false("## Also new in the feed" %in% md)
+  expect_true(any(grepl("(https://x.org/news.html)", md, fixed = TRUE)))
+})
+
 test_that("Buttondown request always saves a draft", {
   req <- buttondown_draft_request("S", "B", "secret-key", NL_CONFIG)
   expect_equal(req$body$data$status, "draft")

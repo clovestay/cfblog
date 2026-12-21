@@ -19,3 +19,8 @@
 
 **/*.quarto_ipynb
 /_newsletter_preview.md
+/news-listing.yml
+/_news_summary.md
+/_news_preview.yml
+_run_summary.md
+_pr_body.md
