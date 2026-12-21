@@ -214,7 +214,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `page-layout: custom` for all pages (no Quarto grid; don't set
   `page-layout: full` on a page). In `styles.scss`, the navbar contents,
   `#quarto-content`, and the post title banner's inner `.quarto-title` /
-  `.quarto-title-meta` share `$page-column-width` + `$page-gutter` (banner
+  `.quarto-title-meta` and the footer share `$page-column-width` + `$page-gutter` (banner
   background stays full width). Custom layout has no margin column, so Quarto
   drops its category sidebar: `feed-listing.ejs` and `post-listing.ejs` draw a
   `.quarto-listing-category.listing-tag-bar` row from `items` (counts computed
@@ -225,6 +225,10 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (`newsletter.qmd`), is styled as a button in `styles.scss` by matching
   `.nav-link[href$="newsletter.html"]` (Quarto nav items can't take a class;
   its `li` is flex-centered on desktop via `:has()`).
+- **Footer:** `website: page-footer` in `_quarto.yml`: `mailto:` link to
+  clove@haystack.blog (left), blog RSS icon (right). Quarto drops an item's
+  icon when it also has text. `.footer > .nav-footer` shares the column
+  width; the outer items' padding is removed so they sit flush with the text.
 - **Home page:** `body-classes: home`. Listings:
   latest post (`contents: posts`, `max-items: 1`), the 3 most recently
   featured papers (`featured-feed-listing.yml`, `max-items: 3`, `sort: false`;

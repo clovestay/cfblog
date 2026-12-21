@@ -28,12 +28,19 @@ website:
         text: Featured
       - href: about.qmd
         text: About
-      - icon: rss
-        href: blog.xml
-        aria-label: Blog RSS feed
       # Styled as a button in styles.scss (matched by its newsletter.html link).
       - href: newsletter.qmd
         text: Subscribe
+  # Footer on every page: contact email left, blog RSS right.
+  page-footer:
+    # (Quarto drops the icon when an item also has text.)
+    left:
+      - text: clove@haystack.blog
+        href: "mailto:clove@haystack.blog"
+    right:
+      - icon: rss
+        href: blog.xml
+        aria-label: Blog RSS feed
 
 # Newsletter (Buttondown). The username is the one in your Buttondown URL
 # (buttondown.com/<username>); it drives the subscribe form on every page that

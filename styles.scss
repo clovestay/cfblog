@@ -73,12 +73,18 @@ $navbar-hl: $primary;     // hovered and current-page link
 .navbar > .navbar-container,
 #quarto-content,
 .quarto-title-banner > .quarto-title,
-#title-block-header > .quarto-title-meta {
+#title-block-header > .quarto-title-meta,
+.footer > .nav-footer {
   max-width: $page-column-width + 2 * $page-gutter;
   margin-inline: auto;
   padding-inline: $page-gutter;
 }
 #quarto-content { padding-block: 2rem 3rem; }
+// Footer (page-footer in _quarto.yml): email left, RSS right, flush with the
+// column's text edges.
+// Quarto pads every footer item; drop only the outer edges.
+.nav-footer .footer-items .nav-item:first-child .nav-link { padding-left: 0; }
+.nav-footer .footer-items .nav-item:last-child .nav-link { padding-right: 0; }
 
 // Tag filter row above listings (drawn by the listing templates; Quarto's
 // own category sidebar needs a margin column, which this layout doesn't have).
