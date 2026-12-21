@@ -38,23 +38,24 @@ $navbar-hl: $primary;     // hovered and current-page link
 // column, so nothing moves. Each slot is `null` (dashed placeholder) or an
 // image, e.g. url("images/icons/featured.svg") (paths from the project root;
 // Quarto copies the files). Hidden below 992px wide (no room in the margin).
-$icon-size: 48px;
+$icon-size: 40px;
 $icon-gap: 1rem;    // between icon and text
 // Home page section headings
-$icon-home-featured: null;      // "Featured"
-$icon-home-feed: null;          // "Recent articles"
-$icon-home-news: null;          // "Latest news"
-$icon-home-newsletter: null;    // "Newsletter"
+$icon-home-featured: url("images/Golden_Chicken.png");      // "Featured"
+$icon-home-feed: url("images/White_Cow.png");          // "Recent articles"
+$icon-home-news: url("images/Sheep.png");          // "Latest news"
+$icon-home-newsletter: url("images/Cat_3.png");    // "Newsletter"
 // Home page cards (top left)
-$icon-home-post: null;          // latest blog post
-$icon-home-featured-item: null; // each featured article
+$icon-home-post: url("images/Rabbit.png");          // latest blog post
+$icon-home-featured-item: url("images/Iridium_Quality.png"); // each featured article
+$icon-size-featured-item: 32px; // featured cards' icon size (others: $icon-size)
 // Page titles, by the page's body class (page-<name>, set in each .qmd)
 $icon-page-titles: (
-  "blog": null,
-  "feed": null,
-  "news": null,
-  "featured": null,
-  "newsletter": null,
+  "blog": url("images/Rabbit.png"),
+  "feed": url("images/White_Cow.png"),
+  "news": url("images/Sheep.png"),
+  "featured": url("images/Golden_Chicken.png"),
+  "newsletter": url("images/Cat_3.png"),
   "about": null,
 );
 $icon-post-title: null;         // every blog post's title
@@ -126,15 +127,16 @@ $icon-post-title: null;         // every blog post's title
 // Icon slots (variables at the top). Absolutely positioned in the left
 // margin: the element keeps its place, the icon sits $icon-gap to its left.
 // $top: vertical offset; headings center the icon on their first line.
-@mixin icon-slot($image, $top: 0) {
+// $size: overrides $icon-size (the gap to the text stays $icon-gap).
+@mixin icon-slot($image, $top: 0, $size: $icon-size) {
   position: relative;
   &::before {
     content: "";
     position: absolute;
     top: $top;
-    left: calc(-1 * (#{$icon-size} + #{$icon-gap}));
-    width: $icon-size;
-    height: $icon-size;
+    left: calc(-1 * (#{$size} + #{$icon-gap}));
+    width: $size;
+    height: $size;
     @if $image {
       background: $image center / contain no-repeat;
     } @else {
@@ -152,7 +154,7 @@ body.home {
   .home-section-news h2 { @include icon-slot($icon-home-news, $icon-heading-top); }
   .home-section-newsletter h2 { @include icon-slot($icon-home-newsletter, $icon-heading-top); }
   .home-section-post { @include icon-slot($icon-home-post); }
-  .home-featured-item { @include icon-slot($icon-home-featured-item); }
+  .home-featured-item { @include icon-slot($icon-home-featured-item, 0, $icon-size-featured-item); }
 }
 @each $page, $image in $icon-page-titles {
   body.page-#{$page} #title-block-header .quarto-title > h1.title {

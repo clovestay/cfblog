@@ -31,12 +31,13 @@ website:
       # Styled as a button in styles.scss (matched by its newsletter.html link).
       - href: newsletter.qmd
         text: Subscribe
-  # Footer on every page: contact email left, blog RSS right.
+  # Footer on every page: contact email left, icon credit center, blog RSS right.
   page-footer:
     # (Quarto drops the icon when an item also has text.)
     left:
       - text: clove@haystack.blog
         href: "mailto:clove@haystack.blog"
+    center: "Icons © ConcernedApe 2016"
     right:
       - icon: rss
         href: blog.xml

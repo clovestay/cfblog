@@ -225,7 +225,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (`newsletter.qmd`), is styled as a button in `styles.scss` by matching
   `.nav-link[href$="newsletter.html"]` (Quarto nav items can't take a class;
   its `li` is flex-centered on desktop via `:has()`).
-- **Icon slots:** 48px images hanging in the left margin (absolutely
+- **Icon slots:** `$icon-size` (40px) images hanging in the left margin (absolutely
   positioned `::before`, `$icon-gap` left of the element, so nothing moves;
   hidden below Bootstrap `lg`, 992px). Set in `styles.scss` defaults: each
   `$icon-*` is `null` (dashed placeholder) or `url("images/...")` (Quarto
@@ -233,11 +233,13 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   Recent articles, Latest news, Newsletter), home latest-post card, each home
   featured card, page titles via `$icon-page-titles` keyed by the page's
   `body-classes: page-<name>` (blog, feed, news, featured, newsletter, about),
-  and post titles (`.quarto-title-banner h1.title`). New page: add
-  `body-classes: page-<name>` and a map entry. Mixin `icon-slot($image, $top)`.
+  and post titles (`.quarto-title-banner h1.title`). Featured cards use
+  `$icon-size-featured-item` (32px; same gap). New page: add
+  `body-classes: page-<name>` and a map entry. Mixin `icon-slot($image, $top, $size)`.
 - **Footer:** `website: page-footer` in `_quarto.yml`: `mailto:` link to
-  clove@haystack.blog (left), blog RSS icon (right). Quarto drops an item's
-  icon when it also has text. `.footer > .nav-footer` shares the column
+  clove@haystack.blog (left), icon credit as a plain string (`center:`;
+  Quarto has no `middle`), blog RSS icon (right). Quarto drops an item's
+  icon when it also has text; on mobile the center item stacks last. `.footer > .nav-footer` shares the column
   width; the outer items' padding is removed so they sit flush with the text.
 - **Home page:** `body-classes: home`. Listings:
   latest post (`contents: posts`, `max-items: 1`), the 3 most recently
