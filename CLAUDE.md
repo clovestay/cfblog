@@ -9,7 +9,7 @@ with scaffolding, the ingestion pipeline, and CI.
 
 - [x] Phase 1: Quarto scaffold, blog listing + RSS, placeholder Feed page, sample post, renv
 - [x] Phase 2: ingestion pipeline (dry-run mode), Feed page listing, validation, tests
-- [x] Phase 3: GitHub Actions (daily ingest -> rolling PR, deploy on main, PR validation)
+- [x] Phase 3: GitHub Actions (weekly ingest -> rolling PR, deploy on main, PR validation)
 - [x] News feed: Google News searches + open RSS -> data/news.yml, News page, home section
 
 Work in phases and pause for review after each one.
@@ -98,10 +98,10 @@ tests/testthat/          unit tests + synthetic fixtures (no network)
 _dependencies.R          packages renv should track that no script uses via pkg::
 renv.lock, renv/, .Rprofile
 .github/workflows/
-  ingest.yml             daily 12:17 UTC + manual (dry_run, days inputs): papers + news -> rolling PR
+  ingest.yml             Saturdays 12:17 UTC + manual (dry_run, days inputs): papers + news -> rolling PR
   deploy.yml             push to main -> quarto render -> GitHub Pages
   validate.yml           pull_request + manual: tests, validate feed, render
-  newsletter.yml         Fridays 14:00 UTC + manual (dry_run) -> Buttondown DRAFT
+  newsletter.yml         Mondays 8am Pacific + manual (dry_run) -> Buttondown DRAFT
 ```
 
 Generated, gitignored: `feed-listing.yml`, `news-listing.yml`, `featured-listing.yml`,
@@ -162,7 +162,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 
 ## Pipeline behavior
 
-- Window: last `lookback_days` (7) by PubMed entry date / preprint post date;
+- Window: last `lookback_days` (9: weekly runs + 2 days' margin; news too) by
+  PubMed entry date / preprint post date;
   overlap with earlier runs is expected and removed by the ledger.
 - Preprints: only version 1 by default (`first_version_only`).
 - Keyword regexes (title + abstract) apply to every source.
@@ -190,7 +191,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   case-insensitive; `source_allowed()`). RSS feeds skip the allowlist.
   `exclude_sources` drops publishers by name for every channel.
   Same dedupe + tag rules; own ledger `data/news_seen.csv`. Writes
-  `new_news=N` to `$GITHUB_OUTPUT`. Expect ~5 items/day; several outlets may
+  `new_news=N` to `$GITHUB_OUTPUT`. Expect ~35 items/week; several outlets may
   cover the same story (owner rejects extras).
 
 ## Decisions
@@ -226,16 +227,21 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `.nav-link[href$="newsletter.html"]` (Quarto nav items can't take a class;
   its `li` is flex-centered on desktop via `:has()`).
 - **Icon slots:** `$icon-size` (40px) images hanging in the left margin (absolutely
-  positioned `::before`, `$icon-gap` left of the element, so nothing moves;
-  hidden below Bootstrap `lg`, 992px). Set in `styles.scss` defaults: each
+  positioned `::before`, `$icon-gap` left of the element). When the margin
+  beside the column is too narrow, the element gets `margin-left` equal to
+  exactly the missing room (pure CSS from `100vw`, `$icon-margin`), so text
+  shifts only when necessary and on phones the icon lines up with the text
+  edge; home featured cards use `$narrow: hide` (icon size clamps to 0 as soon
+  as room is missing). Set in `styles.scss` defaults: each
   `$icon-*` is `null` (dashed placeholder) or `url("images/...")` (Quarto
   copies the file next to the CSS). Slots: home section headings (Featured,
   Recent articles, Latest news, Newsletter), home latest-post card, each home
   featured card, page titles via `$icon-page-titles` keyed by the page's
   `body-classes: page-<name>` (blog, feed, news, featured, newsletter, about),
   and post titles (`.quarto-title-banner h1.title`). Featured cards use
-  `$icon-size-featured-item` (32px; same gap). New page: add
-  `body-classes: page-<name>` and a map entry. Mixin `icon-slot($image, $top, $size)`.
+  `$icon-size-featured-item` (24px; same gap). New page: add
+  `body-classes: page-<name>` and a map entry. Mixin
+  `icon-slot($image, $top, $size, $narrow: shift | hide)`.
 - **Footer:** `website: page-footer` in `_quarto.yml`: `mailto:` link to
   clove@haystack.blog (left), icon credit as a plain string (`center:`;
   Quarto has no `middle`), blog RSS icon (right). Quarto drops an item's
@@ -291,8 +297,9 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `https://buttondown.com/api/emails/embed-subscribe/<username>` (fields
   `email`, `embed=1`); the username lives once in `_quarto.yml`
   (`newsletter: buttondown:`) and reaches the form via `{{< meta >}}`.
-  `scripts/newsletter.R` builds the issue from the last `days` (window ends on
-  the run date): items featured in the window (with takeaways), posts dated in
+  `scripts/newsletter.R` builds the issue from the last `days` (window is
+  the `days` days ending on the run date, start day excluded, so weekly
+  issues never overlap; Monday runs cover Tuesday-Monday): items featured in the window (with takeaways), posts dated in
   it, other approved papers ingested in it, and an "In the news" list of
   approved news ingested in it (`max_news_items`); then POSTs to
   `https://api.buttondown.com/v1/emails` with `Authorization: Token`,
@@ -330,6 +337,13 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `LANG=C.UTF-8`.
 - Quarto is pinned by `QUARTO_VERSION` in `deploy.yml` and `validate.yml`
   (keep the two in sync; bump deliberately).
+- **Schedules:** ingest Saturdays 12:17 UTC (owner reviews/merges the PR
+  over the weekend); newsletter draft Mondays 8am Pacific. Cron is UTC with no
+  DST, so newsletter.yml schedules 15:00 and 16:00 UTC Mondays and its `when`
+  job passes only the slot matching `TZ=America/Los_Angeles date +%Z`
+  (15:00 = PDT, 16:00 = PST; checked via `github.event.schedule`, so a
+  delayed run still counts). A missed Saturday ingest: run it by hand (the
+  9-day lookback covers a short delay; use the `days` input for longer).
 - **ingest.yml:** if an open PR from `ingest/auto` exists, check out that branch
   and merge `main` into it (a conflict fails the run with an error pointing at
   the PR); otherwise reset `ingest/auto` to `main`. Run `scripts/ingest.R`,

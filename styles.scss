@@ -37,7 +37,9 @@ $navbar-hl: $primary;     // hovered and current-page link
 // Icon slots: small images that hang in the left margin, outside the text
 // column, so nothing moves. Each slot is `null` (dashed placeholder) or an
 // image, e.g. url("images/icons/featured.svg") (paths from the project root;
-// Quarto copies the files). Hidden below 992px wide (no room in the margin).
+// Quarto copies the files). When the margin is too narrow (mobile), the
+// element shifts right just enough to make room; featured cards on the home
+// page hide their icon instead.
 $icon-size: 40px;
 $icon-gap: 1rem;    // between icon and text
 // Home page section headings
@@ -125,11 +127,19 @@ $icon-post-title: url("images/Rabbit.png");         // every blog post's title
 }
 
 // Icon slots (variables at the top). Absolutely positioned in the left
-// margin: the element keeps its place, the icon sits $icon-gap to its left.
-// $top: vertical offset; headings center the icon on their first line.
-// $size: overrides $icon-size (the gap to the text stays $icon-gap).
-@mixin icon-slot($image, $top: 0, $size: $icon-size) {
+// margin: the icon sits $icon-gap left of the element. $top: vertical offset
+// (headings center the icon on their first line). $size: overrides $icon-size.
+// $narrow: what happens when the margin beside the column can't fit the icon:
+//   shift  the element moves right by exactly the missing room (none when
+//          it fits; on phones the icon then lines up with the text edge)
+//   hide   the icon disappears instead
+// $icon-margin is the room left of the column (beyond the gutter); 100vw
+// includes a classic scrollbar, so on such systems it reads a few px high.
+$icon-margin: max(0px, calc((100vw - #{$page-column-width + 2 * $page-gutter}) / 2));
+@mixin icon-slot($image, $top: 0, $size: $icon-size, $narrow: shift) {
+  $missing: calc(#{$size} + #{$icon-gap} - #{$icon-margin});
   position: relative;
+  @if $narrow == shift { margin-left: max(0px, #{$missing}); }
   &::before {
     content: "";
     position: absolute;
@@ -143,7 +153,13 @@ $icon-post-title: url("images/Rabbit.png");         // every blog post's title
       border: 1px dashed rgba($body-color, .35);  // placeholder
       border-radius: $border-radius;
     }
-    @include media-breakpoint-down(lg) { display: none; }
+    @if $narrow == hide {
+      // Full size when it fits, 0 as soon as any room is missing.
+      $shown: clamp(0px, calc(-1000 * #{$missing}), #{$size});
+      width: $shown;
+      height: $shown;
+      @if not $image { border-width: clamp(0px, calc(-1000 * #{$missing}), 1px); }
+    }
   }
 }
 $icon-heading-top: calc(.6em - #{$icon-size} / 2);  // first line (line-height 1.2)
@@ -154,7 +170,7 @@ body.home {
   .home-section-news h2 { @include icon-slot($icon-home-news, $icon-heading-top); }
   .home-section-newsletter h2 { @include icon-slot($icon-home-newsletter, $icon-heading-top); }
   .home-section-post { @include icon-slot($icon-home-post); }
-  .home-featured-item { @include icon-slot($icon-home-featured-item, 0, $icon-size-featured-item); }
+  .home-featured-item { @include icon-slot($icon-home-featured-item, 0, $icon-size-featured-item, hide); }
 }
 @each $page, $image in $icon-page-titles {
   body.page-#{$page} #title-block-header .quarto-title > h1.title {
