@@ -2019,7 +2019,7 @@
     reassessment of further testing."
   tags:
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fphar.2026.1946004"
@@ -2066,7 +2066,7 @@
     of early-stage NSCLC."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.3389/fmed.2026.1954994"
@@ -2112,7 +2112,7 @@
     (SMART) study."
   tags:
     - prenatal
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/cncr.70666"
@@ -2129,7 +2129,7 @@
   abstract: ~
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.4193/rhin26.426"
@@ -2166,9 +2166,10 @@
     in non-eosinophilic CRS."
   tags:
     - other
-  status: pending
+  status: approved
   note: ~
-  featured: ~
+  featured: "2026-12-23"
+  takeaway: "Compelling endotyping capabilities in non-neoplastic disease with a notable eosinophil interaction!"
 - id: "doi:10.1007/s11864-026-01435-8"
   doi: "10.1007/s11864-026-01435-8"
   pmid: "43193763"
@@ -2207,7 +2208,7 @@
     care will remain unrealized for the majority of affected patients worldwide."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s00604-026-08646-8"
@@ -2235,7 +2236,7 @@
     low-abundance miRNAs in tumor liquid biopsy studies."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1111/tan.71156"
@@ -2266,7 +2267,7 @@
   tags:
     - transplant
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1200/op-26-00984"
@@ -2311,7 +2312,7 @@
     treatment in routine oncology practice."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1096/fj.202604480r"
@@ -2353,7 +2354,7 @@
     further development of non-invasive genetic testing in bovine embryo production."
   tags:
     - prenatal
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s41061-026-00581-9"
@@ -2408,7 +2409,7 @@
     systems for breast cancer."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1021/acs.analchem.6c05725"
@@ -2450,7 +2451,7 @@
     from conventional bulk detection to single-subtype precision subtyping."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1039/d6tb02156e"
@@ -2486,7 +2487,7 @@
     of RCA nanotechnology."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1093/biomethods/bpag071"
@@ -2522,7 +2523,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.3389/fonc.2026.2026689"
@@ -2560,7 +2561,7 @@
     and personalized treatment strategies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/clc.70537"
@@ -2604,7 +2605,7 @@
     studies are warranted to validate these findings."
   tags:
     - other
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1002/cnr2.70803"
@@ -2638,7 +2639,7 @@
     treatment discontinuation remain to be established in prospective trials."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1186/s12967-026-09090-1"
@@ -2679,7 +2680,7 @@
     treatment-sequencing framework after CDK4/6i progression."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1186/s12885-026-17005-y"
@@ -2717,7 +2718,7 @@
     and cluster dynamics."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1186/s12885-026-17047-2"
@@ -2765,7 +2766,7 @@
     - cancer/MRD
     - fragmentomics/methylation
     - methods/technology
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1186/s12885-026-16983-3"
@@ -2824,7 +2825,7 @@
     performance may vary according to tumor type and clinical context."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s10911-026-09614-x"
@@ -2867,7 +2868,7 @@
     stratification."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s00604-026-08625-z"
@@ -2903,7 +2904,7 @@
     enhanced, demonstrating promising application prospects in the liquid biopsy."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1038/s41408-026-01585-w"
@@ -2940,7 +2941,7 @@
     ClinicalTrials.gov on August 8, 2023 (Identifier: NCT05997602)."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1111/ctr.70745"
@@ -2976,7 +2977,7 @@
   tags:
     - transplant
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.clgc.2026.102725"
@@ -3004,7 +3005,7 @@
     is essential to integrating precision oncology into regional cancer control frameworks."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.neo.2026.101436"
@@ -3047,7 +3048,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1182/blood.2026035968"
@@ -3087,7 +3088,7 @@
   tags:
     - cancer/MRD
     - transplant
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1007/s11864-026-01428-7"
@@ -3134,7 +3135,7 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s00280-026-04990-x"
@@ -3175,7 +3176,7 @@
     evaluation of MET inhibitor strategies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1021/acs.analchem.6c05952"
@@ -3213,7 +3214,7 @@
     platform for ultrasensitive ctDNA detection and potential lung cancer diagnosis."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1021/acs.analchem.6c04262"
@@ -3249,7 +3250,7 @@
     cancer screening based on liquid biopsy."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1016/j.jlb.2026.100696"
@@ -3294,7 +3295,7 @@
     ESR1 analysis in diagnostic routine."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.7759/cureus.119572"
@@ -3331,7 +3332,7 @@
   tags:
     - prenatal
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/advs.79279"
@@ -3369,7 +3370,7 @@
     assessment."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.2183/pjab.102.030"
@@ -3441,7 +3442,7 @@
     of fusion gene research."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.lungcan.2026.109722"
@@ -3521,7 +3522,7 @@
     actionable pan-cancer framework for MRD-triggered therapeutic intervention."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1002/mco2.71214"
@@ -3558,7 +3559,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.euo.2026.10.023"
@@ -3618,7 +3619,7 @@
     and regulatory bodies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1093/nar/gkag1359"
@@ -3654,7 +3655,7 @@
     to enhance single-nucleotide variant detection across diverse diagnostic platforms."
   tags:
     - other
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.2031857"
@@ -3694,7 +3695,7 @@
     life."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.2000106"
@@ -3731,7 +3732,7 @@
     escape mechanisms to clinically testable interventions."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.1999809"
@@ -3773,7 +3774,7 @@
     decision algorithm."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1177/15353508261515432"
@@ -4005,3 +4006,1357 @@
   status: accepted
   note: ~
   featured: ~
+
+# --- ingested 2026-12-24: 35 item(s) ---
+- id: "doi:10.1200/po-26-00310"
+  doi: "10.1200/po-26-00310"
+  pmid: "43233428"
+  title: "Feasibility of Cell-Free DNA Methylation-Based Molecular Subtyping and Its
+    Agreement With Tissue Analysis in Hormone Receptor-Positive Metastatic Breast
+    Cancer."
+  authors: "Pontolillo L, Nicolò E, Reduzzi C, Pasto B, Serafini MS, Bayou N, et al."
+  source: "JCO Precis Oncol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1200/po-26-00310"
+  published_date: "2026-12-23"
+  ingested_date: "2026-12-24"
+  abstract: "PURPOSE: Hormone receptor (HR) and human epidermal growth factor receptor
+    2 (HER2) status, typically assessed on tissue biopsies, guide breast cancer (BC)
+    management. In metastatic BC (MBC), repeated assessment is warranted to monitor
+    HR and HER2 expression changes upon metastatic relapse and/or under treatment
+    pressure. Preliminary data suggest that methylation-based signatures in cell-free
+    DNA (cfDNA) could serve as surrogates for BC subtype. This feasibility study evaluated
+    agreement between cfDNA methylation-based molecular breast subtyping (MBS) and
+    tissue status in a clinical cohort. METHODS: Blood samples from patients with
+    HR+ MBC tested with Guardant360 at Weill Cornell Medicine (Nov 2024-Jun 2025)
+    were analyzed. A novel cfDNA-based MBS signature was applied via bioinformatics
+    or residual sample testing. MBS confidence scores were calculated for cases with
+    tumor fraction >0.5%, and predicted subtypes were compared with the most recent
+    tissue biopsy. Clinical and genomic variables were annotated; associations were
+    assessed using Fisher exact and Mann-Whitney U tests. RESULTS: Among 73 eligible
+    samples, 40 (from 33 patients) were evaluable for agreement analysis. Tissue subtyping
+    identified 75% (n = 30/40) HR+/HER2- and 25% (n = 10/40) HR+/HER2+. MBS achieved
+    77.5% positive percent agreement (PPA; n = 31/40). Disagreement (n = 9) was mainly
+    driven by HER2 status (P = .003). However, 88.9% (n = 8/9) samples that disagreed
+    correctly identified HR+ status. No other clinical or genomic factors correlated
+    with MBS/tissue subtype agreement. CONCLUSION: cfDNA MBS demonstrated high HR+
+    agreement with tissue subtyping and replicated prior accuracy. These findings
+    support the potential of MBS as a noninvasive tool for subtype assessment in HR+
+    MBC, complementing tissue biopsy and addressing challenges of heterogeneity and
+    disease evolution."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1126/scitranslmed.aee0664"
+  doi: "10.1126/scitranslmed.aee0664"
+  pmid: "43233278"
+  title: "Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer
+    development."
+  authors: "Vulpescu NA, Foda ZH, Wisse PHA, Cherry C, White JR, Koul S, et al."
+  source: "Sci Transl Med"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1126/scitranslmed.aee0664"
+  published_date: "2026-12-23"
+  ingested_date: "2026-12-24"
+  abstract: "The extent of chromatin remodeling in colorectal cancer (CRC) development
+    has not been fully understood. We comprehensively examined genomic and chromatin
+    landscapes of 44 patient-derived colorectal organoids from healthy, adenoma, and
+    cancer tissues, using genome-wide sequencing and transposase accessible chromatin
+    analyses. We detected 3271 loci of tissue-specific chromatin accessibility and
+    identified seven transcription factors (TCF7L2, TCF3, RUNX, TEAD, KLF, AP-1, and
+    HNF4α) that explained most of the variation in chromatin changes during CRC development.
+    We found that 93% of the changes occurred by the adenoma state, including 850
+    that were unique to adenomas. Evaluation of genome-wide cell-free DNA (cfDNA)
+    fragmentation profiles from 584 individuals with or without CRC detected tissue-specific
+    regions of chromatin accessibility and identified tumor and normal colorectal
+    tissues as sources of cfDNA in the circulation of patients with cancer. These
+    analyses highlight chromatin remodeling as a central feature of early colorectal
+    tumorigenesis and provide an avenue for examining tumor chromatin accessibility
+    in vivo through genome-wide cfDNA fragmentation."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1109/embc60369.2026.11836966"
+  doi: "10.1109/embc60369.2026.11836966"
+  pmid: "43233171"
+  title: "Stacking Ensemble Learning of Extracellular Vesicle Dynamics Reveals Disease
+    Aggressiveness in Pancreatic Cancer."
+  authors: "Iosif A, Katsigiannis VE, Angelioudaki I, Kigka V, Tzingounis AG, Miloulis
+    ST, et al."
+  source: "Annu Int Conf IEEE Eng Med Biol Soc"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1109/embc60369.2026.11836966"
+  published_date: "2026-12-23"
+  ingested_date: "2026-12-24"
+  abstract: "Pancreatic ductal adenocarcinoma (PDAC) is an aggressive malignancy with
+    extremely poor prognosis. Although tissue biopsy before surgery is a common prerequisite
+    and contributes to an initial diagnosis, it does not provide any information about
+    the aggressiveness of the tumor, which is critical for patient management. These
+    data can only be found on the histology report obtained later after surgery. As
+    liquid biopsy could provide informative molecular data much faster, it represents
+    an appropriate candidate to bridge this gap. However, the complexity of data requires
+    the use of advanced machine learning (ML) models for accurate prediction. The
+    present study employs a comprehensive data-driven pipeline to address this important
+    issue. The ML-based ensemble pipeline entailed the appropriate steps for unbiased
+    model training and testing. EV size and surface protein markers quantified via
+    flow cytometry, as CD45, in combination with clinical and laboratory data served
+    as input data. According to our findings, CD45 EV populations outperformed $\\text{CD45}^{+}({0.63})$
+    and the entire dataset with an AUC of 0.73, indicating that tumor-derived EV subpopulations
+    are more informative than immune-derived ones. These findings highlight the feasibility
+    of incorporating stacking analysis and prediction models into routine clinical
+    procedures and demonstrate the potential of EV-derived features. Clinical Relevance-The
+    integration of EV-derived biomarkers with ensemble learning techniques may enable
+    minimally invasive assessment of PDAC aggressiveness, facilitating earlier risk
+    stratification and personalized treatment strategies both before and after surgery."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1073/pnas.2625584123"
+  doi: "10.1073/pnas.2625584123"
+  pmid: "43231543"
+  title: "Histotripsy generates dynamic changes in plasma DNA concentrations, tissue
+    compositions, and fragmentomic features."
+  authors: "Malki Y, Chok KSH, Peng W, Lam WKJ, Schulz LSE, Zhou Q, et al."
+  source: "Proc Natl Acad Sci U S A"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1073/pnas.2625584123"
+  published_date: "2026-12-23"
+  ingested_date: "2026-12-24"
+  abstract: "Circulating cell-free DNA (cfDNA) has emerged as a promising biomarker
+    with a wide range of applications in cancer detection and monitoring. Temporal
+    profiles of cfDNA provide a real-time assessment of tumor burden and cellular
+    turnover following therapeutic interventions. Here, we analyzed plasma cfDNA profiles
+    in liver cancer patients undergoing histotripsy treatment, an emerging and minimally
+    invasive method that ablates tumors via acoustic cavitation. Serial sampling revealed
+    a marked increase in total plasma cfDNA concentrations (median, 20-fold) immediately
+    after treatment, followed by rapid clearance and a commonly observed secondary
+    peak at days 1 to 3 posttreatment. Tumor DNA fraction peaked within the first
+    3 d after histotripsy and was significantly higher than the pretreatment baseline
+    (median, 20.1% vs. 1.4%). Leveraging the transiently induced surge in tumor DNA
+    allowed enhanced characterization of tumor-associated molecular signatures for
+    longitudinal monitoring, named \"Histotripsy-Enhanced Tumor Informed Analysis.\"
+    The immediate posttreatment time points exhibited elevated contributions from
+    hepatocytes and T- and B-lymphocytes in hepatocellular carcinoma cases and increased
+    primary tumor-origin signals in metastatic cases. Notably, granulocyte-derived
+    cfDNA was the major contributor to the secondary cfDNA concentration peak. Fragmentomic
+    analysis revealed distinctive features of cfDNA immediately after histotripsy,
+    including enrichment of subnucleosomal fragments, 5'G-end motifs, and nucleosomal
+    patterns in mitochondrial DNA, reflecting cfDNA fragmentation patterns associated
+    with mechanically induced cell death. This study improves the understanding of
+    tumor destruction and physiological response and lays the foundation for future
+    clinical applications of cfDNA in histotripsy treatment monitoring."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1515/cclm-2026-1903"
+  doi: "10.1515/cclm-2026-1903"
+  pmid: "43230593"
+  title: "What needs to be addressed before extracellular vesicles could be used as
+    diagnostic tools in routine clinical laboratories?"
+  authors: "Kurg K, Kurg R, Banfi G"
+  source: "Clin Chem Lab Med"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1515/cclm-2026-1903"
+  published_date: "2026-12-24"
+  ingested_date: "2026-12-24"
+  abstract: "Extracellular vesicles (EVs) are nanosized bilayer particles secreted
+    by different cells that carry lipid, protein, and nucleic acid cargo. They have
+    gathered interest in both the scientific and the laboratory medicine community
+    as new possible biomarkers. However, EV biomarkers have not reached clinical practice
+    yet. This might be due to their complicated nature as well as the rigid legal
+    framework needed to become an in vitro diagnostic device (IVD) in the European
+    Union - the analytical aspects needed to show as required by EU2017/746 as well
+    as being able to use the test in ISO15189:2022 accredited laboratories. Currently
+    only one liquid-biopsy marker based on cell-free DNA (cfDNA) analysis has been
+    incorporated into routine clinical practice. Examining the rationale and evidence
+    underlying the clinical adoption of this biomarker may provide valuable insights
+    for EVs as well. Ultimately, using EVs as biomarkers depends on demonstrating
+    superior or complementary diagnostic value compared with established biomarkers,
+    as well as fulfilling all applicable regulatory requirements. EVs are the paradigm
+    of the innovative assays, which are not included in the knowledge and field of
+    clinical laboratory."
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1055/a-2771-7935"
+  doi: "10.1055/a-2771-7935"
+  pmid: "43230397"
+  title: "Can We Predict Which Patients with Rectal Cancer Will Have a Complete Response
+    to Neoadjuvant Therapy?"
+  authors: "Lee CI, Kanata D, Garcia-Aguilar J"
+  source: "Clin Colon Rectal Surg"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1055/a-2771-7935"
+  published_date: "2026-01-13"
+  ingested_date: "2026-12-24"
+  abstract: "The treatment strategy of locally advanced rectal cancer has evolved
+    drastically in the last few decades. A watch-and-wait approach in rectal cancer
+    patients after treatment with neoadjuvant therapy has been widely incorporated
+    in the current clinical practice. Nonoperative management in patients with a clinical
+    complete response to neoadjuvant therapy spares the morbidity associated with
+    surgical excision of the rectum and provides the opportunity for organ preservation.
+    Challenges remain in the absence of methods to correctly identify patients with
+    a complete response with absolute certainty. This review provides a comprehensive
+    overview of retrospective and prospective data regarding baseline and restaging
+    features associated with a complete response. It also summarizes the utility limitations
+    of the current diagnostic and surveillance modalities. Lastly, it describes the
+    current understanding of the role of liquid biopsy as well as future directions,
+    including innovative optical imaging and machine learning."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1055/a-2771-8166"
+  doi: "10.1055/a-2771-8166"
+  pmid: "43230355"
+  title: "Current and Future Strategies versus Tradeoffs in Maximizing the Treatment
+    Response in Rectal Cancer: A Focus on MSI-H Disease."
+  authors: "Anamika F, Hornstein N, Ajredini M, Monson JRT"
+  source: "Clin Colon Rectal Surg"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1055/a-2771-8166"
+  published_date: "2026-02-11"
+  ingested_date: "2026-12-24"
+  abstract: "Rectal cancer management is rapidly evolving with advances in molecular
+    characterization, systemic therapy, radiotherapy, and immunotherapy. In mismatch
+    repair-deficient (dMMR) or microsatellite instability-high (MSI-H) rectal cancer,
+    PD-1 blockade has produced unprecedented rates of complete clinical response,
+    enabling organ-preserving strategies without chemoradiation or surgery. Circulating
+    tumor DNA (ctDNA) offers additional opportunities to refine surveillance and guide
+    treatment de-escalation. Tradeoffs between oncologic safety, organ preservation,
+    toxicity, and quality of life remain central to treatment decisions. This article
+    reviews current and future strategies, emphasizing the balance between maximizing
+    tumor response and minimizing treatment burden, with distinct considerations for
+    MSI-H rectal cancer."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1002/adhm.72155"
+  doi: "10.1002/adhm.72155"
+  pmid: "43229582"
+  title: "Enhanced Nucleic Acid Extraction Efficiency Through Dendritic Fibrous Silica-Magnetic
+    Beads: Role of Nanoscale Surface Architecture in Selective Molecular Capture."
+  authors: "Wang Y, Li P, Lee GU"
+  source: "Adv Healthc Mater"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/adhm.72155"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-24"
+  abstract: "Efficient recovery of low-abundance nucleic acid targets remains a critical
+    bottleneck in molecular diagnostics, particularly for circulating cell-free DNA.
+    Dendritic fibrous silica-magnetic beads (DFSMBs) with engineered surface architectures
+    substantially enhance nucleic acid extraction relative to conventional smooth
+    silica-coated magnetic beads. Small-pore (SP) and large-pore (LP) DFSMBs present
+    surface areas of 134 and 168 m2/g-36- and 45-fold higher than smooth beads, owing
+    to their open fibrous pore architecture and enriched silanol groups, which confer
+    strong hydrogen-bonding affinity for DNA. LP DFSMBs achieve ssDNA extraction efficiencies
+    of 49.5% versus 3.0% for smooth beads, and dsDNA efficiencies of 82.6% versus
+    10.5%, corresponding to 15- and 8-fold improvements. Under high-salt conditions
+    (3 M NaCl), LP DFSMBs preferentially recover fragments below 300 bp, whereas extraction
+    from 80% ethanol/200 mM MgCl2 gives near-quantitative recovery across all fragment
+    sizes independent of pore geometry. A unifying thermodynamic and kinetic framework
+    rationalizes these behaviors through electrostatic, hydrogen-bonding, dehydration,
+    conformational, and inter-chain contributions. These findings identify pore geometry
+    and surface chemistry as key levers for tuning extraction yield and fragment-size
+    selectivity, positioning DFSMBs as a promising platform for liquid biopsy and
+    molecular diagnostics."
+  tags:
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1186/s13148-026-02244-4"
+  doi: "10.1186/s13148-026-02244-4"
+  pmid: "43229313"
+  title: "Liquid biopsy, cfDNA, and machine learning: an integrative approach to cardiovascular
+    diseases."
+  authors: "Gan X, Zong J, Huang P, Zhang H, Yu J, Wu J"
+  source: "Clin Epigenetics"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1186/s13148-026-02244-4"
+  published_date: "2026-10-03"
+  ingested_date: "2026-12-24"
+  abstract: "Cardiovascular diseases (CVDs) and their complications remain the leading
+    cause of mortality worldwide. However, obtaining diseased cardiovascular tissue
+    is often invasive, costly, and clinically impractical, highlighting the need for
+    noninvasive approaches that can capture dynamic pathological information. Cell-free
+    DNA (cfDNA)-based liquid biopsy has emerged as a promising strategy for the diagnosis,
+    monitoring, and risk assessment of CVDs. As cfDNA is released from injured, dying,
+    or stressed cells, it carries multiple layers of biological information, including
+    concentration changes, tissue-of-origin signatures, fragmentation patterns, nucleosome
+    footprints, mitochondrial DNA signals, and epigenetic modifications. These signals
+    can reflect global cellular injury, identify tissue origin, and indicate inflammatory
+    or mitochondrial stress. Current cardiovascular evidence is unevenly distributed:
+    donor-derived cfDNA has shown the strongest clinical relevance in heart transplant
+    rejection surveillance; cfDNA concentration, cardiomyocyte-specific methylation,
+    and fragmentomic features show promise in myocardial infarction, heart failure,
+    and selected aortic diseases, whereas applications in hypertension, valvular disease,
+    congenital heart disease, and cardiomyopathy remain exploratory. Among cfDNA features,
+    methylation is especially informative because it provides stable tissue- and disease-associated
+    signatures; however, methylation datasets are typically high-dimensional, sparse,
+    and affected by low disease-derived cfDNA fractions. Machine learning may help
+    address these challenges by selecting informative features, integrating methylation
+    with fragmentomic and nucleosomal signals, and developing models for diagnosis,
+    prognosis, tissue-of-origin inference, and longitudinal monitoring. In this review,
+    we summarize the biological characteristics of cfDNA, evaluate its current applications
+    in major CVDs, highlight how machine learning may improve cfDNA interpretation,
+    and discuss key barriers to clinical translation."
+  tags:
+    - transplant
+    - fragmentomics/methylation
+    - methods/technology
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1186/s12885-026-17466-1"
+  doi: "10.1186/s12885-026-17466-1"
+  pmid: "43229049"
+  title: "Longitudinal analysis of BRAFV600E in plasma and blood cells for disease
+    monitoring in pediatric Langerhans cell histiocytosis."
+  authors: "Mellström E, Ibrahim RR, Khashan R, Dahlstrand Rudin A, Rostamzadeh N,
+    Frostdahl H, et al."
+  source: "BMC Cancer"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1186/s12885-026-17466-1"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-24"
+  abstract: "BACKGROUND: More than half of children with Langerhans cell histiocytosis
+    (LCH) harbor BRAFV600E, which is associated with widespread disease and resistance
+    to standard chemotherapy. BRAFV600E has been proposed as a biomarker in these
+    patients, but the clinical role of mutation levels in plasma cell-free DNA (cfDNA)
+    versus blood cell DNA has not been defined. METHODS: We monitored BRAF mutation
+    levels in plasma cfDNA and blood cell DNA from 134 samples collected longitudinally
+    in eight children with multi-system (n = 4) or single-system (n = 4) LCH using
+    ultrasensitive sequencing. In one patient, we also analyzed BRAFV600E levels in
+    different subtypes of leukocytes. RESULTS: In patients with multi-system LCH,
+    levels of BRAFV600E in plasma cfDNA correlated with disease activity score during
+    conventional chemotherapy (P = 0.027, Spearman correlation test), while mutation
+    levels in blood cells remained low without significant correlation to disease
+    activity. Conversely, during long-term monotherapy with the BRAF inhibitor dabrafenib,
+    the frequency of BRAFV600E was higher in blood cell DNA compared to plasma cfDNA
+    (P < 0.0001, Wilcoxon matched-pairs signed rank test) and the mutation levels
+    fluctuated without clinical signs of disease. During dabrafenib treatment, BRAFV600E
+    was detected in all tested subtypes of leukocytes sorted by flow-cytometry. Of
+    three patients who were BRAFV600E-positive after the end of treatment, two experienced
+    relapse of the disease and one developed radiological signs of neurodegenerative
+    LCH. Patients with single-system LCH or with multi-system LCH responding well
+    to therapy were BRAF mutation-negative. CONCLUSIONS: BRAFV600E in plasma cfDNA
+    is a promising biomarker during conventional chemotherapy but has an unclear role
+    during targeted treatment. Blood cell DNA BRAFV600E may reflect dormant disease
+    or persistent mutation-positive hematopoietic cells, and appears to be less suitable
+    as a longitudinal marker of LCH activity. Additional studies in larger patient
+    cohorts are required for validation of these observations."
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.esmoop.2026.108599"
+  doi: "10.1016/j.esmoop.2026.108599"
+  pmid: "43228481"
+  title: "Liquid biopsy-guided molecular hyperselection for anti-EGFR rechallenge
+    therapy in refractory metastatic colorectal cancer: a pooled analysis of four
+    trials."
+  authors: "Ciardiello D, Boscolo-Bielo L, Parseghian CM, Sartore-Bianchi A, Pietrantonio
+    F, Martini G, et al."
+  source: "ESMO Open"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.esmoop.2026.108599"
+  published_date: "2026-10-25"
+  ingested_date: "2026-12-24"
+  abstract: "BACKGROUND: Anti-epidermal growth factor receptor (EGFR) rechallenge
+    therapy is an option in patients with chemorefractory metastatic colorectal cancer
+    (mCRC). However, the identification of optimal markers for patient selection is
+    an unmet need. PATIENTS AND METHODS: We conducted an individual patient data pooled
+    analysis of four prospective phase II trials: CHRONOS (NCT03227926), VELO (NCT05468892),
+    CAVE-2 GOIM (NCT05291156) and the NCT03087071 study. Patients who received anti-EGFR
+    rechallenge therapy and with available plasma samples for multigene evaluation
+    of KRAS, NRAS, BRAF, EGFR-ECD, PIK3CAexon20, MAP2K1, PTEN, MET, and ERBB2 alterations
+    were included. Patients harboring these alterations were defined as positive hyperselected,
+    while patients without gene alterations were classified as negative hyperselected.
+    Evaluation of disease control rate (DCR), objective response rate (ORR), median
+    progression-free survival (mPFS), and median overall survival (mOS) according
+    to such molecular profiling was carried out. RESULTS: Overall, 246 patients met
+    the inclusion criteria. In the study cohort, DCR was 65.4% [95% confidence interval
+    (CI) 59.1% to 71.3%], with 11.8% ORR (95% CI 8.2% to 16.6%). mPFS was 4.1 months
+    (95% CI 3.8-4.5 months), and mOS was 13.0 months (95% CI 12.1-15.5 months). Patients
+    with positive compared with negative hyperselected tumors showed a progression-free
+    survival (PFS) of 3.61 months (95% CI 3.2-4.1 months) versus 4.7 months [95% CI
+    4.2-5.7 months; hazard ratio (HR) 1.5, 95% CI 1.1% to 1.9%, P = 0.00337]. The
+    mOS in positive versus negative hyperselected cases was 11.4 months (95% CI 10.3-14.2
+    months) compared with 15.0 months (95% CI 12.6-16.8 months; HR 1.55, 95% CI 1.11-2.1
+    months, P = 0.00432), respectively. After correction for circulating tumor DNA
+    and disease burden, molecular hyperslection retained a significant association
+    for both PFS and overall survival (OS). Finally, positive hyperselection was the
+    only variable associated with a statistically significant shorter PFS and OS in
+    multivariable analysis. CONCLUSIONS: These data support the potential role of
+    liquid biopsy-based molecular hyperselection for anti-EGFR rechallenge therapy
+    in mCRC, to be validated by prospective studies."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.xpro.2026.105082"
+  doi: "10.1016/j.xpro.2026.105082"
+  pmid: "43227088"
+  title: "Protocol for low-input CSF cfDNA extraction and short-fragment-preserving
+    nanopore sequencing on MinION."
+  authors: "Ranches G, Ebner I, Miller-Michlits Y, Woehrer A, Miller-Michlits A"
+  source: "STAR Protoc"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.xpro.2026.105082"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-24"
+  abstract: "Cell-free DNA (cfDNA) in cerebrospinal fluid (CSF) is highly fragmented
+    and often scarce, complicating nanopore library preparation. Here, we present
+    a protocol to extract low-input CSF cfDNA and prepare short-fragment-preserving
+    libraries for MinION sequencing. We describe CSF clarification, cfDNA extraction,
+    DNA repair, native barcoding, adapter ligation, and sequencing. The workflow uses
+    a 1× post-barcode bead cleanup, a one-third-volume adapter-ligation reaction,
+    and an approximately 1.2× final bead cleanup."
+  tags:
+    - other
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.5493/wjem.128106"
+  doi: "10.5493/wjem.128106"
+  pmid: "43225452"
+  title: "Neutrophil extracellular traps and immunothrombosis in ocular diseases:
+    Emerging mechanisms, fluid biomarkers, and therapeutic targets."
+  authors: "Capobianco M, Cappellani F, Enaholo E, Gagliano C, Zeppieri M"
+  source: "World J Exp Med"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.5493/wjem.128106"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-24"
+  abstract: "Neutrophil extracellular traps (NETs) are extracellular networks of chromatin,
+    histones, and neutrophil-derived proteins released during immune responses. Although
+    NET formation supports antimicrobial defense, excessive or continuous NET formation
+    may promote sterile inflammation, endothelial damage, vascular leakage and immunothrombosis.
+    There is increasing experimental and clinical evidence implicating NET-associated
+    pathways in ocular disorders such as dry eye disease, ocular graft-vs-host disease,
+    infectious keratitis, diabetic retinopathy, glaucoma, and immune-mediated ocular
+    inflammation. This narrative review summarizes the molecular mechanisms regulating
+    NET formation and clearance and examines their putative contribution to ocular
+    surface damage, blood-retinal barrier disruption, microvascular occlusion and
+    neuroinflammation. Considerable attention is paid to NET-related biomarkers found
+    in tears, aqueous humor, vitreous and peripheral blood. These include cell-free
+    DNA, citrullinated histones, and myeloperoxidase-DNA complexes. The limitations
+    of the current methodology, biomarker specificity, and ocular evidence vs systemic
+    disease manifestation are discussed thoroughly. Finally, the review examines emerging
+    therapeutic strategies targeting NET formation, persistence, or downstream tissue
+    injury. These include deoxyribonuclease-based strategies, peptidylarginine deiminase
+    4 inhibition and modulation of neutrophil-endothelial interactions. More standardized
+    clinical studies are needed to evaluate whether NET-associated biomarkers and
+    therapies can assist precision management of ocular disease."
+  tags:
+    - infectious disease
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.21037/gpm-2026-0047"
+  doi: "10.21037/gpm-2026-0047"
+  pmid: "43225391"
+  title: "Circulating tumor DNA in gynecologic cancers: from bench to bedside: a narrative
+    review."
+  authors: "Ferrero S, Centurioni MG, Alessandri F, Barra F"
+  source: "Gynecol Pelvic Med"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.21037/gpm-2026-0047"
+  published_date: "2026-11-20"
+  ingested_date: "2026-12-24"
+  abstract: "BACKGROUND AND OBJECTIVE: Gynecologic cancers (principally ovarian, endometrial,
+    and cervical cancers) are major causes of cancer-related morbidity and mortality
+    among women worldwide. Response assessment and surveillance are limited by imaging
+    and serum biomarkers, while tissue biopsy is invasive and captures only a spatially
+    and temporally restricted sample. Circulating tumor DNA (ctDNA), the tumor-derived
+    component of cell-free DNA, enables minimally invasive and serial assessment of
+    tumor burden and molecular evolution. This review evaluates the biological rationale,
+    analytical technologies, and clinical evidence supporting the translation of ctDNA
+    into gynecologic oncology. METHODS: PubMed/MEDLINE was searched for English-language
+    human studies from database inception to 1 August 2026 using terms for ctDNA,
+    cell-free DNA, and liquid biopsy combined with ovarian, endometrial, cervical,
+    and uterine cancer. The evidence synthesis primarily included recent original
+    studies and meta-analyses, supplemented by high-quality reviews and landmark earlier
+    studies selected for their historical or conceptual relevance. KEY CONTENT AND
+    FINDINGS: In high-grade serous ovarian cancer, the near-universal presence of
+    tumor protein p53 (TP53) mutations provides a broadly applicable tumor-informed
+    marker for prognostic assessment, molecular residual disease detection, and treatment-response
+    monitoring, while plasma-detected BRCA1/2 reversion mutations may indicate acquired
+    resistance to platinum-based chemotherapy and poly(ADP-ribose) polymerase inhibitors.
+    In endometrial cancer, postoperative tumor-informed ctDNA positivity is strongly
+    prognostic and serial testing can precede radiologic recurrence, although the
+    evidence is largely retrospective. In cervical cancer, human papillomavirus-derived
+    ctDNA (HPV-ctDNA) is a highly specific disease-associated marker whose persistence
+    after chemoradiotherapy predicts relapse and whose kinetics track response. Across
+    diseases, heterogeneity in assays, sampling schedules, and thresholds, together
+    with clonal hematopoiesis and the absence of ctDNA-guided interventional trials,
+    limits routine adoption. CONCLUSIONS: ctDNA has established analytical feasibility
+    and increasing clinical validity in gynecologic cancers; however, its clinical
+    utility remains unproven. Prospective trials must demonstrate that predefined
+    ctDNA-guided interventions improve patient outcomes before routine clinical implementation."
+  tags:
+    - cancer/MRD
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.32604/or.2026.087064"
+  doi: "10.32604/or.2026.087064"
+  pmid: "43225346"
+  title: "Biomarker-Driven Precision Oncology in Advanced Gastroesophageal Adenocarcinoma:
+    Current Standards and Future Directions."
+  authors: "Jamal F, Alsulaiman A, Sahwan O, Abidoye S, Klein Schwengber W, Bassam
+    Sonbol M"
+  source: "Oncol Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.32604/or.2026.087064"
+  published_date: "2026-12-11"
+  ingested_date: "2026-12-24"
+  abstract: "Advanced gastroesophageal adenocarcinomas (GEA) have undergone a major
+    therapeutic shift from empiric chemotherapy toward biomarker-driven precision
+    oncology. Routine incorporation of immunohistochemistry (IHC), in situ hybridization,
+    next-generation sequencing (NGS), and liquid biopsy have enabled identification
+    of actionable subgroups that now guide first-line and subsequent treatment selection.
+    Four biomarkers have established clinical utility in current practice: mismatch
+    repair deficiency (dMMR)/microsatellite instability-high (MSI-H) status, human
+    epidermal growth factor receptor 2 (HER2) amplification or overexpression, programmed
+    death ligand 1 (PD-L1) expression, and claudin 18.2 (CLDN18.2). MSI-H/dMMR represents
+    the strongest predictor of durable benefit from immune checkpoint inhibition across
+    treatment lines. HER2-positive disease has evolved beyond trastuzumab-based therapy
+    with the emergence of antibody-drug conjugates and bispecific antibodies that
+    are redefining outcomes. PD-L1 combined positive score (CPS) remains most impactful
+    in selecting patients for first-line chemo-immunotherapy, while its predictive
+    role beyond first line is less consistent. Most recently, CLDN18.2 targeting has
+    expanded therapeutic options in HER2-negative disease, with zolbetuximab establishing
+    a new first-line standard and multiple antibody drug conjugate strategies emerging.
+    This review aims to summarize the current evidence supporting biomarker-driven
+    treatment strategies in advanced GEA, highlight practical biomarker testing considerations,
+    and discuss ongoing challenges and future directions in precision oncology."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.32604/or.2026.087438"
+  doi: "10.32604/or.2026.087438"
+  pmid: "43225322"
+  title: "From Biomarkers to Treatment Sequencing: A Practical Framework for Personalized
+    Systemic Therapy in Urothelial Carcinoma."
+  authors: "Lyubchenko LN, Ghazaryan KA, Zapirov GM, Chernavina KM, Kaprin AD"
+  source: "Oncol Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.32604/or.2026.087438"
+  published_date: "2026-12-11"
+  ingested_date: "2026-12-24"
+  abstract: "The systemic treatment landscape of urothelial carcinoma (UC) has rapidly
+    evolved from a predominantly platinum-based paradigm to a complex therapeutic
+    field incorporating immune checkpoint inhibitors (ICIs), antibody-drug conjugates
+    (ADCs), fibroblast growth factor receptor (FGFR) inhibitors, and molecularly informed
+    treatment strategies. However, in routine clinical practice, treatment decisions
+    are rarely determined by a single biomarker and instead require integration of
+    disease setting and treatment intent, disease tempo, patient fitness and comorbidities,
+    prior therapy, molecular profile, toxicity risk, and treatment availability. This
+    review aims to translate current molecular and clinical evidence into a practical
+    decision-making framework for personalized systemic therapy in UC. We summarize
+    evidence from international clinical guidelines, pivotal clinical trials, translational
+    analyses, real-world studies, and selected case-based observations, prioritizing
+    practice-defining evidence while using lower-level data to address areas of clinical
+    uncertainty. Genomic alterations, protein-expression markers, immune biomarkers,
+    circulating tumor deoxyribonucleic acid (ctDNA), and molecular subtypes may contribute
+    to treatment planning. These tools differ substantially in clinical maturity and
+    should be interpreted as treatment-selection markers, probability modifiers, monitoring
+    tools, or investigational biomarkers according to the clinical setting. Personalized
+    systemic therapy for UC should therefore be viewed as a dynamic, clinical-first
+    process integrating disease setting and urgency, patient fitness, prior exposure,
+    assay-valid molecular information, toxicity, access, and reassessment at each
+    treatment transition."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.32604/or.2026.085837"
+  doi: "10.32604/or.2026.085837"
+  pmid: "43225299"
+  title: "Circulating Tumor Cells and Cell-Free DNA during Three or Six Months of
+    Adjuvant Chemotherapy in Stage III Colorectal Cancer."
+  authors: "Koulouridi A, Messaritakis I, Psaroudaki E, Vogiatzoglou K, Sfakianaki
+    M, Chondrozoumaki M, et al."
+  source: "Oncol Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.32604/or.2026.085837"
+  published_date: "2026-12-11"
+  ingested_date: "2026-12-24"
+  abstract: "Background: The optimal duration of adjuvant chemotherapy for stage III
+    colorectal cancer (CRC) remains uncertain following the International Duration
+    Evaluation of Adjuvant Chemotherapy (IDEA) trial collaboration, while the prognostic
+    role of liquid biopsy biomarkers in this setting is unclear. We evaluated the
+    clinical relevance of circulating tumor cells (CTCs) and circulating tumor DNA
+    (ctDNA) in patients receiving three or six months of adjuvant chemotherapy. Methods:
+    In this prospective, single-center study, 173 patients with resected stage III
+    CRC received adjuvant fluorouracil, leucovorin and oxaliplatin (FOLFOX) or capecitabine
+    and oxaliplatin (CAPOX) for three or six months. Peripheral blood samples were
+    collected at baseline and during treatment. CTCs were assessed using immunofluorescence
+    and reverse-transcription quantitative polymerase chain reaction, while baseline
+    ctDNA was assessed using an exploratory tumour-agnostic analysis of molecular
+    association, in a patients' subgroup. Associations with disease-free survival
+    (DFS) and overall survival (OS) were evaluated. Results: Baseline CTCs were detected
+    in 45.1% of patients and were associated with shorter DFS. CTC levels decreased
+    after three months of CAPOX treatment but increased between three and six months
+    in selected subgroups. Kaplan-Meier analyses showed no significant DFS or OS differences
+    by regimen or treatment duration. LEF1, MAPK1, and AXIN1 showed nominal survival
+    associations that did not remain significant after false discovery rate (FDR)
+    adjustment. Conclusions: CTC assessment showed associations with clinical outcomes,
+    whereas exploratory baseline ctDNA analysis identified nominal molecular associations
+    that did not remain significant after FDR adjustment. These findings require prospective
+    validation and do not establish specific genomic prognostic biomarkers or comparative
+    efficacy between treatment durations or regimens."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.3389/fonc.2026.2004345"
+  doi: "10.3389/fonc.2026.2004345"
+  pmid: "43225293"
+  title: "Cell-free DNA methylation versus microRNAs for the diagnosis of ovarian
+    cancer: a meta-analysis and adjusted indirect comparison of diagnostic test accuracy."
+  authors: "Yuan F, Zhang M, Yan X, Liang W, Fang L"
+  source: "Front Oncol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.3389/fonc.2026.2004345"
+  published_date: "2026-12-07"
+  ingested_date: "2026-12-24"
+  abstract: "BACKGROUND: This study aims to evaluate and compare the diagnostic performance
+    of microRNAs (miRNAs) and cell-free DNA (cfDNA) methylation biomarkers for ovarian
+    cancer (OC) through a meta-analysis and indirect comparison. METHODS: A comprehensive
+    literature search was conducted from January 1, 2005, to May 30, 2026. Two independent
+    reviewers screened the studies, extracted data, and assessed methodological quality.
+    The pooled sensitivity, specificity, positive likelihood ratio (PLR), negative
+    likelihood ratio (NLR), diagnostic odds ratio (DOR), area under the receiver operating
+    characteristic curves (AUC), and the summary receiver operating characteristic
+    curve (SROC) with 95% confidence intervals (CIs) were calculated to assess the
+    diagnostic accuracy. In addition, adjusted indirect comparison between miRNAs
+    and cfDNA methylation biomarkers was performed to estimate the relative diagnostic
+    odds ratios (RDORs), using histopathological examination as the common reference
+    standard, to evaluate the diagnostic efficacy of cfDNA methylation biomarkers
+    and miRNAs. RESULTS: A total of 60 articles met the inclusion criteria. For cfDNA
+    methylation, the pooled sensitivity, specificity, PLR, NLR, DOR and the AUC were
+    0.77, 0.92, 9.10, 0.25, 29.87 and 0.92, respectively. For miRNA, the corresponding
+    values were 0.73, 0.79, 3.40, 0.34, 9.84, and 0.83. The specificity of cfDNA methylation
+    was substantially higher than that of miRNA (92% vs. 79%), and the AUC for cfDNA
+    methylation (0.92) exceeded that of miRNA (0.83). Using histopathological examination
+    as the reference standard, the adjusted indirect comparison showed an RDOR of
+    2.76 for cfDNA methylation vs. miRNA, indicating that cfDNA methylation possesses
+    significantly greater diagnostic accuracy than miRNA for the detection of OC.
+    Although the results of this study are encouraging, differences in cfDNA methylation
+    detection methods, methylation targets and patient populations have made it difficult
+    to draw firm conclusions. CONCLUSION: This meta-analysis demonstrated that cfDNA
+    methylation showed superior overall diagnostic accuracy compared with miRNA. The
+    reliability of the reported performance remains limited, and further investigation
+    is required before firm conclusions can be drawn."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: "Non-surprising inferiority of miRNAs to methylation for OC diagnosis--would other RNAs add something new?"
+- id: "doi:10.32604/or.2026.084204"
+  doi: "10.32604/or.2026.084204"
+  pmid: "43225273"
+  title: "Endocrine Therapy in Low-Grade Serous Ovarian Cancer: From Biological Rationale
+    to Emerging Combination Strategies."
+  authors: "Borella F, Cosma S, Gallio N, Dragone G, Arridu S, Capella G, et al."
+  source: "Oncol Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.32604/or.2026.084204"
+  published_date: "2026-12-11"
+  ingested_date: "2026-12-24"
+  abstract: "Low-grade serous ovarian cancer (LGSOC) is a distinct clinicopathological
+    entity characterized by an indolent course, early age at onset, and a unique molecular
+    landscape primarily driven by mitogen-activated protein kinase (MAPK) pathway
+    aberrations and the consistent retention of wild-type tumor protein p53 (TP53).
+    Given its relative chemoresistance to conventional platinum-based regimens, the
+    prioritization of histotype-specific therapeutic strategies is essential. This
+    narrative review provides an in-depth focus on endocrine therapy, offering a comprehensive
+    re-evaluation of its clinical utility and strategic placement within current treatment
+    algorithms. While much of the current evidence supporting hormonal maintenance-particularly
+    with aromatase inhibitors-derives from retrospective cohorts demonstrating substantial
+    prolongation of progression-free survival, this synthesis situates the endocrine-centric
+    approach explicitly within the post-RAMP-201 landscape. Following the Food and
+    Drug Administration (FDA) accelerated approval of avutometinib-defactinib for
+    Kirsten rat sarcoma viral oncogene homolog (KRAS)-mutated disease, we benchmark
+    endocrine strategies against the randomized standard of mitogen-activated protein
+    kinase kinase (MEK) inhibition and emerging targeted combinations. Furthermore,
+    we foreground the prognostic-versus-predictive distinction in hormone-receptor
+    biology, emphasizing that receptor abundance alone does not reliably reflect downstream
+    signaling dynamics. To move beyond empirical use, we propose a translational biomarker
+    framework incorporating functional estrogen receptor (ER)-pathway activity assays,
+    longitudinal circulating tumor DNA (ctDNA) monitoring for emerging resistance
+    (e.g., estrogen receptor 1 (ESR1) or MAPK alterations), and cross-tumor concepts
+    derived from ER-positive breast cancer. Ultimately, optimized endocrine modulation
+    and targeted co-inhibition-such as the integration of cyclin-dependent kinase
+    4/6 (CDK4/6) inhibitors-may represent promising strategies for long-term disease
+    control while preserving quality of life, pending validation in ongoing Phase
+    III trials like NRG-GY019, LEPRE, and MATAO."
+  tags:
+    - cancer/MRD
+    - infectious disease
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1186/s40364-026-01068-x"
+  doi: "10.1186/s40364-026-01068-x"
+  pmid: "43224557"
+  title: "Plasma proteomics for decoding host immune-inflammatory states in cancer
+    immunotherapy: stratification, longitudinal monitoring, and clinical translation."
+  authors: "Zhao J, Piao M, Li C, Li J, Sun H, Feng S, et al."
+  source: "Biomark Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1186/s40364-026-01068-x"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Immune checkpoint inhibitors (ICIs) can induce durable benefit, but early
+    treatment failure and immune-related adverse events (irAEs) often emerge before
+    radiographic assessment clarifies the clinical course. Tumor-centered biomarkers,
+    including PD-L1, tumor mutational burden, and ctDNA dynamics, inform immunogenicity
+    and disease burden but do not fully capture host inflammatory tone, immune regulation,
+    thromboinflammatory activity, or tissue injury. Plasma proteomics offers a longitudinal
+    window into these systemic processes and may complement tumor-based assays. In
+    this review, we synthesize evidence across three intended uses: baseline stratification,
+    early on-treatment monitoring during the first 2-6 weeks, and toxicity triage.
+    We argue that the most reproducible signals currently appear to arise from biologically
+    coherent modules and prespecified composite readouts rather than from universal
+    single-analyte cutoffs, although external validation remains limited. Evidence
+    is currently strongest for baseline inflammatory burden and early treatment-associated
+    deviations in circulating protein programs, whereas support for organ-specific
+    irAE prediction remains more preliminary. We also outline a translational framework
+    spanning pre-analytical control, cross-platform harmonization, external validation,
+    calibration, and decision-impact studies, and highlight hepatobiliary malignancies
+    as a stringent test case because liver-derived proteins, infection, biliary events,
+    and organ dysfunction complicate longitudinal interpretation. Plasma proteomics
+    therefore represents a promising complementary approach for longitudinal immunotherapy
+    monitoring, but clinical implementation will require standardized sampling, reproducible
+    module- or score-based readouts, external validation, and prospective evaluation
+    of clinical utility."
+  tags:
+    - cancer/MRD
+    - infectious disease
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1186/s40164-026-00872-3"
+  doi: "10.1186/s40164-026-00872-3"
+  pmid: "43224522"
+  title: "Overcoming breast cancer drug resistance and metastasis: mechanisms and
+    emerging therapeutic strategies."
+  authors: "Shichkin VP, Milković L, Javrushyan H, Aydinlik S, Pourianazar NT, Morva
+    A, et al."
+  source: "Exp Hematol Oncol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1186/s40164-026-00872-3"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "The principal mechanisms of breast cancer drug resistance include genetic
+    and epigenetic alterations, increased drug efflux and reduced drug uptake, activation
+    of compensatory survival pathways, redox adaptation, enhanced DNA repair, apoptosis
+    evasion, and cellular plasticity associated with epithelial-to-mesenchymal transition
+    and breast cancer stem-cell states. These tumor-intrinsic mechanisms are reinforced
+    by the tumor microenvironment, including hypoxia, cancer-associated fibroblasts,
+    immune and inflammatory cells, extracellular-matrix remodeling, and extracellular
+    vesicle-mediated intercellular communication. The same processes that protect
+    tumor cells from therapy can also promote invasion, dissemination, pre-metastatic
+    niche formation, dormancy, and metastatic colonization. Conversely, adaptation
+    to distant-organ microenvironments can generate additional resistant phenotypes,
+    establishing a bidirectional and self-reinforcing relationship between therapeutic
+    resistance and metastatic progression. This review integrates current evidence
+    on the molecular and cellular mechanisms connecting breast cancer drug resistance
+    with metastasis and evaluates emerging strategies for disrupting this relationship.
+    Particular attention is given to transporter-directed interventions, epigenetic
+    and signaling-pathway inhibitors, biomolecule-based therapeutics, immunotherapy,
+    extracellular vesicle-targeted approaches, and nanomedicine-based delivery systems.
+    Durable disease control will likely require mechanism-informed combinations guided
+    by longitudinal molecular profiling, liquid biopsy, single-cell and spatial multi-omics,
+    and functional patient-derived models. Targeting both resistant tumor-cell states
+    and their microenvironmental dependencies may constrain the evolutionary routes
+    leading to recurrence and metastatic disease."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1186/s13058-026-02393-7"
+  doi: "10.1186/s13058-026-02393-7"
+  pmid: "43224472"
+  title: "Overcoming acquired resistance in breast cancer: translational strategies
+    for targeted protein degradation of resistance-driving proteins."
+  authors: "Tang H, Xiang C, You G, Luo C, Zhou G, Pan M, et al."
+  source: "Breast Cancer Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1186/s13058-026-02393-7"
+  published_date: "2026-09-30"
+  ingested_date: "2026-12-24"
+  abstract: "Acquired resistance limits the durability of precision therapies in breast
+    cancer, necessitating novel modalities that eliminate resistance-driving proteins
+    beyond occupancy-driven inhibition. Proteolysis-targeting chimeras (PROTACs) operate
+    via event-driven catalytic degradation, offering unique advantages against binding-pocket
+    mutations, compensatory network rewiring, and historically \"undruggable\" transcription
+    factors and scaffolding proteins. The 2026 U.S. Food and Drug Administration approval
+    of vepdegestrant of estrogen receptor 1-mutant advanced breast cancer provides
+    definitive clinical validation of this degradation-based paradigm. In this review,
+    we propose two complementary translational frameworks: a clinical-pharmacological
+    classification (Type I-III) that aligns resistance mechanisms with specific degrader
+    advantages, and a spatially informed decision matrix linking subcellular target
+    localization to appropriate degradation platforms-conventional PROTACs for nuclear/cytosolic
+    proteins, lysosome-targeting chimeras for membrane-associated targets, and engineered
+    exosomes for extracellular resistance transmission. We further outline a four-step
+    clinical decision framework encompassing biomarker-guided patient selection via
+    liquid biopsy, technology matching based on target localization, pharmacodynamic
+    monitoring via serial circulating tumour DNA analysis, and proactive management
+    of degrader-acquired resistance through E3 ligase switching or rational combination
+    strategies. Despite persistent pharmacokinetic challenges and limited E3 ligase
+    diversity, emerging innovations in delivery technologies and dual-ligase recruitment
+    hold promise for translating mechanistic advantages into durable clinical benefit
+    across all breast cancer subtypes. By integrating a clinical-pharmacological classification
+    with a spatially informed decision matrix, the present review provides a systematic,
+    mechanism-driven framework to guide the rational deployment of targeted protein
+    degradation strategies against acquired resistance in breast cancer."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1186/s12951-026-05356-4"
+  doi: "10.1186/s12951-026-05356-4"
+  pmid: "43224428"
+  title: "Correction: Self-propelled nanozyme motors for targeted therapy of radiation
+    cystitis by disrupting the inflammation-cfDNA vicious cycle."
+  authors: "Huang Y, Zhong Y, Yan Y, Cao L, Li W, Liang R, et al."
+  source: "J Nanobiotechnology"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1186/s12951-026-05356-4"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: ~
+  tags:
+    - other
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1186/s12917-026-05950-6"
+  doi: "10.1186/s12917-026-05950-6"
+  pmid: "43224393"
+  title: "A novel, minimally invasive diagnostic test for KIT exon 11 internal tandem
+    duplications in canine cutaneous mast cell tumours II: proof-of-principle applications."
+  authors: "Hill LS, Evans JO, Tornillo G, Dobromylskyj M, Beck S, Edmunds GL, et
+    al."
+  source: "BMC Vet Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1186/s12917-026-05950-6"
+  published_date: "2026-09-26"
+  ingested_date: "2026-12-24"
+  abstract: "BACKGROUND: The clinical management of canine cutaneous mast cell tumour
+    (cMCT) presents challenges. Treatment decisions are often informed by histopathological
+    and molecular analysis of excisional biopsy samples, however, these may not always
+    be available. Furthermore, current gold standard assays for the most informative
+    of molecular biomarkers, KIT receptor tyrosine kinase exon 11 internal tandem
+    duplications (ITDs), are not quantitative. Here, we have tested our new qPCR-based
+    assay for KIT exon 11 ITDs, the minA assay, on a cohort of canine cMCT formalin-fixed
+    paraffin-embedded (FFPE) tissue. We have also assessed its suitability for use
+    with fine needle aspirates (FNAs) and 'liquid biopsy' (blood/plasma samples).
+    RESULTS: DNA was extracted from nineteen archival FFPE samples. DNA extraction
+    failed in one sample. Two additional samples consistently failed to give interpretable
+    PCR results. Of the remaining sixteen, the minA assay correctly identified nine
+    samples as wild type, seven with ITDs (confirmed by exon 11 sequencing; 100% sensitivity
+    and specificity of interpretable samples). The ITD sequence could be diluted to
+    4% of the overall sample and still be detected in a quantitative manner, providing
+    each reaction contained at least 5ng of sample DNA. The minA assay was tested
+    in seven FNA cytology samples; in one of these (from a lymph node containing metastatic
+    tumour cells) an ITD was detected. The minA assay was also able to detect the
+    exon 11 ITD in cell-free DNA isolated from plasma of dogs with cMCTs (nine samples
+    from eight animals). However, while some plasma samples gave a strong signal,
+    other cases gave weak or equivocal signals, or, in one known ITD-positive case,
+    no signal at all. CONCLUSIONS: The minA assay is a rapid, sensitive, specific,
+    quantitative approach to determining KIT exon 11 status in canine cMCT. It is
+    suitable for use in formalin-fixed material and fine needle aspirates, making
+    it ideal for situations where excision biopsy of a mass is not possible. However,
+    for liquid biopsy, better standardisation of sample collection and longitudinal
+    studies are required to understand the clinical significance of detecting (or
+    not detecting) an ITD. This assay represents a significant advance in the management
+    of canine cMCT."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1038/s41698-026-01700-x"
+  doi: "10.1038/s41698-026-01700-x"
+  pmid: "43223976"
+  title: "Perioperative blood staging based on personalized ctDNA assay for recurrence
+    prediction in NSCLC."
+  authors: "Gong Z, Wang X, Chen Z, Deng W, Ye L, Zhuang Y, et al."
+  source: "NPJ Precis Oncol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1038/s41698-026-01700-x"
+  published_date: "2026-09-15"
+  ingested_date: "2026-12-24"
+  abstract: "Circulating tumour DNA (ctDNA) is a valuable biomarker for relapse monitoring.
+    However, current personalized approaches are unable to detect emerging clones,
+    and perioperative ctDNA dynamics remain to be defined. We prospectively validated
+    Hi-SECURE, a tumour-informed MRD assay, in 132 NSCLC patients (POEM cohort). Analytical
+    performance was benchmarked against reference standards and a fixed 158-gene panel.
+    A perioperative blood (PB) staging system was proposed and externally validated.
+    Hi-SECURE achieves a limit of detection of 0.005% with a DNA input of 20 ng. At
+    the landmark time point, ctDNA positivity predicted recurrence with a hazard ratio
+    (HR) of 17.14 (95% CI: 3.06-96.11). Hi‑SECURE outperformed the fixed panel, especially
+    in stage IA (25.0% vs 6.8% detection rate, p = 0.020). Pre‑ and postoperative
+    ctDNA status enabled PB staging, which showed strong prognostic discrimination
+    (log rank p < 0.001), was validated across external cohorts. Moreover, Hi-SECURE's
+    core panel identified drug-resistant mutations (e.g., EGFR-T790M) during follow-up,
+    enabling timely therapeutic adjustments. In conclusion, Hi‑SECURE is a highly
+    sensitive and specific personalized MRD assay. The proposed PB staging system
+    provides a functional, dynamic complement to anatomical TNM staging, enabling
+    precise prognostic stratification and offering potential guidance for adjuvant
+    therapy, resistance monitoring, and immunotherapy candidate selection."
+  tags:
+    - cancer/MRD
+    - methods/technology
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1038/s41523-026-01044-6"
+  doi: "10.1038/s41523-026-01044-6"
+  pmid: "43223956"
+  title: "Genomic biomarkers of ipatasertib response in patients with hormone receptor-positive
+    metastatic breast cancer."
+  authors: "Lloyd MR, Bagheri Z, Scott EC, Fell GG, Ryan L, Keenan JC, et al."
+  source: "NPJ Breast Cancer"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1038/s41523-026-01044-6"
+  published_date: "2026-09-14"
+  ingested_date: "2026-12-24"
+  abstract: "AKT inhibitor biomarkers remain undefined in metastatic breast cancer
+    (MBC). The phase Ib TAKTIC trial evaluated ipatasertib with endocrine therapy,
+    or with fulvestrant plus palbociclib, in endocrine-resistant HR + /HER2- MBC.
+    Exploratory baseline ± post-progression circulating-tumor DNA (ctDNA) was analyzed
+    for genomic alterations associated with outcomes. Progression-free survival (PFS)
+    was assessed using Kaplan-Meier and Cox modeling. McNemar's test compared acquired
+    alterations in paired samples. Combinatorial effects were explored in patient-derived
+    cell lines treated with ipatasertib and palbociclib. Forty-seven patients received
+    doublet (n = 21) or triplet (n = 26) therapy, and 87% had prior CDK4/6 inhibitor
+    exposure. Median PFS was 5.72 months. PI3K pathway alterations (PIK3CA/AKT1/PTEN)
+    correlated with longer PFS on triplet therapy (15.66 vs 5.57 months, HR 0.38,
+    95% CI 0.15-0.93) but not in the doublet group or overall cohort. FGFR1 amplifications
+    (13%) trended toward poorer PFS (3.64 vs 6.96 months, HR 2.36, 95% CI 0.91-5.24),
+    and EGFR amplifications (9%) correlated with shorter PFS (2.97 vs 6.96 months,
+    HR 4.26, 95% CI 1.31-11.21). ESR1 mutations (30%) were associated with worse PFS
+    (3.36 vs 7.29 months, HR 2.33, 95% CI 1.18-4.41). Paired ctDNA from 31 patients
+    demonstrated emergent FGFR1, EGFR, and ESR1 alterations at progression, each occurring
+    in 10-13% of cases. Ipatasertib with palbociclib had greater efficacy in PIK3CA-mutant
+    than wild-type cell lines. Overall, ctDNA biomarkers correlated with PFS on ipatasertib-based
+    therapy, and predictive versus prognostic significance requires validation."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1136/bjo-2026-330351"
+  doi: "10.1136/bjo-2026-330351"
+  pmid: "43223664"
+  title: "Cell-free DNA profiling in aqueous humour: a potential tool for discriminating
+    active from inactive retinoblastoma."
+  authors: "Cancellieri F, Stathopoulos C, Cuadrado-Vilanova M, Quinodoz M, Peter
+    VG, Moulin AP, et al."
+  source: "Br J Ophthalmol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1136/bjo-2026-330351"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Retinoblastoma is the most common ocular malignancy in children, yet
+    tumour biopsies are precluded by the risk of dissemination. We present a rapid,
+    low-cost, sequencing-independent approach to assess tumour-derived cell-free DNA
+    (cfDNA) in the aqueous humour. Using electrophoresis-based DNA profiling, we show
+    that low-molecular-weight cfDNA levels reliably distinguish active from inactive
+    tumours, supporting the clinical utility of this approach for first-line disease
+    management."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.jmb.2026.170145"
+  doi: "10.1016/j.jmb.2026.170145"
+  pmid: "43223516"
+  title: "cfDNAdb: A Curated Resource for cfDNA-Based Cancer Biomarkers."
+  authors: "Li Y, Chen J, Zhao Y, Chen F, Guo Z"
+  source: "J Mol Biol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.jmb.2026.170145"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Cell-free DNA (cfDNA) is a key liquid biopsy biomarker, playing a pivotal
+    role in noninvasive cancer detection, monitoring, and prognosis. However, cfDNA
+    biomarkers remain scattered across thousands of publications without a centralized
+    resource that systematically integrates clinical evidence and performance metrics.
+    To address this gap, we developed cfDNAdb (https://lcbb.swjtu.edu.cn/cfDNAdb/),
+    a manually curated knowledgebase dedicated to literature-supported cfDNA biomarkers
+    (including eccDNA) in human cancers, encompassing 3,656 biomarkers from 4,866
+    publications. The database covers six major clinical application scenarios, including
+    diagnosis, prognosis, prediction, monitoring, treatment response, and safety,
+    spanning 21 body fluid types and 182 cancer subtypes. cfDNAdb features a user-friendly
+    interface supporting efficient searching and browsing, with flexible queries,
+    multidimensional filtering, hierarchical navigation, and categorized data exploration.
+    Each biomarker entry includes a comprehensive annotation page with cross-references
+    to external databases. In summary, cfDNAdb provides a platform for exploring cfDNA
+    biomarkers, benefiting researchers in liquid biopsy, cancer biology, and precision
+    medicine."
+  tags:
+    - cancer/MRD
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.canlet.2026.219018"
+  doi: "10.1016/j.canlet.2026.219018"
+  pmid: "43223368"
+  title: "Concurrent Durvalumab with Chemoradiation Therapy for Unresectable Stage
+    III Non-Small Cell Lung Cancer: The CRUISER Study."
+  authors: "Teng F, Sun Q, Ge H, Wang B, Xu Y, Yin T, et al."
+  source: "Cancer Lett"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.canlet.2026.219018"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "The CRUISER study was a prospective, multicenter, single-arm phase II
+    trial evaluating the safety and preliminary efficacy of durvalumab administered
+    concurrently with chemoradiotherapy (cCRT) and continued as consolidation therapy
+    in 35 Chinese patients with unresectable stage III non-small cell lung cancer
+    (NSCLC). The primary endpoint was the incidence of grade ≥3 immune-mediated adverse
+    events (imAEs). Grade ≥3 imAEs occurred in 5 of 35 patients (14.3%; 95% CI, 4.8%-30.3%),
+    and no imAE-related deaths were reported. Grade ≥3 treatment-emergent adverse
+    events occurred in 65.7% of patients, including grade ≥3 pneumonitis in 17.1%.
+    With a median follow-up of 24.4 months, median progression-free survival (PFS)
+    was 14.4 months (95% CI, 9.3-not estimable), with a 1-year PFS rate of 62.3%.
+    Median overall survival (OS) was not reached, and the 1-year OS rate was 79.5%.
+    The objective response rate was 42.9%. In exploratory biomarker analyses, decreases
+    in circulating tumor DNA (ctDNA) tumor fraction during treatment were associated
+    with longer PFS and OS, supporting further investigation of longitudinal ctDNA
+    as a potential marker for treatment monitoring and outcome stratification. These
+    findings provide preliminary safety and efficacy data for concurrent durvalumab
+    with cCRT followed by consolidation therapy, while the small sample size, single-arm
+    design, and treatment heterogeneity warrant cautious interpretation and further
+    validation in larger prospective studies. TRIAL REGISTRATION: ClinicalTrials.gov
+    Identifier: NCT04982549."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.neo.2026.101437"
+  doi: "10.1016/j.neo.2026.101437"
+  pmid: "43222965"
+  title: "HPV-associated head and neck squamous cell carcinoma: focusing on molecular
+    pathogenesis-guided precision treatment."
+  authors: "Ye L, Yu Q, Zeng Y, Sun C, Zeng X, Li J"
+  source: "Neoplasia"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.neo.2026.101437"
+  published_date: "2026-12-09"
+  ingested_date: "2026-12-24"
+  abstract: "Head and neck squamous cell carcinoma (HNSCC) is etiologically bifurcated:
+    distinct from tobacco/alcohol-associated cases, HPV+ HNSCC constitutes a unique
+    clinicopathological entity, characterized by younger patients, heightened radiosensitivity,
+    and significantly improved survival-features starkly contrasting with HPV-negative
+    tumors. Epidemiologically, HPV+ HNSCC incidence surges in high-income regions,
+    reflecting disparities in vaccination, sexual behavior, and screening. The distinctive
+    molecule features of HPV+ HNSCC are mechanistically driven by viral oncoproteins
+    E6/E7, which induce three primary carcinogenic pathways: E6-mediated p53 degradation,
+    E7-induced E2F release and p16 overexpression, and PI3K/AKT/mTOR signaling via
+    E6/E7 activation. These mechanisms disrupt cell-cycle control and lead to malignant
+    transformation, while pivotal molecules involved in these pathways represent therapeutic
+    vulnerabilities of HPV+ HNSCC. In addition to these core oncogenic pathways, we
+    separately discussed HPV-associated immune evasion and other factors as complementary
+    mechanisms that facilitate the persistence and subsequent progression of HPV+
+    tumor, instead of regarding them as main molecular carcinogenesis. Precision diagnostics
+    now leverage non-invasive circulating tumor DNA for precision management including
+    early detection, dynamic therapeutic monitoring, prognostic assessment and de-escalation
+    therapy guideline. Therapeutically, favorable prognosis suggests de-escalation
+    protocols, while therapeutic vulnerabilities unveil available biomarker-guided
+    precision treatment including the application of immune checkpoint inhibitors,
+    special molecule inhibitors and specific vaccines. This review highlights the
+    unique molecular pathogenesis, evolving epidemiology, unique therapeutic vulnerabilities
+    and advances in integrated precision management, spanning novel diagnostics and
+    treatment design specific to HPV+ HNSCC. By providing a forward-looking perspective,
+    it aims to guide researchers and clinicians in navigating evolving clinical challenges."
+  tags:
+    - cancer/MRD
+    - infectious disease
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.46883/2026.25921251"
+  doi: "10.46883/2026.25921251"
+  pmid: "43222479"
+  title: "Chemotherapy-Associated Microsatellite Instability Status Shift in Metastatic
+    Pancreatic Adenocarcinoma: A Case Report."
+  authors: "Yumna Khalid Mbbs, Sree Manasa Puttamreddy Mbbs, Martin Barnes Md"
+  source: "Oncology (Williston Park)"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.46883/2026.25921251"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Microsatellite instability-high (MSI-H) status is rare in pancreatic
+    ductal adenocarcinoma (PDAC), occurring in approximately 0.5% to 2% of cases,
+    yet it represents a clinically actionable biomarker predictive of response to
+    immune checkpoint inhibitors. PDAC is typically microsatellite stable (MSS), a
+    status considered static once established by tissue-based testing. We describe
+    a 57-year-old woman with metastatic PDAC whose initial comprehensive genomic profiling
+    revealed MSS disease. She was treated with gemcitabine and nab-paclitaxel, achieving
+    partial biomarker and radiographic responses, followed by modified FOLFIRINOX,
+    and subsequently by irinotecan and fluorouracil for progressive disease and toxicity.
+    After multiple lines of therapy over 9 months, repeat circulating tumor DNA testing
+    revealed MSI-H status with a high tumor fraction. This rendered her eligible for
+    pembrolizumab; however, she died shortly after initiation because of complications
+    from metastatic disease. This case highlights the potential evolution of MSI status
+    in PDAC. Possible explanations include clonal expansion of a previously undetected
+    MSI-H subclone under chemotherapy pressure, spatial tumor heterogeneity not captured
+    by prior biopsies, and technical differences between tissue- and plasma-based
+    assays. These findings suggest MSI status may not be static in PDAC and support
+    serial, multimodal molecular profiling in patients with evolving disease biology."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1002/cbf.70360"
+  doi: "10.1002/cbf.70360"
+  pmid: "43219330"
+  title: "CircRNAs in Triple-Negative Breast Cancer: A Comprehensive Review of Biological
+    Roles and Clinical Application Prospects."
+  authors: "Li X, Wu Y, Jin Y"
+  source: "Cell Biochem Funct"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/cbf.70360"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Triple-negative breast cancer (TNBC) remains a formidable clinical challenge
+    due to its aggressive nature, high recurrence rates, and the absence of specific
+    molecular targets. Circular RNAs (circRNAs), a class of non-coding RNAs characterized
+    by a covalently closed loop structure and high stability, have been identified
+    as critical dysregulated factors in TNBC pathogenesis. This review provides a
+    comprehensive synthesis of the biological roles and clinical prospects of circRNAs
+    in TNBC. Beyond the classical mechanism of acting as microRNA (miRNAs) sponges,
+    we emphasize the \"non-canonical\" functions of circRNAs, including their roles
+    as protein scaffolds to modulate signal transduction and as templates for encoding
+    functional polypeptides. We systematically detail how these mechanisms drive uncontrolled
+    proliferation, metastasis, and therapeutic resistance to anthracyclines, taxanes
+    and platinum agents. Additionally, the potential of circRNAs as non-invasive diagnostic
+    and prognostic biomarkers in liquid biopsies is evaluated. Concluding with a discussion
+    on current challenges, such as detection standardization and the need for subtype-specific
+    research, we outline future directions to accelerate the translation of circRNAs
+    from bench to bedside for precision TNBC management."
+  tags:
+    - cancer/MRD
+    - infectious disease
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1002/advs.79244"
+  doi: "10.1002/advs.79244"
+  pmid: "43218191"
+  title: "Particle Protein Corona-Enabled Deep Salivary Proteomics for Nasopharyngeal
+    Carcinoma Diagnosis."
+  authors: "Gao R, Qiang M, Jiang C, Li W, Gu J, Xie Q, et al."
+  source: "Adv Sci (Weinh)"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/advs.79244"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-24"
+  abstract: "Early diagnosis of nasopharyngeal carcinoma (NPC) is essential for patient
+    survival. Saliva is an attractive liquid biopsy medium whose proteome reflects
+    pathophysiological states. However, deep proteomic profiling of low-abundance
+    tumor-associated proteins is hindered by high-abundance proteins, making extraction
+    of NPC-associated signatures from high-dynamic-range saliva challenging. Here,
+    we developed ProteoCoro-Sal, a particle protein corona-enabled workflow integrating
+    deep spectral library construction with optimized particle enrichment. By combining
+    salivary corona proteome data from 15 particles with proteomic data from two NPC
+    cell lines, we constructed a spectral library comprising more than 10,000 proteins.
+    Systematic interrogation identified 10 µm SiO2 as the best-performing enrichment
+    particle, increasing identifications by 89% and expanding FDA-approved biomarker
+    coverage by 24% compared with untreated saliva. Applying 10 µm SiO2 enrichment
+    to clinical saliva samples and searching against the constructed library enabled
+    robust identification of over 7,000 proteins. Machine learning distilled a 20-protein
+    panel that distinguished NPC patients from healthy controls with an AUC of 0.972.
+    Validation of NME1 revealed cell-context-dependent effects in NPC cells, with
+    6-10B cells more sensitive to NME1 depletion than HONE-1 cells. Collectively,
+    ProteoCoro-Sal establishes a framework for uncovering NPC-associated signatures
+    and developing noninvasive diagnostic biomarkers."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.bbcan.2026.189763"
+  doi: "10.1016/j.bbcan.2026.189763"
+  pmid: "43217996"
+  title: "Bioinformatics-driven biomarker discovery in colorectal cancer: from computational
+    candidates to clinical evidence."
+  authors: "Mani A, Tiwari M"
+  source: "Biochim Biophys Acta Rev Cancer"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.bbcan.2026.189763"
+  published_date: "2026-12-20"
+  ingested_date: "2026-12-24"
+  abstract: "Colorectal cancer (CRC) remains a leading cause of cancer-related death,
+    yet only a few biomarkers (RAS, BRAF, MSI/dMMR and CEA) guide routine care, and
+    they capture a small part of the molecular heterogeneity of the disease. Bioinformatic
+    analysis of transcriptomic, genomic, epigenomic, single-cell, spatial and liquid-biopsy
+    data has generated thousands of candidate biomarkers, but very few have progressed
+    beyond computational prediction. This review addresses how reliable computationally
+    discovered biomarkers are in CRC and what evidence is required before clinical
+    use, with a focus on the discovery and validation stages of biomarker development.
+    The molecular landscape of CRC and the clinically established biomarkers provide
+    the biological and clinical framework, and a four-level evidence scale separates
+    computational candidates, experimentally supported biomarkers, independently validated
+    biomarkers and clinically established, guideline-recommended biomarkers. Computational
+    strategies are examined with emphasis on CRC-specific applications, including
+    MSI/dMMR and consensus molecular subtype analysis, single-cell and spatial omics,
+    artificial intelligence, circulating tumor DNA (ctDNA) and minimal residual disease
+    (MRD) pipelines, and stool-based methylation and microbiome profiling, together
+    with the methodological pitfalls that most often undermine biomarker studies:
+    batch effects, tumor-purity confounding, data leakage and the absence of external
+    validation. Recent randomized ctDNA-guided trials (DYNAMIC-III and ALTAIR) did
+    not meet their primary endpoints, and the blood-based screening tests now approved
+    detect advanced adenomas far less often than stool tests, which shows that the
+    level of evidence, not the novelty of an assay, should guide translation. Most
+    gene panels derived from public datasets remain hypothesis-generating, whereas
+    the biomarkers in clinical use originated from hypothesis-driven profiling, locked
+    assays and prospective evaluation. Prospective multicenter validation, standardized
+    liquid-biopsy workflows, patient-level single-cell and spatial analysis, and transparent
+    reporting are the main priorities for translation."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.bioelechem.2026.109548"
+  doi: "10.1016/j.bioelechem.2026.109548"
+  pmid: "43217870"
+  title: "Enzyme-assisted molecular point-of-care device toward miR-21 detection in
+    liquid biopsy."
+  authors: "de Souza JV, Moraes CRP, Duarte BKL, De Paula EV, de Lima LF"
+  source: "Bioelectrochemistry"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.bioelechem.2026.109548"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-24"
+  abstract: "MicroRNAs (miRNAs) are promising biomarkers in oncology, but their detection
+    remains challenging due to low abundance, short length, and high sequence similarity.
+    Here, we developed a disposable molecular point-of-care (mPOC) electrochemical
+    platform for miR-21 analysis based on a 3D-printed carbon black/polylactic acid
+    (CB/PLA) electrode designed to fit a plastic tube. This configuration enables
+    direct analysis of the enzymatic reaction coupled with electrochemical detection,
+    minimizing sample transfer and simplifying the workflow. Detection relies on duplex-specific
+    nuclease (DSN)-assisted signal amplification combined with methylene blue-labeled
+    single-stranded DNA (MB-labeled ssDNA) probes. Enzymatic cleavage of RNA-DNA heteroduplexes
+    generates DNA fragments that diffuse more readily toward the electrode surface,
+    facilitating MB redox processes. The platform exhibited a concentration-dependent
+    response from 0.001 to 1000 nM (R2 = 0.999). The limits of detection (LOD) and
+    quantification (LOQ) were 10 and 40 pM, respectively. As a proof-of-concept, the
+    platform was evaluated using plasma from patients with acute myeloid leukemia
+    (AML; n = 5) and healthy individuals (n = 5), achieving 100% sensitivity and specificity,
+    with an area under (AUC) the receiver operating characteristic (ROC) curve of
+    1.00. This approach shows potential for miRNA analysis in liquid biopsy samples
+    using decentralized mPOC applications."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~

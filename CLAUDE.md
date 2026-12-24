@@ -191,7 +191,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   case-insensitive; `source_allowed()`). RSS feeds skip the allowlist.
   `exclude_sources` drops publishers by name for every channel.
   Same dedupe + tag rules; own ledger `data/news_seen.csv`. Writes
-  `new_news=N` to `$GITHUB_OUTPUT`. Expect ~35 items/week; several outlets may
+  `new_news=N` to `$GITHUB_OUTPUT`. Expect ~5 items/day; several outlets may
   cover the same story (owner rejects extras).
 
 ## Decisions
