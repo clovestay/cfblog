@@ -14,12 +14,12 @@ listing:
     categories: false
     sort-ui: false
     filter-ui: false
-  # 2. Featured articles: the 3 most recently featured papers (featured news
+  # 2. Featured articles: the 2 most recently featured papers (featured news
   #    goes on news.qmd; everything featured is on featured.qmd).
   - id: featured-articles
     contents: featured-feed-listing.yml
     sort: false          # featured-listing.yml is already in featured order
-    max-items: 3
+    max-items: 2
     template: _templates/home-featured.ejs
     date-format: "MMM D, YYYY"
     categories: false
