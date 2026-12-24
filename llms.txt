@@ -11,6 +11,7 @@ New papers are collected daily from PubMed, bioRxiv and medRxiv, and news weekly
 - [Articles](https://haystack.blog/feed.html): all approved research papers and preprints, newest first, filterable by topic
 - [News](https://haystack.blog/news.html): approved news coverage, newest first
 - [Blog](https://haystack.blog/blog.html): posts summarizing recent developments
+- [About](https://haystack.blog/about.html): who curates the site and what liquid biopsy is
 
 ## Feeds
 

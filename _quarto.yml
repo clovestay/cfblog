@@ -34,8 +34,8 @@ website:
         text: Articles
       - href: news.qmd
         text: News
-#      - href: about.qmd
-#        text: About
+      - href: about.qmd
+        text: About
       # Styled as a button in styles.scss (matched by its newsletter.html link).
       - href: newsletter.qmd
         text: Subscribe

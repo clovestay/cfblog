@@ -58,7 +58,7 @@ $icon-page-titles: (
   "news": url("images/Sheep.png"),
   "featured": url("images/Golden_Chicken.png"),
   "newsletter": url("images/Cat_3.png"),
-  "about": null,
+  // about: none (its title block is hidden; see "About page" below)
 );
 $icon-post-title: url("images/Rabbit.png");         // every blog post's title
 // Inline icon before "Clove:" in takeaway boxes (null = none)
@@ -110,7 +110,14 @@ $icon-size-takeaway: 1.5em;
   margin-inline: auto;
   padding-inline: $page-gutter;
 }
-#quarto-content { padding-block: 2rem 3rem; }
+// Top space below the navbar: our padding only. Quarto also pads every child
+// of #quarto-content by 14px on desktop (0 on mobile); drop that so pages
+// start at the same height on every screen.
+#quarto-content { padding-block: 1rem 3rem; }
+#quarto-content > * { padding-top: 0; }
+// A page whose title block is hidden (About) opens with its first heading:
+// no extra margin above it.
+#title-block-header + section > :is(h2, h3):first-child { margin-top: 0; }
 // Footer (page-footer in _quarto.yml): email left, RSS right, flush with the
 // column's text edges.
 // Quarto pads every footer item; drop only the outer edges.
@@ -181,6 +188,10 @@ body.home {
   }
 }
 .quarto-title-banner h1.title { @include icon-slot($icon-post-title, $icon-heading-top); }
+
+// About page: hide the "About" title block (visually only; the h1 stays for
+// screen readers and search engines). The page opens with its own heading.
+body.page-about #title-block-header { @include visually-hidden; }
 
 // Home page (index.qmd, body class "home").
 // Minimal structural rules only; restyle freely.
@@ -257,7 +268,6 @@ body.home {
 
 // Hero image (index.qmd): an <img>, scaled to the column, capped at 400px tall.
 .home-section-hero {
-  margin-top: 1.5rem;
   background: white;
   overflow: visible;
   > p {
@@ -293,22 +303,43 @@ body.home {
   background: $primary;
   color: #fff;
 }
-// Navbar "Subscribe" button (the newsletter.qmd nav item; Quarto nav items
-// can't take a class, so match the link). Same look as .subscribe-button.
-.navbar .nav-link[href$="newsletter.html"] {
+// Link styled as a filled button. Same look as .subscribe-button.
+@mixin button-link {
   display: inline-block;
-  margin-left: .5rem;
-  padding: .35rem .95rem;
   border: 1px solid $primary;
   border-radius: $border-radius;
   background: $primary;
   color: #fff;
+  text-decoration: none;
   line-height: 1.2;
   &:hover, &:focus, &.active {
     background: shade-color($primary, 15%);
     border-color: shade-color($primary, 15%);
     color: #fff;
   }
+}
+// Navbar "Subscribe" button (the newsletter.qmd nav item; Quarto nav items
+// can't take a class, so match the link).
+.navbar .nav-link[href$="newsletter.html"] {
+  @include button-link;
+  margin-left: .5rem;
+  padding: .35rem .95rem;
+}
+// Inline button in body text: [Subscribe](newsletter.qmd){.subscribe-link}
+// (About page). Small padding so it doesn't push the lines apart.
+.subscribe-link {
+  @include button-link;
+  margin: 0 .1em;
+  padding: .1em .55em;
+}
+// Inline icon at the start of a line of text:
+// ![](images/Rabbit.png){.inline-icon} (About page). Same size as the
+// takeaway icon.
+.inline-icon {
+  height: $icon-size-takeaway;
+  width: auto;
+  margin-right: .35em;
+  vertical-align: -.4em;
 }
 @include media-breakpoint-up(lg) {  // center it on the row of text links
   .navbar .nav-item:has(> .nav-link[href$="newsletter.html"]) {

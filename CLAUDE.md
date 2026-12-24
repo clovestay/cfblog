@@ -57,7 +57,7 @@ feed.qmd                 Feed page: listing of approved items (custom template)
 news.qmd                 News page: featured news (home-featured.ejs) + all approved news (feed-listing.ejs)
 featured.qmd             Featured page: all featured items (same template, featured order)
 newsletter.qmd           Newsletter page: signup form + Buttondown archive link
-about.qmd
+about.qmd                About page (in the nav before Subscribe; title block hidden)
 styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules; font variables
 _includes/google-fonts.html  Google Fonts <link> tags, in every page's <head> (include-in-header)
 _includes/subscribe.md   Buttondown signup form ({{< include >}} on home, Featured, Newsletter)
@@ -234,6 +234,12 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   in the template; `data-category` = `utils.b64encode(tag)`, All = `""`), which
   quarto-listing.js wires up on load. Keep `categories: true` on those listings.
   No margin content (`.column-margin`, margin TOC) in this layout.
+- **About page:** `body.page-about #title-block-header` is visually hidden
+  (Bootstrap `visually-hidden`: the "About" h1 stays for screen readers and
+  search), so the page opens with its own `##` heading. Body text can use
+  `![](images/X.png){.inline-icon alt=""}` (takeaway-sized inline icon) and
+  `[Text](page.qmd){.subscribe-link}` (inline button; shares the
+  `button-link` mixin with the navbar Subscribe button).
 - **Navbar:** all items under `navbar: right`; the last one, "Subscribe"
   (`newsletter.qmd`), is styled as a button in `styles.scss` by matching
   `.nav-link[href$="newsletter.html"]` (Quarto nav items can't take a class;
@@ -249,7 +255,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   copies the file next to the CSS). Slots: home section headings (Featured,
   Recent articles, Latest news, Newsletter), home latest-post card, each home
   featured card, page titles via `$icon-page-titles` keyed by the page's
-  `body-classes: page-<name>` (blog, feed, news, featured, newsletter, about),
+  `body-classes: page-<name>` (blog, feed, news, featured, newsletter; about
+  has no entry because its title block is visually hidden),
   and post titles (`.quarto-title-banner h1.title`). Featured cards use
   `$icon-size-featured-item` (24px; same gap). New page: add
   `body-classes: page-<name>` and a map entry. Mixin
@@ -419,8 +426,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 - Register haystack.blog in Google Search Console and Bing Webmaster Tools
   (a DNS TXT record at GoDaddy verifies the whole domain; Bing can import
   from Search Console) and submit https://haystack.blog/sitemap.xml.
-- About page is a placeholder (and hidden from the nav): fill it in (who,
-  what the site covers, how items are chosen) and give it a description-meta.
+- About page: consider adding how items are chosen.
 - Newsletter (Buttondown user `haystack`): verify haystack.blog as the sending
   domain and add its DNS records; add the `BUTTONDOWN_API_KEY` secret.
 - Quarto 1.11.9 is installed locally (on PATH) and pinned in CI; upgrade both together.

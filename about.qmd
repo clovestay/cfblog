@@ -1,6 +1,30 @@
 ---
 title: "About"
-body-classes: page-about   # icon slot: $icon-page-titles in styles.scss
+pagetitle: "About Haystack and liquid biopsy"
+description-meta: &desc "Who curates Haystack and why: a Stanford PhD candidate tracking liquid biopsy and cell-free DNA/RNA diagnostics, and what liquid biopsy offers."
+open-graph:
+  description: *desc
+twitter-card:
+  description: *desc
+body-classes: page-about   # styles.scss hides this page's title block
 ---
 
-Placeholder about page.
+## Let's find the needle together!
+
+![](images/Rabbit.png){.inline-icon alt=""}My name's **Clove Taylor**, a PhD candidate in computational immunology at Stanford University.
+
+I created this site as a way to keep up with new developments in liquid biopsy & cell-free nucleic acid technologies that are primed to change the diagnostic world.
+
+Follow along and [Subscribe](newsletter.qmd){.subscribe-link} to stay up-to-date, including new exciting articles, takeaways, and states-of-the-field on a weekly basis!
+
+### What is liquid biopsy?
+
+**Liquid biopsy** refers really to any blood-based diagnostic aimed at capturing some biological information about a tissue of interest.
+Think of it as an alternative to traditional biopsy, with some of the following benefits:
+
+- **Minimally invasive**, only requiring a standard blood draw (or urine/CSF draw),
+- **Rapidly measurable**, relying predominantly on short-lived signals that often reflect very acute biological processes,
+- **Low risk**, not requiring a procedure that takes time and skill to perform, and comes with an outsize risk of complications relative to a blood draw,
+- **Customizable** for different disease processes, patient genetic makeup, available assay technologies, etc.
+
+Many of these benefits are still being realized as the field rapidly expands across cancer, transplant, and beyond.
