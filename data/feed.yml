@@ -701,7 +701,7 @@
     cohorts, particularly for monitoring tumour burden in low-PSA advanced PCa."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/ijgo.71575"
@@ -742,7 +742,7 @@
   tags:
     - prenatal
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1186/s13019-026-04644-2"
@@ -782,7 +782,7 @@
     outline a clear roadmap for future clinical and translational research."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1038/s41423-026-01502-y"
@@ -826,7 +826,7 @@
     to deliver the right intervention at the right biological time."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1038/s43856-026-01898-8"
@@ -1157,7 +1157,7 @@
     mechanisms to reinforce therapeutically."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.semradonc.2026.151078"
@@ -1195,7 +1195,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1200/po-26-00766"
@@ -1408,7 +1408,7 @@
     took place at or after 20 weeks, with a shift toward 16-20 weeks."
   tags:
     - prenatal
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.23736/s2724-6051.26.07366-0"
@@ -1452,7 +1452,7 @@
     question and can inform an evidence-supported action."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s12609-026-00677-7"
@@ -1491,7 +1491,7 @@
     breast cancer."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.1966852"
@@ -1536,7 +1536,7 @@
     for their successful integration into future breast cancer management."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.isci.2026.118417"
@@ -1566,7 +1566,7 @@
     alters sperm chromatin."
   tags:
     - other
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fbioe.2026.1868196"
@@ -1696,7 +1696,7 @@
     across diverse early and late trials."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1056/nejmoa2612603"
@@ -1789,7 +1789,7 @@
   tags:
     - cancer/MRD
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s00106-026-01842-1"
@@ -1822,7 +1822,7 @@
     and adaptive therapeutic strategies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/cncr.70665"
@@ -1839,7 +1839,7 @@
   abstract: ~
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fonc.2026.1940179"
@@ -1910,7 +1910,7 @@
     state."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.2019877"
@@ -3408,7 +3408,7 @@
     the future of precision cancer healthcare."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.bbagen.2026.131036"
@@ -3482,7 +3482,7 @@
     early cancer screening."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1093/gastro/goag121"
@@ -3812,7 +3812,7 @@
     decisions improve patient outcomes."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.64898/2026.12.17.775012"
@@ -3878,7 +3878,7 @@
   tags:
     - cancer/MRD
     - cfRNA
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.64898/2026.12.10.772671"
@@ -4120,7 +4120,7 @@
     stratification and personalized treatment strategies both before and after surgery."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4227,7 +4227,7 @@
     including innovative optical imaging and machine learning."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4256,7 +4256,7 @@
     MSI-H rectal cancer."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4292,7 +4292,7 @@
     molecular diagnostics."
   tags:
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4337,7 +4337,7 @@
     - transplant
     - fragmentomics/methylation
     - methods/technology
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4798,7 +4798,7 @@
   tags:
     - cancer/MRD
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
