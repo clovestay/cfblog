@@ -51,7 +51,7 @@ clovestay.github.io/cfblog/ URLs redirect there. No CNAME file is needed
 
 ```
 _quarto.yml              site config; render "*.qmd"; pre-render builds feed listing
-index.qmd                home: one column; latest post, 3 latest featured, 5 newest feed items
+index.qmd                home: one column; latest post, 2 latest featured, 5 newest feed items, 5 newest news
 blog.qmd                 blog listing (custom template); tag filter; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
 news.qmd                 News page: featured news (home-featured.ejs) + all approved news (feed-listing.ejs)
@@ -259,8 +259,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   icon when it also has text; on mobile the center item stacks last. `.footer > .nav-footer` shares the column
   width; the outer items' padding is removed so they sit flush with the text.
 - **Home page:** `body-classes: home`. Listings:
-  latest post (`contents: posts`, `max-items: 1`), the 3 most recently
-  featured papers (`featured-feed-listing.yml`, `max-items: 3`, `sort: false`;
+  latest post (`contents: posts`, `max-items: 1`), the 2 most recently
+  featured papers (`featured-feed-listing.yml`, `max-items: 2`, `sort: false`;
   featured news is not on the home page), and
   the 5 newest approved items (`feed-listing.yml`, `max-items: 5`; may repeat
   featured items), then "Latest news": 5 newest approved news items
@@ -269,8 +269,7 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `home-featured.ejs` takes `tag-page`, `in-page-tags` (tags call
   `quartoListingCategory` on the same page) and `empty` (`""` = no text).
 - **News page:** a "Featured" section first (3 most recently featured news,
-  `featured-news-listing.yml`, `home-featured.ejs`, same settings as the home
-  Featured section, `in-page-tags: true`), then "All news". A tag click
+  `featured-news-listing.yml`, `home-featured.ejs`, `in-page-tags: true`), then "All news". A tag click
   filters both listings. `.news-featured:not(:has(.home-featured-item))` hides
   the section while no news is featured.
 - **Featuring:** `featured: "YYYY-MM-DD"` (the date featured) on an approved
@@ -283,7 +282,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   featured items to be approved and rejects `note: feature` (notes are public).
   The bot writes `featured: ~` on new items; existing items were given the same
   empty slot (2026-12-20). Optional `takeaway` renders as an outlined
-  `.takeaway` box (label "Clove:") on the home page's featured items
+  `.takeaway` box (label "Clove:", preceded by the `$icon-takeaway` image,
+  Rabbit.png at 1.5em, via `.takeaway-label::before`) on the home page's featured items
   and on the Featured page. The shared `feed-listing.ejs` shows it only when
   the listing sets `template-params: show-takeaway: true` (featured.qmd does;
   feed.qmd doesn't). Templates read that as `templateParams`.

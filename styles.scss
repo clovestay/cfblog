@@ -61,6 +61,9 @@ $icon-page-titles: (
   "about": null,
 );
 $icon-post-title: url("images/Rabbit.png");         // every blog post's title
+// Inline icon before "Clove:" in takeaway boxes (null = none)
+$icon-takeaway: url("images/Rabbit.png");
+$icon-size-takeaway: 1.5em;
 
 /*-- scss:rules --*/
 // Custom CSS rules go here.
@@ -222,6 +225,17 @@ body.home {
   background: rgba($primary, .07);
 }
 .takeaway-label { color: $primary; }
+@if $icon-takeaway {
+  .takeaway-label::before {
+    content: "";
+    display: inline-block;
+    width: $icon-size-takeaway;
+    height: $icon-size-takeaway;
+    margin-right: .35em;
+    vertical-align: -.4em;  // sits on the text line
+    background: $icon-takeaway center / contain no-repeat;
+  }
+}
 .home-feed-item { padding: .75rem 0; border-bottom: 1px solid $border-color; }
 .home-feed-title { font-size: 1.05rem; margin: 0 0 .2rem; }
 .home-tags { margin-top: .4rem; font-size: .8rem; }
