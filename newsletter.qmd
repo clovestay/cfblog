@@ -1,5 +1,11 @@
 ---
 title: "Newsletter"
+pagetitle: "Weekly liquid biopsy newsletter"   # browser tab + search result title
+description-meta: &desc "Get a weekly email with the best new liquid biopsy papers and news, plus short takeaways."   # search snippet (not shown on the page)
+open-graph:
+  description: *desc   # link-preview text (same as above)
+twitter-card:
+  description: *desc
 body-classes: page-newsletter   # icon slot: $icon-page-titles in styles.scss
 description: ""
 ---

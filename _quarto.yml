@@ -7,11 +7,20 @@ project:
   # Validates data/feed.yml + data/news.yml; writes feed-listing.yml,
   # news-listing.yml, featured-listing.yml.
   pre-render: scripts/build_feed_listing.R
+  # Copied as-is into _site/ (llms.txt: plain-text site map for AI tools).
+  resources:
+    - llms.txt
 
 website:
   title: "Haystack"                                  # TODO: site name
   description: "News and notes on cell-free DNA and RNA diagnostics."
   site-url: "https://haystack.blog"
+  # Link previews (LinkedIn, Bluesky, Slack, iMessage...) and search snippets.
+  # images/share.png is 1200x630, rendered from images/SVG/hero.svg.
+  image: images/share.png
+  image-alt: "the haystack: weekly updates on liquid biopsy and cell-free nucleic acid technologies"
+  open-graph: true
+  twitter-card: true
   favicon: images/Hay.png
   search: true                                     # built-in Quarto search (posts + pages)
   navbar:

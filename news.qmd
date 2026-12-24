@@ -1,5 +1,6 @@
 ---
 title: "News"
+pagetitle: "Liquid biopsy news: ctDNA, MCED and MRD tests"   # browser tab + search result title
 body-classes: page-news   # icon slot: $icon-page-titles in styles.scss
 description: "News coverage of cell-free DNA and RNA diagnostics"
 listing:

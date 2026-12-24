@@ -1,5 +1,11 @@
 ---
 title: "Blog"
+pagetitle: "Blog: liquid biopsy summaries and notes"   # browser tab + search result title
+description-meta: &desc "Posts summarizing recent developments in liquid biopsy and cell-free DNA and RNA diagnostics."   # search snippet (not shown on the page)
+open-graph:
+  description: *desc   # link-preview text (same as above)
+twitter-card:
+  description: *desc
 body-classes: page-blog   # icon slot: $icon-page-titles in styles.scss
 listing:
   contents: posts

@@ -61,7 +61,8 @@ about.qmd
 styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules; font variables
 _includes/google-fonts.html  Google Fonts <link> tags, in every page's <head> (include-in-header)
 _includes/subscribe.md   Buttondown signup form ({{< include >}} on home, Featured, Newsletter)
-images/                  site-wide images (owner's)
+images/                  site-wide images (owner's); share.png = 1200x630 link-preview image
+llms.txt                 plain-text site map for AI tools (copied via project resources)
 posts/_metadata.yml      post defaults (author, freeze: true)
 posts/YYYY-MM-DD-slug/index.qmd
 _templates/feed-listing.ejs  Feed item template (keep listing-* classes: search uses them)
@@ -320,6 +321,18 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   Mail from clove@haystack.blog must pass the domain's DMARC
   (`p=quarantine`): add Buttondown's DKIM records in GoDaddy; if it needs an SPF
   include, merge it into the single existing SPF record.
+- **SEO / link previews** (2026-12-24): `website:` sets `open-graph: true`,
+  `twitter-card: true`, `image: images/share.png` (+ `image-alt`). share.png
+  was rendered from hero.svg with macOS Quick Look (`qlmanage -t`, which uses
+  the installed condensed font), cropped and padded with `sips` to 1200x630;
+  re-export it if the hero changes. Each page sets `pagetitle` (tab + search
+  title; the visible H1 stays) and, where it has no visible `description`,
+  `description-meta: &desc "..."` plus `open-graph: description: *desc` and
+  `twitter-card: description: *desc` (Quarto doesn't copy description-meta
+  into the preview tags). Keep descriptions under ~155 characters. AI
+  crawlers are not blocked (Quarto's robots.txt only lists the sitemap).
+  `llms.txt` (root, `project: resources`) summarizes the site; update its
+  page list when pages change.
 - **Search:** Quarto's built-in site search covers posts/pages (and indexes the
   Feed page as one page). Per-item pages are a possible later addition.
 - **Ingest PR:** one rolling branch `ingest/auto`; runs commit on top of an open
@@ -403,6 +416,11 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 ## Open TODOs (owner)
 
 - Set `author` in `posts/_metadata.yml`.
+- Register haystack.blog in Google Search Console and Bing Webmaster Tools
+  (a DNS TXT record at GoDaddy verifies the whole domain; Bing can import
+  from Search Console) and submit https://haystack.blog/sitemap.xml.
+- About page is a placeholder (and hidden from the nav): fill it in (who,
+  what the site covers, how items are chosen) and give it a description-meta.
 - Newsletter (Buttondown user `haystack`): verify haystack.blog as the sending
   domain and add its DNS records; add the `BUTTONDOWN_API_KEY` secret.
 - Quarto 1.11.9 is installed locally (on PATH) and pinned in CI; upgrade both together.

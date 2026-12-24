@@ -1,5 +1,10 @@
 ---
-pagetitle: "Latest in liquid biopsy"
+pagetitle: "Latest in liquid biopsy: ctDNA, cfDNA and MRD"   # browser tab + search result title
+description-meta: &desc "Curated liquid biopsy updates: new ctDNA, cfDNA, MRD, NIPT and cancer screening papers and news, with takeaways from a Stanford PhD candidate."   # search snippet (not shown on the page)
+open-graph:
+  description: *desc   # link-preview text (same as above)
+twitter-card:
+  description: *desc
 # Single centered column (see .home rules in styles.scss); no Quarto page grid.
 page-layout: custom
 body-classes: home

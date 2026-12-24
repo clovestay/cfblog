@@ -1,5 +1,11 @@
 ---
 title: "Featured"
+pagetitle: "Featured liquid biopsy papers with takeaways"   # browser tab + search result title
+description-meta: &desc "Hand-picked liquid biopsy papers and news, each with a short takeaway: ctDNA, MRD, fragmentomics, methylation and more."   # search snippet (not shown on the page)
+open-graph:
+  description: *desc   # link-preview text (same as above)
+twitter-card:
+  description: *desc
 body-classes: page-featured   # icon slot: $icon-page-titles in styles.scss
 description: ""
 listing:

@@ -1,0 +1,22 @@
+# Haystack
+
+> Haystack (haystack.blog) tracks new research and news on liquid biopsy and cell-free nucleic acid diagnostics: circulating tumor DNA (ctDNA), cell-free DNA and RNA (cfDNA, cfRNA), molecular residual disease (MRD), multi-cancer early detection, noninvasive prenatal testing (NIPT), donor-derived cfDNA in transplantation, microbial cfDNA, fragmentomics and methylation. It is curated by Clove Taylor, a Stanford PhD candidate in computational immunology.
+
+New papers are collected daily from PubMed, bioRxiv and medRxiv, and news weekly from established outlets. Every item is reviewed by hand before it appears on the site. Featured items carry a short takeaway written by the curator. Each listing links to the original paper (DOI or PubMed) or news article.
+
+## Main pages
+
+- [Home](https://haystack.blog/): the latest post, featured papers, newest papers and news
+- [Featured](https://haystack.blog/featured.html): hand-picked papers and news, each with the curator's takeaway
+- [Articles](https://haystack.blog/feed.html): all approved research papers and preprints, newest first, filterable by topic
+- [News](https://haystack.blog/news.html): approved news coverage, newest first
+- [Blog](https://haystack.blog/blog.html): posts summarizing recent developments
+
+## Feeds
+
+- [Blog RSS](https://haystack.blog/blog.xml)
+- [Sitemap](https://haystack.blog/sitemap.xml)
+
+## Optional
+
+- [Newsletter](https://haystack.blog/newsletter.html): weekly email digest of featured items and new papers and news
