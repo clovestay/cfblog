@@ -9,7 +9,7 @@ with scaffolding, the ingestion pipeline, and CI.
 
 - [x] Phase 1: Quarto scaffold, blog listing + RSS, placeholder Feed page, sample post, renv
 - [x] Phase 2: ingestion pipeline (dry-run mode), Feed page listing, validation, tests
-- [x] Phase 3: GitHub Actions (weekly ingest -> rolling PR, deploy on main, PR validation)
+- [x] Phase 3: GitHub Actions (daily ingest -> rolling PR, deploy on main, PR validation)
 - [x] News feed: Google News searches + open RSS -> data/news.yml, News page, home section
 
 Work in phases and pause for review after each one.
@@ -98,7 +98,7 @@ tests/testthat/          unit tests + synthetic fixtures (no network)
 _dependencies.R          packages renv should track that no script uses via pkg::
 renv.lock, renv/, .Rprofile
 .github/workflows/
-  ingest.yml             Saturdays 12:17 UTC + manual (dry_run, days inputs): papers + news -> rolling PR
+  ingest.yml             daily 12:17 UTC (news Saturdays only) + manual (dry_run, days, news) -> rolling PR
   deploy.yml             push to main -> quarto render -> GitHub Pages
   validate.yml           pull_request + manual: tests, validate feed, render
   newsletter.yml         Mondays 8am Pacific + manual (dry_run) -> Buttondown DRAFT
@@ -162,8 +162,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 
 ## Pipeline behavior
 
-- Window: last `lookback_days` (9: weekly runs + 2 days' margin; news too) by
-  PubMed entry date / preprint post date;
+- Window: last `lookback_days` by PubMed entry date / preprint post date
+  (papers 7, run daily; news 9, run weekly);
   overlap with earlier runs is expected and removed by the ledger.
 - Preprints: only version 1 by default (`first_version_only`).
 - Keyword regexes (title + abstract) apply to every source.
@@ -337,18 +337,21 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `LANG=C.UTF-8`.
 - Quarto is pinned by `QUARTO_VERSION` in `deploy.yml` and `validate.yml`
   (keep the two in sync; bump deliberately).
-- **Schedules:** ingest Saturdays 12:17 UTC (owner reviews/merges the PR
-  over the weekend); newsletter draft Mondays 8am Pacific. Cron is UTC with no
+- **Schedules:** ingest daily 12:17 UTC for papers; news only when that run
+  falls on a Saturday (UTC; `newsday` step; manual runs use the `news` input,
+  default true). New items stay `pending` until reviewed in the rolling PR
+  (2026-12-23: kept that way while the paper feed is tuned). Newsletter draft
+  Mondays 8am Pacific. Cron is UTC with no
   DST, so newsletter.yml schedules 15:00 and 16:00 UTC Mondays and its `when`
   job passes only the slot matching `TZ=America/Los_Angeles date +%Z`
   (15:00 = PDT, 16:00 = PST; checked via `github.event.schedule`, so a
-  delayed run still counts). A missed Saturday ingest: run it by hand (the
-  9-day lookback covers a short delay; use the `days` input for longer).
+  delayed run still counts). A missed Saturday news run: run the workflow
+  by hand (the 9-day news lookback covers a short delay; `days` for longer).
 - **ingest.yml:** if an open PR from `ingest/auto` exists, check out that branch
   and merge `main` into it (a conflict fails the run with an error pointing at
   the PR); otherwise reset `ingest/auto` to `main`. Run `scripts/ingest.R`,
-  then `scripts/ingest_news.R` (`continue-on-error`: it runs even if papers
-  failed, and its failure never blocks papers). Both summaries are combined
+  then (news days only) `scripts/ingest_news.R` (`continue-on-error`: it runs
+  even if papers failed, and its failure never blocks papers). Both summaries are combined
   into `_run_summary.md`. If `new_items > 0` or `new_news > 0`, commit
   `data/feed.yml`, `data/seen.csv`, `data/news.yml`, `data/news_seen.csv` and
   either push (open PR; summary posted as a PR comment) or force-push with
