@@ -3,7 +3,7 @@ title: "A very Galleri christmas"
 description: "O Christmas tree, specificity"
 date: "2026-12-24"
 categories: [diagnostics, Galleri]
-draft: true   # remove (or set false) to publish
+draft: false   # remove (or set false) to publish
 ---
 
 Happy holidays everyone!
