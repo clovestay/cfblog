@@ -302,11 +302,10 @@ div.takeaway { margin: 1rem 0; }
 }
 // Newsletter signup (_includes/subscribe.md). Minimal; restyle freely.
 .subscribe { margin: 1.5rem 0; }
-// End of every blog post (_filters/post-subscribe.lua): set off from the text.
+// End of every blog post (_filters/post-subscribe.lua): space above it.
 .post-subscribe {
   margin-top: 3rem;
   padding-top: 2rem;
-  border-top: 1px solid $border-color;
 }
 // Link styled as a filled button (primary green).
 @mixin button-link {

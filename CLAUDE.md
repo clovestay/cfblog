@@ -331,8 +331,8 @@ featured items: `.takeaway > p:first-child > strong:first-child` in styles.scss)
   because it doesn't resize itself; owner approved the third-party embed).
   Substack's form posts to an undocumented `/api/v1/free?nojs=true`; a
   hand-made form posting there was not used (a test post got 403). The
-  Every blog post ends with the same embed (`.post-subscribe`, set off by a
-  top border): `_filters/post-subscribe.lua`, a Lua filter enabled in
+  Every blog post ends with the same embed (`.post-subscribe`, with space
+  above it): `_filters/post-subscribe.lua`, a Lua filter enabled in
   `posts/_metadata.yml`, reads the URL from the merged project metadata and
   appends it as the last block; `subscribe: false` in a post's front matter
   skips it. `scripts/substack_copy.R` strips it (and any iframe) from the
