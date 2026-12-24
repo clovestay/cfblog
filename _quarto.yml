@@ -64,6 +64,7 @@ format:
     page-layout: custom
     # Google Fonts <link> tags go in this file (loaded on every page).
     include-in-header: _includes/google-fonts.html
+    include-after-body: _includes/subscribe-confirm.html
     theme:
       - cosmo
       - styles.scss

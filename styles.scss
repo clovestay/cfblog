@@ -28,6 +28,7 @@ $post-bg: #ebe6dd;
 $body-color:   #1f2328;   // body text
 $link-color:   $primary;  // defaults to $primary; set to override
 $border-color: #e3e0d8;   // dividers between feed items, inputs
+$accent:       #4f5895;   // muted indigo: notices (subscribe confirmation bar); white text passes AA
 
 // Navbar
 $navbar-bg: $body-bg;     // background
@@ -349,6 +350,40 @@ body.page-about #title-block-header { @include visually-hidden; }
 }
 @include media-breakpoint-down(lg) {  // collapsed menu: sit under the links
   .navbar .nav-link[href$="newsletter.html"] { margin: .5rem 0; }
+}
+// Subscribe confirmation bar (_includes/subscribe-confirm.html): drops down
+// from the top when Buttondown redirects back with ?email_address=...
+.notice-bar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: $zindex-fixed + 10;  // above the navbar
+  background: $accent;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba($body-color, .2);
+  transform: translateY(-100%);
+  transition: transform .35s ease-out;
+  &.is-open { transform: none; }
+  @media (prefers-reduced-motion: reduce) { transition: none; }
+}
+.notice-bar-inner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: $page-column-width + 2 * $page-gutter;
+  margin-inline: auto;
+  padding: .7rem $page-gutter;
+}
+.notice-bar-text { flex: 1; margin: 0; }
+.notice-bar-close {
+  flex: none;
+  padding: 0 .25rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  opacity: .8;
+  &:hover, &:focus-visible { opacity: 1; }
 }
 .subscribe-fineprint { font-size: .8rem; color: $text-muted; margin: .4rem 0 0; }
 .form-control { background: white !important; }

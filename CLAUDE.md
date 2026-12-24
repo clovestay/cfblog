@@ -61,6 +61,7 @@ about.qmd                About page (in the nav before Subscribe; title block hi
 styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules; font variables
 _includes/google-fonts.html  Google Fonts <link> tags, in every page's <head> (include-in-header)
 _includes/subscribe.md   Buttondown signup form ({{< include >}} on home, Featured, Newsletter)
+_includes/subscribe-confirm.html  "check your inbox" bar on ?email_address= (every page, include-after-body)
 images/                  site-wide images (owner's); share.png = 1200x630 link-preview image
 llms.txt                 plain-text site map for AI tools (copied via project resources)
 posts/_metadata.yml      post defaults (author, freeze: true)
@@ -325,6 +326,14 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `X-API-Version`, and **`status: "draft"` always** (the API default
   `about_to_send` emails everyone immediately; a test guards this). Empty week
   -> no draft. Body must not start with `---` (Buttondown rejects front matter).
+  After signup Buttondown redirects to the home page with
+  `?email_address=<address>`; `_includes/subscribe-confirm.html` (site-wide
+  `include-after-body`, small inline script, no dependency) then drops a
+  `.notice-bar` down from the top ("check your inbox at <address>"; set with
+  `textContent`, never as HTML), dismissible, and strips the parameter from
+  the URL with `history.replaceState`. Its color is `$accent` (#4f5895, muted
+  indigo; white text passes AA), defined with the palette in `styles.scss`
+  for future notices.
   Mail from clove@haystack.blog must pass the domain's DMARC
   (`p=quarantine`): add Buttondown's DKIM records in GoDaddy; if it needs an SPF
   include, merge it into the single existing SPF record.
