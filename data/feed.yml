@@ -1743,7 +1743,7 @@
     mechanism identified. (Funded by Bayer; SOHO-01 ClinicalTrials.gov number, NCT05099172.)."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s12094-026-04619-8"
@@ -4081,7 +4081,7 @@
     in vivo through genome-wide cfDNA fragmentation."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -4162,10 +4162,10 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
-  featured: ~
-  takeaway: ~
+  featured: "2026-12-23"
+  takeaway: "Strategic 'enrichment' of ctDNA, backpacking on top of histotripsy treatment, seemed to produce super resolvable signals informing multiple angles of diagnosis and treatment--very interesting implications for other types of treatment-enabled monitoring"
 - id: "doi:10.1515/cclm-2026-1903"
   doi: "10.1515/cclm-2026-1903"
   pmid: "43230593"
