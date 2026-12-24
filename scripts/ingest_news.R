@@ -39,11 +39,7 @@ news_main <- function(args = commandArgs(trailingOnly = TRUE)) {
 
   fetched <- run_channels(build_news_channels(news_config, days))
 
-  existing <- read_feed(news_path)
-  known <- dplyr::bind_rows(
-    read_ledger(ledger_path),
-    tibble::tibble(id = existing$id, doi = existing$doi, title_key = title_key(existing$title))
-  )
+  known <- known_items(opts$data_dir)   # papers + news, so stories aren't doubled
 
   items <- fetched$items |>
     filter_news(window$from, news_config, config$keywords) |>

@@ -42,6 +42,139 @@ keywords:
   - 'fragmentom'
   - 'cfMeDIP|plasma methylom'
 
+# Quality filters for papers (R/filter_dedupe.R: filter_quality), applied
+# after the keywords. Built from the first reviews (2026-12-24: 34 approved,
+# 56 rejected). Publication types come from PubMed (preprints have none).
+quality:
+  # Never kept.
+  drop_types:
+    - Published Erratum
+    - Retraction of Publication
+    - Retracted Publication
+    - Expression of Concern
+    - Case Reports
+    - News
+    - Newspaper Article
+    - Biography
+    - Interview
+  drop_titles:
+    - '^(correction|erratum|corrigendum|retraction|retracted|expression of concern)\b'
+    - '\bcase report\b'
+  # Reviews and opinion pieces: kept only from these journals.
+  reviews:
+    types: [Review, Systematic Review, Meta-Analysis, Editorial, Comment]
+    # New PubMed records often lack the Review type until indexed, so review
+    # wording in the title counts too.
+    titles:
+      - '\breview\b|meta-analys|state of the art|an overview|from bench to bedside'
+      - '\b(current|future) (evidence|status|landscape|applications|directions|perspectives|strategies)\b'
+    journals:
+      sources:
+        # General
+        - N Engl J Med
+        - BMJ
+        - Science
+        - Cell
+        - Sci Transl Med
+        - Cell Rep Med
+        - Med
+        - Genome Med
+        - Genome Res
+        - Genome Biol
+        # Oncology
+        - Cancer Cell
+        - Cancer Discov
+        - Ann Oncol
+        - J Clin Oncol
+        - JCO Precis Oncol
+        - Clin Cancer Res
+        - Cancer Res
+        - J Natl Cancer Inst
+        - Mol Cancer
+        - J Hematol Oncol
+        - NPJ Precis Oncol
+        - Br J Cancer
+        - ESMO Open
+        - Oncologist
+        - Cancer Treat Rev
+        - Semin Cancer Biol
+        - Exp Mol Med
+        - Blood
+        - Leukemia
+        - Eur Urol
+        - Gut
+        - Gastroenterology
+        - J Hepatol
+        # Diagnostics, prenatal, transplant, infection
+        - Clin Chem
+        - J Mol Diagn
+        - Clin Chem Lab Med
+        - Genet Med
+        - Am J Hum Genet
+        - Prenat Diagn
+        - Ultrasound Obstet Gynecol
+        - Am J Obstet Gynecol
+        - Am J Transplant
+        - Transplantation
+        - J Heart Lung Transplant
+        - Kidney Int
+        - J Am Soc Nephrol
+        - Clin Infect Dis
+        - J Clin Microbiol
+      patterns:
+        - '^Nat '        # Nature journals (Nat Med, Nat Rev Clin Oncol, ...)
+        - '^Nature$'
+        - '^Lancet'
+        - '^JAMA'
+        - '^Annu Rev'
+        - '^Trends '
+  # Fewer technology papers: biosensor/nanomaterial assay development and
+  # chemistry/materials journals; also veterinary work.
+  exclude:
+    journals:
+      sources:
+        - Anal Chem
+        - Anal Chim Acta
+        - Analyst
+        - Anal Bioanal Chem
+        - Talanta
+        - Mikrochim Acta
+        - Microchem J
+        - Lab Chip
+        - Biosens Bioelectron
+        - Bioelectrochemistry
+        - Sens Actuators B Chem
+        - ACS Sens
+        - Small
+        - Small Methods
+        - Adv Mater
+        - Adv Funct Mater
+        - Adv Sci (Weinh)
+        - Adv Healthc Mater
+        - ACS Appl Mater Interfaces
+        - J Mater Chem B
+        - Top Curr Chem (Cham)
+        - ACS Meas Sci Au
+        - Chem Commun (Camb)
+        - Chem Sci
+        - Angew Chem Int Ed Engl
+        - J Am Chem Soc
+        - Spectrochim Acta A Mol Biomol Spectrosc
+      patterns:
+        - 'nano'          # Int J Nanomedicine, J Nanobiotechnology, ACS Nano, ...
+        - 'sensors'       # Biosensors (Basel), Sensors (Basel)
+        - '\bvet'         # BMC Vet Res, Vet Comp Oncol, ...
+    titles:
+      - 'biosensor|aptasensor|aptamer|nanozyme|nanomachine|nanoparticle|nanomaterial|quantum dot|plasmonic'
+      - 'electrochem|photoelectrochem|electrochemilumin|\bSERS\b|raman'
+      - 'metal[- ]organic framework|hybridi[sz]ation chain reaction|\bHCR\b|rolling circle'
+      - 'DNA (logic|origami|walker|tetrahedr)|CRISPR/Cas1[23]|\bCas1[23]a\b'
+      - '\b(canine|feline|bovine|equine|porcine|ovine|veterinary)\b'
+  # Peripheral mentions: without a keyword in the title, the abstract needs
+  # at least this many keyword matches (treatment reviews and disease-
+  # mechanism papers often mention ctDNA once).
+  min_abstract_mentions: 2
+
 tags:
   vocabulary:
     - cancer/MRD

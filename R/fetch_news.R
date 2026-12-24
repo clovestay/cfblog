@@ -91,14 +91,10 @@ build_news_channels <- function(config, days) {
 # `sources`, or a match to one of the regexes in `patterns`. An empty
 # allowlist allows everything.
 source_allowed <- function(source, allowlist) {
-  names <- tolower(trimws(unlist(allowlist$sources)))
-  patterns <- unlist(allowlist$patterns)
-  if (length(names) == 0 && length(patterns) == 0) return(rep(TRUE, length(source)))
-  src <- trimws(dplyr::coalesce(source, ""))
-  by_name <- tolower(src) %in% names
-  # matches_any() with no patterns would match everything.
-  by_pattern <- if (length(patterns) > 0) matches_any(src, patterns) else FALSE
-  by_name | by_pattern
+  if (length(unlist(allowlist$sources)) + length(unlist(allowlist$patterns)) == 0) {
+    return(rep(TRUE, length(source)))
+  }
+  source_in(source, allowlist)
 }
 
 # Window, publisher exclusions, then per channel type: Google News items must

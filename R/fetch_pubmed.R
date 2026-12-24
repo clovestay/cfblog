@@ -104,7 +104,8 @@ parse_pubmed_article <- function(article, max_authors = 6) {
     url = if (!is.na(doi)) paste0("https://doi.org/", doi) else
       paste0("https://pubmed.ncbi.nlm.nih.gov/", pmid, "/"),
     published_date = date,
-    abstract = pubmed_abstract(article)
+    abstract = pubmed_abstract(article),
+    pub_types = paste(pub_types, collapse = "; ")  # transient: filter_quality()
   )
 }
 

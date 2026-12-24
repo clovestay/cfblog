@@ -27,8 +27,10 @@ today_utc <- function() {
 # Fields a fetcher must return; finalize_items() derives the rest.
 FETCH_FIELDS <- setdiff(FEED_FIELDS, c("id", "ingested_date", "tags", "status", "note", "featured", "takeaway"))
 
+# Fetchers may add transient columns (e.g. PubMed `pub_types`) used by
+# filters; finalize_items() keeps only FEED_FIELDS.
 empty_fetched <- function() {
-  tibble::as_tibble(purrr::map(rlang::set_names(FETCH_FIELDS), \(f) character()))
+  tibble::as_tibble(purrr::map(rlang::set_names(c(FETCH_FIELDS, "pub_types")), \(f) character()))
 }
 
 # Zero-row items tibble with the full schema.

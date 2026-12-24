@@ -60,6 +60,19 @@ read_ledger <- function(path) {
   readr::read_csv(path, col_types = readr::cols(.default = "c"))
 }
 
+# Everything already seen, in either feed (papers and news) and both ledgers,
+# so a paper isn't added again as news or vice versa. Also covers items added
+# to a feed by hand.
+known_items <- function(data_dir) {
+  files <- file.path(data_dir, c("feed.yml", "news.yml"))
+  existing <- dplyr::bind_rows(purrr::map(files, read_feed))
+  dplyr::bind_rows(
+    read_ledger(file.path(data_dir, "seen.csv")),
+    read_ledger(file.path(data_dir, "news_seen.csv")),
+    tibble::tibble(id = existing$id, doi = existing$doi, title_key = title_key(existing$title))
+  )
+}
+
 append_ledger <- function(items, path, date = today_utc()) {
   rows <- tibble::tibble(
     id = items$id, doi = items$doi,

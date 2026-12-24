@@ -81,9 +81,9 @@ R/
   fetch_pubmed.R         E-utilities esearch (edat window) + efetch XML parsing
   fetch_news.R           Google News RSS search + plain RSS feeds; filter_news()
   pipeline.R             run_channels() (per-channel error capture), set_gh_output()
-  filter_dedupe.R        keyword filter, in-batch dedupe, drop_seen
+  filter_dedupe.R        keyword filter, filter_quality (types/reviews/tech), in-batch dedupe, drop_seen
   triage.R               rule tagging + triage_llm() hook (stub)
-  store.R                read/append feed.yml, ledger
+  store.R                read/append feed.yml, ledger; known_items() (both feeds + ledgers)
   validate.R             schema checks (field typos, status, tags, dates, ids)
   listing.R              approved items -> feed-listing.yml; featured_items()
   summary.R              run summary Markdown (PR body)
@@ -167,9 +167,20 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   overlap with earlier runs is expected and removed by the ledger.
 - Preprints: only version 1 by default (`first_version_only`).
 - Keyword regexes (title + abstract) apply to every source.
+- Quality filter for papers (`quality:` in config/ingest.yml,
+  `filter_quality()`, after keywords): drops PubMed publication types
+  (errata, retractions, case reports, news) and correction/case-report
+  titles; reviews/editorials (by type or review wording in the title, since
+  new records lack the Review type) unless the journal is on
+  `reviews: journals:`; biosensor/nanomaterial/chemistry journals and titles
+  and veterinary work (`exclude:`); and peripheral mentions (no keyword in
+  the title and < `min_abstract_mentions` (2) keyword matches in the
+  abstract). Needs the transient `pub_types` column from `fetch_pubmed()`
+  (dropped by `finalize_items()`); preprints have none.
 - Dedupe: within a batch by DOI then normalized title (PubMed rows first, so
-  journal versions beat preprints); against `seen.csv` + `feed.yml` by id, DOI,
-  or title key. A preprint seen earlier blocks its later journal version if the
+  journal versions beat preprints); against both feeds and both ledgers
+  (`known_items()`: feed.yml, news.yml, seen.csv, news_seen.csv) by id, DOI,
+  or title key, so a paper isn't re-added as news or vice versa. A preprint seen earlier blocks its later journal version if the
   title is unchanged.
 - One failing channel doesn't stop the others (reported in the summary); the
   script exits 1 only if every channel fails.
@@ -320,6 +331,15 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (429). Google links are news.google.com redirects (they open the article in a
   browser); resolving them would need per-article fetches. STAT and Dark Daily
   RSS work directly.
+- **Paper quality filter** (2026-12-24): owner asked for fewer reviews
+  (unless good journals), fewer technology papers, fewer hyperspecific
+  disease papers, no corrections/duplicates. On the 90 reviewed papers it
+  kept 17/34 approved and 11/56 rejected; every approved drop was a
+  lower-tier review (10), biosensor work (4), or a single passing mention (3:
+  circRNA/miRNA papers the keywords don't cover). A stricter abstract
+  threshold (3) cut nothing more that was rejected. No paper-paper
+  duplicates were found; the duplicates were papers that also arrived as
+  news, now blocked by `known_items()`.
 - **News allowlist** (2026-12-21): from the first review (16 approved of 126),
   approved items came from major outlets, oncology/diagnostics trade press,
   and cancer centers/universities; unfiltered Google results were ~70%
@@ -388,4 +408,4 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 - Quarto 1.11.9 is installed locally (on PATH) and pinned in CI; upgrade both together.
 - R is pinned to 4.3.1 in `renv.lock` (CI uses it). To move to a newer R,
   upgrade locally, then `renv::snapshot()`.
-- Tune keyword/tag regexes in `config/ingest.yml` after reviewing real runs.
+- Tune keyword/tag regexes and `quality:` lists in `config/ingest.yml` after reviewing real runs.
