@@ -18,12 +18,18 @@ week_new_items <- function(items, from, to = today_utc(), exclude_ids = characte
     dplyr::filter(in_window(ingested_date, from, to), !id %in% exclude_ids)
 }
 
-# Front matter of one post's index.qmd (title, description, date) + its URL.
-read_post_meta <- function(path, site_url) {
+# YAML front matter of a .qmd file as a list (NULL if it has none).
+read_front_matter <- function(path) {
   lines <- read_utf8(path)
   fences <- which(lines == "---")
   if (length(fences) < 2 || fences[1] != 1) return(NULL)
-  meta <- yaml::yaml.load(paste(lines[(fences[1] + 1):(fences[2] - 1)], collapse = "\n"))
+  yaml::yaml.load(paste(lines[(fences[1] + 1):(fences[2] - 1)], collapse = "\n"))
+}
+
+# Front matter of one post's index.qmd (title, description, date) + its URL.
+read_post_meta <- function(path, site_url) {
+  meta <- read_front_matter(path)
+  if (is.null(meta)) return(NULL)
   slug <- basename(dirname(path))
   tibble::tibble(
     title = as.character(meta$title %||% slug),

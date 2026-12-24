@@ -16,8 +16,9 @@ New papers are collected daily from PubMed, bioRxiv and medRxiv, and news weekly
 ## Feeds
 
 - [Blog RSS](https://haystack.blog/blog.xml)
+- [Roundups RSS](https://haystack.blog/blog-roundup.xml): curated weekly roundups with takeaways
 - [Sitemap](https://haystack.blog/sitemap.xml)
 
 ## Optional
 
-- [Newsletter](https://haystack.blog/newsletter.html): weekly email digest of featured items and new papers and news
+- [Newsletter](https://clovefromhaystack.substack.com): weekly email digest of featured items and new papers and news (Substack)

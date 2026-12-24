@@ -14,4 +14,4 @@ Subscribe to get a weekly feed of updates from the liquid biopsy field, with my 
 
 {{< include _includes/subscribe.md >}}
 
-[Past issues](https://buttondown.com/{{< meta newsletter.buttondown >}}/archive)
+[Past issues]({{< meta newsletter.substack >}}/archive)

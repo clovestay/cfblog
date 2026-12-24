@@ -21,6 +21,7 @@
 
 **/*.quarto_ipynb
 /_newsletter_preview.md
+/_substack_preview.html
 /news-listing.yml
 /_news_summary.md
 /_news_preview.yml

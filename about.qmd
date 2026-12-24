@@ -15,7 +15,9 @@ body-classes: page-about   # styles.scss hides this page's title block
 
 I created this site as a way to keep up with new developments in liquid biopsy & cell-free nucleic acid technologies that are primed to change the diagnostic world.
 
-Follow along and [Subscribe](newsletter.qmd){.subscribe-link} to stay up-to-date, including new exciting articles, takeaways, and states-of-the-field on a weekly basis!
+Follow along and [Subscribe]({{< meta newsletter.substack >}}/subscribe){.subscribe-link} to stay up-to-date, including new exciting articles, takeaways, and states-of-the-field on a weekly basis!
+
+You can also reach out at [*clove@haystack.blog*](mailto:clove@haystack.blog) to suggest an article, blog topic, or give feedback!
 
 ### What is liquid biopsy?
 

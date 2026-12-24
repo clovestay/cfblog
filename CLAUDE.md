@@ -52,16 +52,15 @@ clovestay.github.io/cfblog/ URLs redirect there. No CNAME file is needed
 ```
 _quarto.yml              site config; render "*.qmd"; pre-render builds feed listing
 index.qmd                home: one column; latest post, 2 latest featured, 5 newest feed items, 5 newest news
-blog.qmd                 blog listing (custom template); tag filter; feed: true -> blog.xml
+blog.qmd                 blog listing (custom template); tag filter; feeds blog.xml + blog-roundup.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
 news.qmd                 News page: featured news (home-featured.ejs) + all approved news (feed-listing.ejs)
 featured.qmd             Featured page: all featured items (same template, featured order)
-newsletter.qmd           Newsletter page: signup form + Buttondown archive link
+newsletter.qmd           Newsletter page: Substack signup embed + Substack archive link (not in the nav)
 about.qmd                About page (in the nav before Subscribe; title block hidden)
 styles.scss              theme overrides (owner's); minimal .feed-* / .home-* layout rules; font variables
 _includes/google-fonts.html  Google Fonts <link> tags, in every page's <head> (include-in-header)
-_includes/subscribe.md   Buttondown signup form ({{< include >}} on home, Featured, Newsletter)
-_includes/subscribe-confirm.html  "check your inbox" bar on ?email_address= (every page, include-after-body)
+_includes/subscribe.md   Substack signup embed (iframe; {{< include >}} on home, Featured, Newsletter)
 images/                  site-wide images (owner's); share.png = 1200x630 link-preview image
 llms.txt                 plain-text site map for AI tools (copied via project resources)
 posts/_metadata.yml      post defaults (author, freeze: true)
@@ -71,7 +70,7 @@ _templates/post-listing.ejs  Blog page item template
 _templates/home-*.ejs    home page slots: home-post, home-featured, home-feed
 config/ingest.yml        sources, PubMed query, lookback, keyword regexes, tag rules
 config/news.yml          news sources (Google News queries, RSS feeds), lookback, exclusions
-config/newsletter.yml    newsletter window, subject, intro/outro, Buttondown API settings
+config/newsletter.yml    weekly draft window, subject, intro/outro, Buttondown API settings
 data/feed.yml            canonical feed items (bot appends; owner edits)
 data/seen.csv            append-only ledger: id, doi, title_key, first_seen
 data/news.yml            news items (same schema, source_type: news)
@@ -89,13 +88,15 @@ R/
   validate.R             schema checks (field typos, status, tags, dates, ids)
   listing.R              approved items -> feed-listing.yml; featured_items()
   summary.R              run summary Markdown (PR body)
-  newsletter.R           week's featured/new items + posts -> Markdown; Buttondown draft request
+  newsletter.R           week's featured/new items + posts -> Markdown; Buttondown draft request; read_front_matter()
+  substack.R             rendered post -> clean HTML for pasting into Substack; rich clipboard copy (macOS)
 scripts/
   ingest.R               CLI: fetch -> filter -> dedupe -> triage -> append
   ingest_news.R          CLI: same flow for news -> data/news.yml
   validate_feed.R        CLI: validate data/feed.yml + data/news.yml (non-zero exit on problems)
   build_feed_listing.R   Quarto pre-render: validate; write feed-, news-, featured-listing.yml
   newsletter.R           CLI: build the weekly issue; --dry-run or create a Buttondown draft
+  substack_copy.R        CLI: copy a rendered post for pasting into Substack (-> _substack_preview.html)
 tests/testthat/          unit tests + synthetic fixtures (no network)
 _dependencies.R          packages renv should track that no script uses via pkg::
 renv.lock, renv/, .Rprofile
@@ -109,7 +110,8 @@ renv.lock, renv/, .Rprofile
 Generated, gitignored: `feed-listing.yml`, `news-listing.yml`, `featured-listing.yml`,
 `featured-feed-listing.yml`, `featured-news-listing.yml` (must NOT
 start with `_`: Quarto skips underscore files as listing contents), `_ingest_summary.md`,
-`_ingest_preview.yml`, `_news_summary.md`, `_news_preview.yml`, `_newsletter_preview.md`, `_site/`.
+`_ingest_preview.yml`, `_news_summary.md`, `_news_preview.yml`, `_newsletter_preview.md`,
+`_substack_preview.html`, `_site/`.
 
 ## Run locally
 
@@ -129,6 +131,7 @@ CFBLOG_FEED=path/to/other.yml quarto render        # render Feed from another fi
 CFBLOG_NEWS=path/to/news.yml quarto render         # render News from another file
 Rscript scripts/newsletter.R --dry-run             # weekly issue -> _newsletter_preview.md
 Rscript scripts/newsletter.R --dry-run --date=2026-12-25 --days=7   # a specific week
+Rscript scripts/substack_copy.R posts/<slug>       # copy a rendered post for Substack (--no-copy, --offline)
 ```
 
 Optional env: `ENTREZ_KEY` (NCBI API key; raises the E-utilities rate limit).
@@ -137,7 +140,10 @@ A full ingest takes ~2 minutes, mostly bioRxiv API latency.
 
 New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 `date`, `categories`. Posts are frozen (`freeze: true`); outputs go in
-`_freeze/`, which is committed.
+`_freeze/`, which is committed. Curated roundups get the `roundup` category
+(own feed, `blog-roundup.xml`); write each paper's takeaway as a fenced div,
+`::: takeaway` / `**Clove:** text` / `:::` (same box and rabbit icon as
+featured items: `.takeaway > p:first-child > strong:first-child` in styles.scss).
 
 ## Feed item schema (data/feed.yml)
 
@@ -239,12 +245,15 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (Bootstrap `visually-hidden`: the "About" h1 stays for screen readers and
   search), so the page opens with its own `##` heading. Body text can use
   `![](images/X.png){.inline-icon alt=""}` (takeaway-sized inline icon) and
-  `[Text](page.qmd){.subscribe-link}` (inline button; shares the
+  `[Text](url){.subscribe-link}` (inline button; shares the
   `button-link` mixin with the navbar Subscribe button).
-- **Navbar:** all items under `navbar: right`; the last one, "Subscribe"
-  (`newsletter.qmd`), is styled as a button in `styles.scss` by matching
-  `.nav-link[href$="newsletter.html"]` (Quarto nav items can't take a class;
-  its `li` is flex-centered on desktop via `:has()`).
+- **Navbar:** all items under `navbar: right`; the last one, "Subscribe",
+  links straight to the Substack subscribe page
+  (`https://clovefromhaystack.substack.com/subscribe`; `_quarto.yml` can't
+  use `{{< meta >}}` there, so keep it in sync with `newsletter: substack:`)
+  and is styled as a button in `styles.scss` by matching
+  `.nav-link[href*="substack.com/subscribe"]` (Quarto nav items can't take a
+  class; its `li` is flex-centered on desktop via `:has()`).
 - **Icon slots:** `$icon-size` (40px) images hanging in the left margin (absolutely
   positioned `::before`, `$icon-gap` left of the element). When the margin
   beside the column is too narrow, the element gets `margin-left` equal to
@@ -313,11 +322,19 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `images/`. `url()` paths in `styles.scss` are resolved from the project root
   and Quarto copies those files next to the compiled CSS
   (`site_libs/bootstrap/images/...`), so no `resources:` entry is needed.
-- **Newsletter (Buttondown):** signup is a plain HTML form posting to
-  `https://buttondown.com/api/emails/embed-subscribe/<username>` (fields
-  `email`, `embed=1`); the username lives once in `_quarto.yml`
-  (`newsletter: buttondown:`) and reaches the form via `{{< meta >}}`.
-  `scripts/newsletter.R` builds the issue from the last `days` (window is
+- **Newsletter (Substack for readers, Buttondown for the draft)**
+  (2026-12-24): readers subscribe on Substack
+  (`newsletter: substack:` in `_quarto.yml` = the publication URL, read via
+  `{{< meta >}}`). Signup boxes are Substack's official embed, an iframe of
+  `<url>/embed` (`.subscribe-embed`: 480px max, 320px tall, 390px on phones
+  because it doesn't resize itself; owner approved the third-party embed).
+  Substack's form posts to an undocumented `/api/v1/free?nojs=true`; a
+  hand-made form posting there was not used (a test post got 403). The
+  navbar button, About page link and Past issues go to `<url>/subscribe` and
+  `<url>/archive`. Buttondown's "check your inbox" redirect bar was removed;
+  `$accent` (#4f5895, muted indigo, white text passes AA) stays in the palette.
+  The Monday draft is still built in Buttondown (owner's choice, as copy for
+  the issue): `scripts/newsletter.R` builds the issue from the last `days` (window is
   the `days` days ending on the run date, start day excluded, so weekly
   issues never overlap; Monday runs cover Tuesday-Monday): items featured in the window (with takeaways), posts dated in
   it, other approved papers ingested in it, and an "In the news" list of
@@ -326,17 +343,6 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `X-API-Version`, and **`status: "draft"` always** (the API default
   `about_to_send` emails everyone immediately; a test guards this). Empty week
   -> no draft. Body must not start with `---` (Buttondown rejects front matter).
-  After signup Buttondown redirects to the home page with
-  `?email_address=<address>`; `_includes/subscribe-confirm.html` (site-wide
-  `include-after-body`, small inline script, no dependency) then drops a
-  `.notice-bar` down from the top ("check your inbox at <address>"; set with
-  `textContent`, never as HTML), dismissible, and strips the parameter from
-  the URL with `history.replaceState`. Its color is `$accent` (#4f5895, muted
-  indigo; white text passes AA), defined with the palette in `styles.scss`
-  for future notices.
-  Mail from clove@haystack.blog must pass the domain's DMARC
-  (`p=quarantine`): add Buttondown's DKIM records in GoDaddy; if it needs an SPF
-  include, merge it into the single existing SPF record.
 - **SEO / link previews** (2026-12-24): `website:` sets `open-graph: true`,
   `twitter-card: true`, `image: images/share.png` (+ `image-alt`). share.png
   was rendered from hero.svg with macOS Quick Look (`qlmanage -t`, which uses
@@ -349,6 +355,20 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   crawlers are not blocked (Quarto's robots.txt only lists the sitemap).
   `llms.txt` (root, `project: resources`) summarizes the site; update its
   page list when pages change.
+- **Substack cross-posting** (2026-12-24): Substack has no official
+  publishing API (unofficial clients need the login cookie; not used), so
+  roundups are copied by hand. `scripts/substack_copy.R posts/<slug>` reads
+  the rendered `_site/posts/<slug>/index.html`, keeps `#quarto-content` minus
+  the title block, scripts, anchors and the subscribe bar, turns takeaway
+  divs into `<blockquote>`, makes links/images absolute on the live site,
+  strips classes, appends "Originally published on Haystack" with the post
+  URL, prints title/subtitle (front matter `title`/`description`) for
+  Substack's fields, writes `_substack_preview.html`, and puts HTML plus a
+  plain-text fallback on the macOS clipboard (osascript JXA, NSPasteboard;
+  `<meta charset="utf-8">` keeps curly quotes intact). It warns if the post
+  isn't live yet (Substack fetches pasted images by URL), wasn't re-rendered
+  after edits, or isn't tagged `roundup`. Owner decision pending: whether
+  roundups replace the weekly draft.
 - **Search:** Quarto's built-in site search covers posts/pages (and indexes the
   Feed page as one page). Per-item pages are a possible later addition.
 - **Ingest PR:** one rolling branch `ingest/auto`; runs commit on top of an open
@@ -436,8 +456,9 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   (a DNS TXT record at GoDaddy verifies the whole domain; Bing can import
   from Search Console) and submit https://haystack.blog/sitemap.xml.
 - About page: consider adding how items are chosen.
-- Newsletter (Buttondown user `haystack`): verify haystack.blog as the sending
-  domain and add its DNS records; add the `BUTTONDOWN_API_KEY` secret.
+- Newsletter: readers are on Substack (clovefromhaystack.substack.com); the
+  Buttondown draft (user `haystack`) needs the `BUTTONDOWN_API_KEY` secret.
+  Existing Buttondown subscribers can be imported into Substack.
 - Quarto 1.11.9 is installed locally (on PATH) and pinned in CI; upgrade both together.
 - R is pinned to 4.3.1 in `renv.lock` (CI uses it). To move to a newer R,
   upgrade locally, then `renv::snapshot()`.
