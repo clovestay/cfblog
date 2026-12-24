@@ -2019,7 +2019,7 @@
     reassessment of further testing."
   tags:
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fphar.2026.1946004"
@@ -2066,7 +2066,7 @@
     of early-stage NSCLC."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.3389/fmed.2026.1954994"
@@ -2112,7 +2112,7 @@
     (SMART) study."
   tags:
     - prenatal
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/cncr.70666"
@@ -2129,7 +2129,7 @@
   abstract: ~
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.4193/rhin26.426"
@@ -2166,9 +2166,10 @@
     in non-eosinophilic CRS."
   tags:
     - other
-  status: pending
+  status: approved
   note: ~
-  featured: ~
+  featured: "2026-12-23"
+  takeaway: "Compelling endotyping capabilities in non-neoplastic disease with a notable eosinophil interaction!"
 - id: "doi:10.1007/s11864-026-01435-8"
   doi: "10.1007/s11864-026-01435-8"
   pmid: "43193763"
@@ -2207,7 +2208,7 @@
     care will remain unrealized for the majority of affected patients worldwide."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s00604-026-08646-8"
@@ -2235,7 +2236,7 @@
     low-abundance miRNAs in tumor liquid biopsy studies."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1111/tan.71156"
@@ -2266,7 +2267,7 @@
   tags:
     - transplant
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1200/op-26-00984"
@@ -2311,7 +2312,7 @@
     treatment in routine oncology practice."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1096/fj.202604480r"
@@ -2353,7 +2354,7 @@
     further development of non-invasive genetic testing in bovine embryo production."
   tags:
     - prenatal
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s41061-026-00581-9"
@@ -2408,7 +2409,7 @@
     systems for breast cancer."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1021/acs.analchem.6c05725"
@@ -2450,7 +2451,7 @@
     from conventional bulk detection to single-subtype precision subtyping."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1039/d6tb02156e"
@@ -2486,7 +2487,7 @@
     of RCA nanotechnology."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1093/biomethods/bpag071"
@@ -2522,7 +2523,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.3389/fonc.2026.2026689"
@@ -2560,7 +2561,7 @@
     and personalized treatment strategies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/clc.70537"
@@ -2604,7 +2605,7 @@
     studies are warranted to validate these findings."
   tags:
     - other
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1002/cnr2.70803"
@@ -2638,7 +2639,7 @@
     treatment discontinuation remain to be established in prospective trials."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1186/s12967-026-09090-1"
@@ -2679,7 +2680,7 @@
     treatment-sequencing framework after CDK4/6i progression."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1186/s12885-026-17005-y"
@@ -2717,7 +2718,7 @@
     and cluster dynamics."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1186/s12885-026-17047-2"
@@ -2765,7 +2766,7 @@
     - cancer/MRD
     - fragmentomics/methylation
     - methods/technology
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1186/s12885-026-16983-3"
@@ -2824,7 +2825,7 @@
     performance may vary according to tumor type and clinical context."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s10911-026-09614-x"
@@ -2867,7 +2868,7 @@
     stratification."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s00604-026-08625-z"
@@ -2903,7 +2904,7 @@
     enhanced, demonstrating promising application prospects in the liquid biopsy."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1038/s41408-026-01585-w"
@@ -2940,7 +2941,7 @@
     ClinicalTrials.gov on August 8, 2023 (Identifier: NCT05997602)."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1111/ctr.70745"
@@ -2976,7 +2977,7 @@
   tags:
     - transplant
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.clgc.2026.102725"
@@ -3004,7 +3005,7 @@
     is essential to integrating precision oncology into regional cancer control frameworks."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.neo.2026.101436"
@@ -3047,7 +3048,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1182/blood.2026035968"
@@ -3087,7 +3088,7 @@
   tags:
     - cancer/MRD
     - transplant
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1007/s11864-026-01428-7"
@@ -3134,7 +3135,7 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1007/s00280-026-04990-x"
@@ -3175,7 +3176,7 @@
     evaluation of MET inhibitor strategies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1021/acs.analchem.6c05952"
@@ -3213,7 +3214,7 @@
     platform for ultrasensitive ctDNA detection and potential lung cancer diagnosis."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1021/acs.analchem.6c04262"
@@ -3249,7 +3250,7 @@
     cancer screening based on liquid biopsy."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1016/j.jlb.2026.100696"
@@ -3294,7 +3295,7 @@
     ESR1 analysis in diagnostic routine."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.7759/cureus.119572"
@@ -3331,7 +3332,7 @@
   tags:
     - prenatal
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1002/advs.79279"
@@ -3369,7 +3370,7 @@
     assessment."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.2183/pjab.102.030"
@@ -3441,7 +3442,7 @@
     of fusion gene research."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.lungcan.2026.109722"
@@ -3521,7 +3522,7 @@
     actionable pan-cancer framework for MRD-triggered therapeutic intervention."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
 - id: "doi:10.1002/mco2.71214"
@@ -3558,7 +3559,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1016/j.euo.2026.10.023"
@@ -3618,7 +3619,7 @@
     and regulatory bodies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1093/nar/gkag1359"
@@ -3654,7 +3655,7 @@
     to enhance single-nucleotide variant detection across diverse diagnostic platforms."
   tags:
     - other
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.2031857"
@@ -3694,7 +3695,7 @@
     life."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.2000106"
@@ -3731,7 +3732,7 @@
     escape mechanisms to clinically testable interventions."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.3389/fimmu.2026.1999809"
@@ -3773,7 +3774,7 @@
     decision algorithm."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
 - id: "doi:10.1177/15353508261515432"
@@ -4454,7 +4455,7 @@
     and an approximately 1.2× final bead cleanup."
   tags:
     - other
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4492,7 +4493,7 @@
     therapies can assist precision management of ocular disease."
   tags:
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4540,7 +4541,7 @@
     ctDNA-guided interventions improve patient outcomes before routine clinical implementation."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -4579,7 +4580,7 @@
     and discuss ongoing challenges and future directions in precision oncology."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4619,7 +4620,7 @@
     treatment transition."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4662,7 +4663,7 @@
     efficacy between treatment durations or regimens."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4709,10 +4710,10 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
-  takeaway: ~
+  takeaway: "Non-surprising inferiority of miRNAs to methylation for OC diagnosis--would other RNAs add something new?"
 - id: "doi:10.32604/or.2026.084204"
   doi: "10.32604/or.2026.084204"
   pmid: "43225273"
@@ -4755,7 +4756,7 @@
   tags:
     - cancer/MRD
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4839,7 +4840,7 @@
     leading to recurrence and metastatic disease."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4882,7 +4883,7 @@
     degradation strategies against acquired resistance in breast cancer."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4901,7 +4902,7 @@
   abstract: ~
   tags:
     - other
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4949,7 +4950,7 @@
     of canine cMCT."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -4986,7 +4987,7 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5024,7 +5025,7 @@
     therapy, and predictive versus prognostic significance requires validation."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5050,7 +5051,7 @@
     management."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5083,7 +5084,7 @@
     medicine."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5121,7 +5122,7 @@
     Identifier: NCT04982549."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5165,7 +5166,7 @@
   tags:
     - cancer/MRD
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5201,7 +5202,7 @@
     serial, multimodal molecular profiling in patients with evolving disease biology."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5236,7 +5237,7 @@
   tags:
     - cancer/MRD
     - infectious disease
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5273,7 +5274,7 @@
     and developing noninvasive diagnostic biomarkers."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5319,7 +5320,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5355,7 +5356,7 @@
     using decentralized mPOC applications."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
