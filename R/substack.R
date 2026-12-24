@@ -22,17 +22,18 @@ xp_class <- function(cls) {
   sprintf("contains(concat(' ', normalize-space(@class), ' '), ' %s ')", cls)
 }
 
-# The post body: #quarto-content minus the title block, scripts, comments
-# and heading anchors.
+# The post body: #quarto-content minus the title block, scripts, comments,
+# heading anchors and the site's signup embed (Substack adds its own).
 post_body <- function(doc) {
   body <- xml2::xml_find_first(doc, "//*[@id='quarto-content']")
   if (inherits(body, "xml_missing")) {
     cli::cli_abort("No {.code #quarto-content} element: is this a rendered Quarto page?")
   }
   junk <- paste(
-    ".//script", ".//style", ".//comment()", ".//button",
+    ".//script", ".//style", ".//comment()", ".//button", ".//iframe",
     ".//*[@id='title-block-header']",
     sprintf(".//*[%s]", xp_class("anchorjs-link")),
+    sprintf(".//*[%s]", xp_class("post-subscribe")),
     sep = " | "
   )
   xml2::xml_remove(xml2::xml_find_all(body, junk))

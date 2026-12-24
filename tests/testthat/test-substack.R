@@ -22,6 +22,7 @@ test_that("substack_html keeps the body and drops site chrome", {
   expect_no_match(html, "Haystack</nav>")
   expect_no_match(html, "<script|<!--|anchorjs|<button")
   expect_no_match(html, "class=|data-anchor-id")
+  expect_no_match(html, "iframe|substack.com/embed")   # Substack adds its own signup
 })
 
 test_that("takeaways become blockquotes and keep their text", {

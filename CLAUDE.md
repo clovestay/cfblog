@@ -63,7 +63,8 @@ _includes/google-fonts.html  Google Fonts <link> tags, in every page's <head> (i
 _includes/subscribe.md   Substack signup embed (iframe; {{< include >}} on home, Featured, Newsletter)
 images/                  site-wide images (owner's); share.png = 1200x630 link-preview image
 llms.txt                 plain-text site map for AI tools (copied via project resources)
-posts/_metadata.yml      post defaults (author, freeze: true)
+posts/_metadata.yml      post defaults (author, freeze: true, post-subscribe filter)
+_filters/post-subscribe.lua  appends the Substack signup embed to every post (opt out: subscribe: false)
 posts/YYYY-MM-DD-slug/index.qmd
 _templates/feed-listing.ejs  Feed item template (keep listing-* classes: search uses them)
 _templates/post-listing.ejs  Blog page item template
@@ -330,6 +331,12 @@ featured items: `.takeaway > p:first-child > strong:first-child` in styles.scss)
   because it doesn't resize itself; owner approved the third-party embed).
   Substack's form posts to an undocumented `/api/v1/free?nojs=true`; a
   hand-made form posting there was not used (a test post got 403). The
+  Every blog post ends with the same embed (`.post-subscribe`, set off by a
+  top border): `_filters/post-subscribe.lua`, a Lua filter enabled in
+  `posts/_metadata.yml`, reads the URL from the merged project metadata and
+  appends it as the last block; `subscribe: false` in a post's front matter
+  skips it. `scripts/substack_copy.R` strips it (and any iframe) from the
+  Substack copy. The
   navbar button, About page link and Past issues go to `<url>/subscribe` and
   `<url>/archive`. Buttondown's "check your inbox" redirect bar was removed;
   `$accent` (#4f5895, muted indigo, white text passes AA) stays in the palette.
