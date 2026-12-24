@@ -2,7 +2,7 @@
 # Regexes are ICU (stringr), matched case-insensitively against title + abstract.
 # Use single quotes so backslashes stay literal.
 
-lookback_days: 7          # overlap is harmless: the seen ledger drops repeats
+lookback_days: 7          # daily runs; overlap is harmless: the seen ledger drops repeats
 max_authors: 6            # authors shown before "et al."
 
 preprints:

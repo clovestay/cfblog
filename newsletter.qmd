@@ -1,5 +1,6 @@
 ---
 title: "Newsletter"
+body-classes: page-newsletter   # icon slot: $icon-page-titles in styles.scss
 description: ""
 ---
 

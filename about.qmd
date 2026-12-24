@@ -1,5 +1,6 @@
 ---
 title: "About"
+body-classes: page-about   # icon slot: $icon-page-titles in styles.scss
 ---
 
 Placeholder about page.

@@ -34,6 +34,34 @@ $navbar-bg: $body-bg;     // background
 $navbar-fg: #1f2328;      // links and title
 $navbar-hl: $primary;     // hovered and current-page link
 
+// Icon slots: small images that hang in the left margin, outside the text
+// column, so nothing moves. Each slot is `null` (dashed placeholder) or an
+// image, e.g. url("images/icons/featured.svg") (paths from the project root;
+// Quarto copies the files). When the margin is too narrow (mobile), the
+// element shifts right just enough to make room; featured cards on the home
+// page hide their icon instead.
+$icon-size: 40px;
+$icon-gap: 1rem;    // between icon and text
+// Home page section headings
+$icon-home-featured: url("images/Golden_Chicken.png");      // "Featured"
+$icon-home-feed: url("images/White_Cow.png");          // "Recent articles"
+$icon-home-news: url("images/Sheep.png");          // "Latest news"
+$icon-home-newsletter: url("images/Cat_3.png");    // "Newsletter"
+// Home page cards (top left)
+$icon-home-post: url("images/Rabbit.png");          // latest blog post
+$icon-home-featured-item: url("images/Iridium_Quality.png"); // each featured article
+$icon-size-featured-item: 24px; // featured cards' icon size (others: $icon-size)
+// Page titles, by the page's body class (page-<name>, set in each .qmd)
+$icon-page-titles: (
+  "blog": url("images/Rabbit.png"),
+  "feed": url("images/White_Cow.png"),
+  "news": url("images/Sheep.png"),
+  "featured": url("images/Golden_Chicken.png"),
+  "newsletter": url("images/Cat_3.png"),
+  "about": null,
+);
+$icon-post-title: url("images/Rabbit.png");         // every blog post's title
+
 /*-- scss:rules --*/
 // Custom CSS rules go here.
 
@@ -73,12 +101,18 @@ $navbar-hl: $primary;     // hovered and current-page link
 .navbar > .navbar-container,
 #quarto-content,
 .quarto-title-banner > .quarto-title,
-#title-block-header > .quarto-title-meta {
+#title-block-header > .quarto-title-meta,
+.footer > .nav-footer {
   max-width: $page-column-width + 2 * $page-gutter;
   margin-inline: auto;
   padding-inline: $page-gutter;
 }
 #quarto-content { padding-block: 2rem 3rem; }
+// Footer (page-footer in _quarto.yml): email left, RSS right, flush with the
+// column's text edges.
+// Quarto pads every footer item; drop only the outer edges.
+.nav-footer .footer-items .nav-item:first-child .nav-link { padding-left: 0; }
+.nav-footer .footer-items .nav-item:last-child .nav-link { padding-right: 0; }
 
 // Tag filter row above listings (drawn by the listing templates; Quarto's
 // own category sidebar needs a margin column, which this layout doesn't have).
@@ -91,6 +125,59 @@ $navbar-hl: $primary;     // hovered and current-page link
   .category { cursor: pointer; color: $text-muted; }
   .category.active { color: $body-color; font-weight: 600; }
 }
+
+// Icon slots (variables at the top). Absolutely positioned in the left
+// margin: the icon sits $icon-gap left of the element. $top: vertical offset
+// (headings center the icon on their first line). $size: overrides $icon-size.
+// $narrow: what happens when the margin beside the column can't fit the icon:
+//   shift  the element moves right by exactly the missing room (none when
+//          it fits; on phones the icon then lines up with the text edge)
+//   hide   the icon disappears instead
+// $icon-margin is the room left of the column (beyond the gutter); 100vw
+// includes a classic scrollbar, so on such systems it reads a few px high.
+$icon-margin: max(0px, calc((100vw - #{$page-column-width + 2 * $page-gutter}) / 2));
+@mixin icon-slot($image, $top: 0, $size: $icon-size, $narrow: shift) {
+  $missing: calc(#{$size} + #{$icon-gap} - #{$icon-margin});
+  position: relative;
+  @if $narrow == shift { margin-left: max(0px, #{$missing}); }
+  &::before {
+    content: "";
+    position: absolute;
+    top: $top;
+    left: calc(-1 * (#{$size} + #{$icon-gap}));
+    width: $size;
+    height: $size;
+    @if $image {
+      background: $image center / contain no-repeat;
+    } @else {
+      border: 1px dashed rgba($body-color, .35);  // placeholder
+      border-radius: $border-radius;
+    }
+    @if $narrow == hide {
+      // Full size when it fits, 0 as soon as any room is missing.
+      $shown: clamp(0px, calc(-1000 * #{$missing}), #{$size});
+      width: $shown;
+      height: $shown;
+      @if not $image { border-width: clamp(0px, calc(-1000 * #{$missing}), 1px); }
+    }
+  }
+}
+$icon-heading-top: calc(.6em - #{$icon-size} / 2);  // first line (line-height 1.2)
+
+body.home {
+  .home-section-featured h2 { @include icon-slot($icon-home-featured, $icon-heading-top); }
+  .home-section-feed h2 { @include icon-slot($icon-home-feed, $icon-heading-top); }
+  .home-section-news h2 { @include icon-slot($icon-home-news, $icon-heading-top); }
+  .home-section-newsletter h2 { @include icon-slot($icon-home-newsletter, $icon-heading-top); }
+  .home-section-post { @include icon-slot($icon-home-post); }
+  .home-featured-item { @include icon-slot($icon-home-featured-item, 0, $icon-size-featured-item, hide); }
+}
+@each $page, $image in $icon-page-titles {
+  body.page-#{$page} #title-block-header .quarto-title > h1.title {
+    @include icon-slot($image, $icon-heading-top);
+  }
+}
+.quarto-title-banner h1.title { @include icon-slot($icon-post-title, $icon-heading-top); }
 
 // Home page (index.qmd, body class "home").
 // Minimal structural rules only; restyle freely.
@@ -144,6 +231,8 @@ $navbar-hl: $primary;     // hovered and current-page link
   padding: .2rem .5rem;
   border-radius: $border-radius;
 }
+// News page: the Featured section stays hidden until a news item is featured.
+.news-featured:not(:has(.home-featured-item)) { display: none; }
 .home-more { display: inline-block; margin-top: .75rem; }
 .home-empty { color: $text-muted; font-style: italic; }
 
@@ -189,6 +278,32 @@ $navbar-hl: $primary;     // hovered and current-page link
   border-radius: $border-radius;
   background: $primary;
   color: #fff;
+}
+// Navbar "Subscribe" button (the newsletter.qmd nav item; Quarto nav items
+// can't take a class, so match the link). Same look as .subscribe-button.
+.navbar .nav-link[href$="newsletter.html"] {
+  display: inline-block;
+  margin-left: .5rem;
+  padding: .35rem .95rem;
+  border: 1px solid $primary;
+  border-radius: $border-radius;
+  background: $primary;
+  color: #fff;
+  line-height: 1.2;
+  &:hover, &:focus, &.active {
+    background: shade-color($primary, 15%);
+    border-color: shade-color($primary, 15%);
+    color: #fff;
+  }
+}
+@include media-breakpoint-up(lg) {  // center it on the row of text links
+  .navbar .nav-item:has(> .nav-link[href$="newsletter.html"]) {
+    display: flex;
+    align-items: center;
+  }
+}
+@include media-breakpoint-down(lg) {  // collapsed menu: sit under the links
+  .navbar .nav-link[href$="newsletter.html"] { margin: .5rem 0; }
 }
 .subscribe-fineprint { font-size: .8rem; color: $text-muted; margin: .4rem 0 0; }
 .form-control { background: white !important; }

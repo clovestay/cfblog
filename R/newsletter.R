@@ -1,8 +1,10 @@
 # Weekly newsletter: pick the week's content and build a Buttondown draft.
 
+# Dates after `from` up to and including `to`: with from = to - days, weekly
+# issues cover consecutive, non-overlapping weeks.
 in_window <- function(dates, from, to) {
   d <- as.Date(substr(dates, 1, 10))
-  !is.na(d) & d >= from & d <= to
+  !is.na(d) & d > from & d <= to
 }
 
 # Items featured in the window (by `featured` date), latest first.

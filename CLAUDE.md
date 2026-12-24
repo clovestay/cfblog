@@ -54,7 +54,7 @@ _quarto.yml              site config; render "*.qmd"; pre-render builds feed lis
 index.qmd                home: one column; latest post, 3 latest featured, 5 newest feed items
 blog.qmd                 blog listing (custom template); tag filter; feed: true -> blog.xml
 feed.qmd                 Feed page: listing of approved items (custom template)
-news.qmd                 News page: approved news items (feed-listing.ejs)
+news.qmd                 News page: featured news (home-featured.ejs) + all approved news (feed-listing.ejs)
 featured.qmd             Featured page: all featured items (same template, featured order)
 newsletter.qmd           Newsletter page: signup form + Buttondown archive link
 about.qmd
@@ -98,13 +98,14 @@ tests/testthat/          unit tests + synthetic fixtures (no network)
 _dependencies.R          packages renv should track that no script uses via pkg::
 renv.lock, renv/, .Rprofile
 .github/workflows/
-  ingest.yml             daily 12:17 UTC + manual (dry_run, days inputs): papers + news -> rolling PR
+  ingest.yml             daily 12:17 UTC (news Saturdays only) + manual (dry_run, days, news) -> rolling PR
   deploy.yml             push to main -> quarto render -> GitHub Pages
   validate.yml           pull_request + manual: tests, validate feed, render
-  newsletter.yml         Fridays 14:00 UTC + manual (dry_run) -> Buttondown DRAFT
+  newsletter.yml         Mondays 8am Pacific + manual (dry_run) -> Buttondown DRAFT
 ```
 
-Generated, gitignored: `feed-listing.yml`, `news-listing.yml`, `featured-listing.yml` (must NOT
+Generated, gitignored: `feed-listing.yml`, `news-listing.yml`, `featured-listing.yml`,
+`featured-feed-listing.yml`, `featured-news-listing.yml` (must NOT
 start with `_`: Quarto skips underscore files as listing contents), `_ingest_summary.md`,
 `_ingest_preview.yml`, `_news_summary.md`, `_news_preview.yml`, `_newsletter_preview.md`, `_site/`.
 
@@ -161,7 +162,8 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
 
 ## Pipeline behavior
 
-- Window: last `lookback_days` (7) by PubMed entry date / preprint post date;
+- Window: last `lookback_days` by PubMed entry date / preprint post date
+  (papers 7, run daily; news 9, run weekly);
   overlap with earlier runs is expected and removed by the ledger.
 - Preprints: only version 1 by default (`first_version_only`).
 - Keyword regexes (title + abstract) apply to every source.
@@ -213,30 +215,64 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `page-layout: custom` for all pages (no Quarto grid; don't set
   `page-layout: full` on a page). In `styles.scss`, the navbar contents,
   `#quarto-content`, and the post title banner's inner `.quarto-title` /
-  `.quarto-title-meta` share `$page-column-width` + `$page-gutter` (banner
+  `.quarto-title-meta` and the footer share `$page-column-width` + `$page-gutter` (banner
   background stays full width). Custom layout has no margin column, so Quarto
   drops its category sidebar: `feed-listing.ejs` and `post-listing.ejs` draw a
   `.quarto-listing-category.listing-tag-bar` row from `items` (counts computed
   in the template; `data-category` = `utils.b64encode(tag)`, All = `""`), which
   quarto-listing.js wires up on load. Keep `categories: true` on those listings.
   No margin content (`.column-margin`, margin TOC) in this layout.
-- **Home page:** `body-classes: home`. Nav links are all under `navbar: right`. Three listings:
+- **Navbar:** all items under `navbar: right`; the last one, "Subscribe"
+  (`newsletter.qmd`), is styled as a button in `styles.scss` by matching
+  `.nav-link[href$="newsletter.html"]` (Quarto nav items can't take a class;
+  its `li` is flex-centered on desktop via `:has()`).
+- **Icon slots:** `$icon-size` (40px) images hanging in the left margin (absolutely
+  positioned `::before`, `$icon-gap` left of the element). When the margin
+  beside the column is too narrow, the element gets `margin-left` equal to
+  exactly the missing room (pure CSS from `100vw`, `$icon-margin`), so text
+  shifts only when necessary and on phones the icon lines up with the text
+  edge; home featured cards use `$narrow: hide` (icon size clamps to 0 as soon
+  as room is missing). Set in `styles.scss` defaults: each
+  `$icon-*` is `null` (dashed placeholder) or `url("images/...")` (Quarto
+  copies the file next to the CSS). Slots: home section headings (Featured,
+  Recent articles, Latest news, Newsletter), home latest-post card, each home
+  featured card, page titles via `$icon-page-titles` keyed by the page's
+  `body-classes: page-<name>` (blog, feed, news, featured, newsletter, about),
+  and post titles (`.quarto-title-banner h1.title`). Featured cards use
+  `$icon-size-featured-item` (24px; same gap). New page: add
+  `body-classes: page-<name>` and a map entry. Mixin
+  `icon-slot($image, $top, $size, $narrow: shift | hide)`.
+- **Footer:** `website: page-footer` in `_quarto.yml`: `mailto:` link to
+  clove@haystack.blog (left), icon credit as a plain string (`center:`;
+  Quarto has no `middle`), blog RSS icon (right). Quarto drops an item's
+  icon when it also has text; on mobile the center item stacks last. `.footer > .nav-footer` shares the column
+  width; the outer items' padding is removed so they sit flush with the text.
+- **Home page:** `body-classes: home`. Listings:
   latest post (`contents: posts`, `max-items: 1`), the 3 most recently
-  featured items (`featured-listing.yml`, `max-items: 3`, `sort: false`), and
+  featured papers (`featured-feed-listing.yml`, `max-items: 3`, `sort: false`;
+  featured news is not on the home page), and
   the 5 newest approved items (`feed-listing.yml`, `max-items: 5`; may repeat
   featured items), then "Latest news": 5 newest approved news items
   (`news-listing.yml`). `home-feed.ejs` takes `template-params` `tag-page`
   (where tag links go; default `feed.html`, news uses `news.html`) and `empty`.
-  News items can be featured too (pre-render builds `featured-listing.yml`
-  from feed + news); their home tag links still go to the Feed page.
+  `home-featured.ejs` takes `tag-page`, `in-page-tags` (tags call
+  `quartoListingCategory` on the same page) and `empty` (`""` = no text).
+- **News page:** a "Featured" section first (3 most recently featured news,
+  `featured-news-listing.yml`, `home-featured.ejs`, same settings as the home
+  Featured section, `in-page-tags: true`), then "All news". A tag click
+  filters both listings. `.news-featured:not(:has(.home-featured-item))` hides
+  the section while no news is featured.
 - **Featuring:** `featured: "YYYY-MM-DD"` (the date featured) on an approved
-  item. Pre-render writes all featured items to `featured-listing.yml`, sorted
+  item (paper or news). Pre-render writes all featured items (papers + news;
+  Featured page) to `featured-listing.yml`, papers only to
+  `featured-feed-listing.yml` (home), news only to `featured-news-listing.yml`
+  (News page), each sorted
   by featured date desc (listings use `sort: false` to keep that order);
   `featured.qmd` lists them all with tag filter + search. Validation requires
   featured items to be approved and rejects `note: feature` (notes are public).
   The bot writes `featured: ~` on new items; existing items were given the same
   empty slot (2026-12-20). Optional `takeaway` renders as an outlined
-  `.takeaway` box (label "Clove's take:") on the home page's featured items
+  `.takeaway` box (label "Clove:") on the home page's featured items
   and on the Featured page. The shared `feed-listing.ejs` shows it only when
   the listing sets `template-params: show-takeaway: true` (featured.qmd does;
   feed.qmd doesn't). Templates read that as `templateParams`.
@@ -261,8 +297,9 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `https://buttondown.com/api/emails/embed-subscribe/<username>` (fields
   `email`, `embed=1`); the username lives once in `_quarto.yml`
   (`newsletter: buttondown:`) and reaches the form via `{{< meta >}}`.
-  `scripts/newsletter.R` builds the issue from the last `days` (window ends on
-  the run date): items featured in the window (with takeaways), posts dated in
+  `scripts/newsletter.R` builds the issue from the last `days` (window is
+  the `days` days ending on the run date, start day excluded, so weekly
+  issues never overlap; Monday runs cover Tuesday-Monday): items featured in the window (with takeaways), posts dated in
   it, other approved papers ingested in it, and an "In the news" list of
   approved news ingested in it (`max_news_items`); then POSTs to
   `https://api.buttondown.com/v1/emails` with `Authorization: Token`,
@@ -300,11 +337,21 @@ New post: create `posts/YYYY-MM-DD-slug/index.qmd` with `title`, `description`,
   `LANG=C.UTF-8`.
 - Quarto is pinned by `QUARTO_VERSION` in `deploy.yml` and `validate.yml`
   (keep the two in sync; bump deliberately).
+- **Schedules:** ingest daily 12:17 UTC for papers; news only when that run
+  falls on a Saturday (UTC; `newsday` step; manual runs use the `news` input,
+  default true). New items stay `pending` until reviewed in the rolling PR
+  (2026-12-23: kept that way while the paper feed is tuned). Newsletter draft
+  Mondays 8am Pacific. Cron is UTC with no
+  DST, so newsletter.yml schedules 15:00 and 16:00 UTC Mondays and its `when`
+  job passes only the slot matching `TZ=America/Los_Angeles date +%Z`
+  (15:00 = PDT, 16:00 = PST; checked via `github.event.schedule`, so a
+  delayed run still counts). A missed Saturday news run: run the workflow
+  by hand (the 9-day news lookback covers a short delay; `days` for longer).
 - **ingest.yml:** if an open PR from `ingest/auto` exists, check out that branch
   and merge `main` into it (a conflict fails the run with an error pointing at
   the PR); otherwise reset `ingest/auto` to `main`. Run `scripts/ingest.R`,
-  then `scripts/ingest_news.R` (`continue-on-error`: it runs even if papers
-  failed, and its failure never blocks papers). Both summaries are combined
+  then (news days only) `scripts/ingest_news.R` (`continue-on-error`: it runs
+  even if papers failed, and its failure never blocks papers). Both summaries are combined
   into `_run_summary.md`. If `new_items > 0` or `new_news > 0`, commit
   `data/feed.yml`, `data/seen.csv`, `data/news.yml`, `data/news_seen.csv` and
   either push (open PR; summary posted as a PR comment) or force-push with

@@ -1,5 +1,6 @@
-# Daily ingest of papers (data/feed.yml) and news (data/news.yml) -> one
-# rolling PR on branch ingest/auto. If that PR is open, new items are committed
+# Daily ingest of papers (data/feed.yml), plus news (data/news.yml) on
+# Saturdays -> one rolling PR on branch ingest/auto. New items land as
+# `pending` for review. If that PR is open, new items are committed
 # on top of it (review edits are kept); otherwise the branch is recreated from
 # main and a new PR is opened.
 
@@ -7,7 +8,7 @@ name: Ingest feed
 
 on:
   schedule:
-    - cron: "17 12 * * *"  # daily 12:17 UTC (off the hour: less queueing)
+    - cron: "17 12 * * *"  # daily 12:17 UTC (4-5am Pacific; off the hour: less queueing)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -18,6 +19,10 @@ on:
         description: "Lookback days (blank = lookback_days in config/ingest.yml)"
         type: string
         default: ""
+      news:
+        description: "Also fetch news (scheduled runs fetch news on Saturdays only)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -83,11 +88,25 @@ jobs:
           fi
           Rscript scripts/ingest.R "${args[@]}"
 
+      # News: Saturdays on the schedule; manual runs follow the `news` input.
+      - name: Decide whether to fetch news
+        id: newsday
+        if: ${{ !cancelled() && steps.branch.outcome == 'success' }}
+        env:
+          EVENT: ${{ github.event_name }}
+          NEWS_INPUT: ${{ inputs.news }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then news="$NEWS_INPUT"
+          elif [ "$(date -u +%u)" = "6" ]; then news=true    # Saturday (UTC)
+          else news=false; fi
+          echo "Fetch news: $news"
+          echo "news=$news" >> "$GITHUB_OUTPUT"
+
       # News runs even if the papers ingest failed, and its failure never
       # blocks committing papers.
       - name: Run news ingest
         id: news
-        if: ${{ !cancelled() && steps.branch.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.newsday.outputs.news == 'true' }}
         continue-on-error: true
         env:
           DRY_RUN: ${{ inputs.dry_run }}

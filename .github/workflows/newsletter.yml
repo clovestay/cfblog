@@ -4,8 +4,12 @@
 name: Newsletter draft
 
 on:
+  # Mondays 8:00 Pacific. Cron is UTC and ignores daylight saving, so both
+  # candidate times are scheduled; the `when` job lets only the one that is
+  # 8am in Los Angeles through (PDT = UTC-7, PST = UTC-8).
   schedule:
-    - cron: "0 14 * * 5"   # Fridays 14:00 UTC (6am Pacific)
+    - cron: "0 15 * * 1"   # 8am PDT (March-November)
+    - cron: "0 16 * * 1"   # 8am PST (November-March)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -24,7 +28,26 @@ env:
   LANG: C.UTF-8
 
 jobs:
+  when:
+    runs-on: ubuntu-24.04
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Run only at 8am Pacific (manual runs always go ahead)
+        id: check
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          zone=$(TZ=America/Los_Angeles date +%Z)   # PDT or PST
+          run=true
+          if [ "$SCHEDULE" = "0 15 * * 1" ] && [ "$zone" != "PDT" ]; then run=false; fi
+          if [ "$SCHEDULE" = "0 16 * * 1" ] && [ "$zone" != "PST" ]; then run=false; fi
+          echo "Schedule '${SCHEDULE:-manual}', Los Angeles is on $zone: run=$run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
   draft:
+    needs: when
+    if: needs.when.outputs.run == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

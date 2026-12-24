@@ -12,24 +12,32 @@ website:
   title: "Haystack"                                  # TODO: site name
   description: "News and notes on cell-free DNA and RNA diagnostics."
   site-url: "https://haystack.blog"
+  favicon: images/Hay.png
   search: true                                     # built-in Quarto search (posts + pages)
   navbar:
     # Site title on the left, all navigation right-aligned.
     right:
-      - href: index.qmd
-        text: Home
+      - href: featured.qmd
+        text: Featured
       - href: blog.qmd
         text: Blog
       - href: feed.qmd
-        text: Feed
+        text: Articles
       - href: news.qmd
         text: News
-      - href: featured.qmd
-        text: Featured
+#      - href: about.qmd
+#        text: About
+      # Styled as a button in styles.scss (matched by its newsletter.html link).
       - href: newsletter.qmd
-        text: Newsletter
-      - href: about.qmd
-        text: About
+        text: Subscribe
+  # Footer on every page: contact email left, icon credit center, blog RSS right.
+  page-footer:
+    # (Quarto drops the icon when an item also has text.)
+    left:
+      - text: clove@haystack.blog
+        href: "mailto:clove@haystack.blog"
+    center: "Icons © ConcernedApe 2016"
+    right:
       - icon: rss
         href: blog.xml
         aria-label: Blog RSS feed

@@ -1,7 +1,7 @@
 # News ingest (scripts/ingest_news.R). Keyword regexes, tag vocabulary and
 # tag rules are shared with papers: see config/ingest.yml.
 
-lookback_days: 7
+lookback_days: 9          # weekly runs + 2 days' margin; the ledger drops repeats
 max_authors: 3
 
 google_news:

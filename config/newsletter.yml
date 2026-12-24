@@ -3,7 +3,7 @@
 
 days: 7                                  # look back this many days
 subject: "Haystack weekly: {date}"       # {date} -> e.g. "Dec 25, 2026"
-takeaway_label: "Clove's take"
+takeaway_label: "Clove"
 max_new_items: 8                         # cap for "Also new in the feed"
 max_news_items: 5                        # cap for "In the news" (data/news.yml)
 

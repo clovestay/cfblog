@@ -1,5 +1,5 @@
 # Defaults applied to every post under posts/
-author: "Your Name"        # TODO
+author: "Clove Taylor"
 title-block-banner: true
 # Posts render once and are then frozen; re-render a post explicitly to update it.
 freeze: true

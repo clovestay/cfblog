@@ -1,5 +1,5 @@
 NL_CONFIG <- list(
-  days = 7, subject = "Weekly: {date}", takeaway_label = "Clove's take", max_new_items = 2,
+  days = 7, subject = "Weekly: {date}", takeaway_label = "Clove", max_new_items = 2,
   intro = "Intro.", outro = "Outro.",
   buttondown = list(api_url = "https://api.buttondown.com/v1/emails", api_version = "2026-11-10")
 )
@@ -29,6 +29,15 @@ test_that("the week's featured and new items are selected without overlap", {
   expect_equal(week_new_items(items, as.Date("2026-11-25"), as.Date("2026-12-02"))$title, "Old paper")
 })
 
+test_that("consecutive weekly windows don't overlap", {
+  mondays <- as.Date(c("2026-12-14", "2026-12-21"))
+  dates <- c("2026-12-14", "2026-12-15", "2026-12-21")   # featured on Mondays + a Tuesday
+  first <- in_window(dates, mondays[1] - 7, mondays[1])
+  second <- in_window(dates, mondays[2] - 7, mondays[2])
+  expect_equal(first, c(TRUE, FALSE, FALSE))
+  expect_equal(second, c(FALSE, TRUE, TRUE))
+})
+
 test_that("markdown has sections, escaped links and the takeaway", {
   items <- week_items()
   content <- list(featured = week_featured(items, as.Date("2026-12-13"), as.Date("2026-12-20")),
@@ -38,7 +47,7 @@ test_that("markdown has sections, escaped links and the takeaway", {
   md <- newsletter_markdown(content, NL_CONFIG, "https://x.org/")
   expect_true("## Featured this week" %in% md)
   expect_true(any(grepl("Featured \\[MRD\\] paper", md, fixed = TRUE)))
-  expect_true(any(grepl("^> \\*\\*Clove's take:\\*\\* Worth reading\\.$", md)))
+  expect_true(any(grepl("^> \\*\\*Clove:\\*\\* Worth reading\\.$", md)))
   expect_true("- [Post](https://x.org/posts/p/)" %in% md)
   expect_false(grepl("^---", md[1]))               # Buttondown rejects front matter
 })

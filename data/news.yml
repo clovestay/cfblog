@@ -1,7 +1,7 @@
 # Curated news items. One YAML list; the ingest bot only ever APPENDS below.
 # Same review workflow and fields as data/feed.yml (source_type: news):
 # change `status` (pending -> approved | rejected), fix `tags`, optionally add
-# a `note`, `featured: "YYYY-MM-DD"` (shows on Featured + home page) and a
+# a `note`, `featured: "YYYY-MM-DD"` (shows on the Featured + News pages) and a
 # `takeaway`. Deleting an item is fine: data/news_seen.csv stops it returning.
 # Links from Google News point to news.google.com and redirect to the article.
 
@@ -1281,8 +1281,8 @@
     - cancer/MRD
   status: approved
   note: ~
-  featured: ~
-  takeaway: ~
+  featured: "2026-12-20"
+  takeaway: "Unlike some sources, emphasizes how Galleri doesn't really work as well as it should (yet)."
 - id: "title:07fdb5c224bf"
   doi: ~
   pmid: ~
