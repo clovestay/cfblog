@@ -3,3 +3,6 @@ author: "Clove Taylor"
 title-block-banner: true
 # Posts render once and are then frozen; re-render a post explicitly to update it.
 freeze: true
+# Substack signup embed at the end of every post (opt out: `subscribe: false`).
+filters:
+  - ../_filters/post-subscribe.lua

@@ -1,16 +1,9 @@
-<!-- Newsletter signup (Buttondown). Included on the home, Featured and
-     Newsletter pages. The username comes from `newsletter: buttondown:` in
-     _quarto.yml. Buttondown requires a plain form post (no fetch/JS). -->
+<!-- Newsletter signup: Substack's own embed (an iframe from the publication
+     in `newsletter: substack:` in _quarto.yml). Included on the home,
+     Featured and Newsletter pages. Styles: .subscribe-embed in styles.scss. -->
 
 ::: {.subscribe}
 ```{=html}
-<form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/{{< meta newsletter.buttondown >}}" method="post">
-<label class="subscribe-label" for="subscribe-email">Sign up for the Haystack newsletter</label>
-<div class="subscribe-row">
-<input class="subscribe-input" type="email" id="subscribe-email" name="email" placeholder="you@example.com" autocomplete="email" required>
-<input type="hidden" name="embed" value="1">
-<button class="subscribe-button" type="submit">Subscribe</button>
-</div>
-</form>
+<iframe class="subscribe-embed" src="{{< meta newsletter.substack >}}/embed" title="Subscribe to the Haystack newsletter on Substack" loading="lazy" scrolling="no"></iframe>
 ```
 :::

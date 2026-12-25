@@ -16,5 +16,6 @@ listing:
   categories: true
   sort-ui: false
   filter-ui: [title, description]
-  feed: true          # writes blog.xml (RSS) for posts only
+  feed:              # writes blog.xml (RSS, all posts) and one feed per category below
+    categories: [roundup]   # -> blog-roundup.xml: curated roundups only
 ---

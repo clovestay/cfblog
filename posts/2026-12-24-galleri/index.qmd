@@ -1,0 +1,44 @@
+---
+title: "A very Galleri christmas"
+description: "O Christmas tree, specificity"
+date: "2026-12-24"
+categories: [diagnostics, Galleri]
+draft: false   # remove (or set false) to publish
+---
+
+Happy holidays everyone!
+
+The long-awaited [**FDA approval of Galleri**](https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older) has made it the first multi-cancer detection (MCD) test of its kind based on cell-free DNA as of December 15th.
+
+Galleri itself has been around for a long while, however, as an early frontrunner in liquid biopsy diagnostics for MCD. Their bold claims included detection of 50+ cancers (now expanded to ~100), which is an enormous breadth of sufficiently specific methylation patterns!
+
+Most recently, the [*PATHFINDER-2* study](https://pubmed.ncbi.nlm.nih.gov/42773207/) published in Nature Medicine in September served as a sufficiently large-scale attempt to validate the utility of Galleri in MCD. 
+Because this was a single-arm interventional trial--and back-of-the-hand calculations suggest that even with an enrollment of 35,000 participants, you might conservatively expect ~1% true positive cancer detection--*hypothesis testing was not performed* on primary endpoints, only descriptive results. This lays bare the positive predictive value and cancer signal of origin (CSO)
+metrics as they are. So how did they do?
+
+Out of 32,007 participants who could be analyzed:
+
+- Detection was 0.54% on about 1.37% true prevalence, so a **39.3% episode sensitivity** and a positive predictive value of **60.3%**.
+
+This part is somewhat interesting, because the actual prevalence was slightly lower than one might expect for adults over 50, which might have contributed to lower detection particularly among non-prespecified cancers. But in a prespecified subgroup analysis of 12 cancers, that episode sensitivity jumped to **69.8%**.
+These all-cancer numbers occurred under a specificity of **99.64%**, which is of course higher than most pre-clinical results would report when establishing sensitivity estimates (and higher than many FDA tests would be held to). But the risk-benefit may also need careful weighing in a broadly 'healthy' population, where being subjected to additional screening and invasive follow-up testing wouldn't be so great. That's still 115 people you just freaked out.
+
+The astute among you might recognize that the numbers reported by the FDA are not the same as those above. An [article published in the Boston Report](https://thebostonreport.com/2026/12/17/paper-check-pathfinder-2-galleri-nature-medicine/) on December 17th, labeled as the first installment in a series called "Paper Check", seemed to raise some concerns about differences between the test metrics for Galleri as reported by the FDA versus those numbers published in PATHFINDER-2. Of note, this article is AI-generated and disclosed as such.
+
+This discrepancy can easily be explained by acknowledging that two statistical analysis plans were used, one to guide practitioners with general estimates (MCED-V2 and the published Nature Medicine paper), and one reported to the FDA for regulatory analysis.
+It's also easy enough to recognize that the lower reported episode sensitivity from the FDA is somewhat counter-balanced by higher specificity. So I think the skepticism on that front is unwarranted.
+
+Where skepticism is always warranted in healthy doses, however, is in Galleri's claims about detecting cancers that have no established screening tests. This has notably become much more of the front-page claim, that now you can find cancers early that you could not have successfully screened for. 
+This may be in part because Galleri doesn't compare very well against those screening protocols where they are established--so it's easier to claim effectiveness when you have no good comparison to make. But is it reasonable to hold the test to that standard for 126 types of cancer, especially if safety and minimal followup risks are adequately considered?
+
+In my view, Galleri is another example of a trend that holds across many exciting new technologies. This was best demonstrated with the explosion of LLMs and agents over the past couple of years--technology that could dramatically and rapidly change its respective space, being released quickly (and commercially) without always clearly meeting the standard that it claims to meet, or arriving without the right guardrails or adoption instructions. 
+**The benefit** is that a technology that *sometimes* works, in a way that no existing technology can, will *sometimes* provide a potentially life-altering result and ideally detect treatable cancers in earlier stages. The **downside** is that it *sometimes* works, which can lead to unnecessary workups, invasive testing, anxiety, financial burden, and poor publicity for a field that is still in its infancy and has much more to offer. That last point will probably stick most with clinicians--if the first round of 'liquid biopsy' leaves them unconvinced and underwhelmed, the bar becomes that much higher for the next technology to pass. Not a bad thing, just a cautionary tale.
+
+With FDA approval, only some parts of the equation change, but the onus will still be on clinicians to understand these results and provide the right recommendations--continue established screening practices, and only then offer clear perspective on what Galleri can offer the patient and what it can't claim to provide. The increase in unproven products based around health anxiety, like full-body testing, only makes this point more urgent.
+
+But 'tis the season--so let's celebrate those folks who were true positives and (hopefully) benefitted, and look forward to the great things that will come in diagnostics over the next year. I'll be back to give a broader perspective on the field as it culminated in 2026, with an outlook on the technologies and applications to watch come 2027.
+
+Happy holidays, and may your residual disease be minimal!
+
+Clove
+

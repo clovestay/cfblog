@@ -28,7 +28,7 @@ $post-bg: #ebe6dd;
 $body-color:   #1f2328;   // body text
 $link-color:   $primary;  // defaults to $primary; set to override
 $border-color: #e3e0d8;   // dividers between feed items, inputs
-$accent:       #4f5895;   // muted indigo: notices (subscribe confirmation bar); white text passes AA
+$accent:       #4f5895;   // muted indigo for notices/highlights (unused for now); white text passes AA
 
 // Navbar
 $navbar-bg: $body-bg;     // background
@@ -189,6 +189,13 @@ body.home {
   }
 }
 .quarto-title-banner h1.title { @include icon-slot($icon-post-title, $icon-heading-top); }
+// Post title banner: the author/date row sits close under the title (Quarto
+// pads the banner 2.5em below on desktop, 1em on mobile, plus a 1em margin;
+// the banner is the page color, so that only showed as a gap).
+#title-block-header .quarto-title-banner {
+  padding-bottom: .25rem;
+  margin-bottom: 0;
+}
 
 // About page: hide the "About" title block (visually only; the h1 stays for
 // screen readers and search engines). The page opens with its own heading.
@@ -237,8 +244,15 @@ body.page-about #title-block-header { @include visually-hidden; }
   background: rgba($primary, .07);
 }
 .takeaway-label { color: $primary; }
+// In a post, write a takeaway as a fenced div (the first bold text is the
+// label):  ::: takeaway / **Clove:** text / :::
+div.takeaway { margin: 1rem 0; }
+.takeaway > p { margin: 0; }
+.takeaway > p + p { margin-top: .5rem; }
+.takeaway > p:first-child > strong:first-child { color: $primary; }
 @if $icon-takeaway {
-  .takeaway-label::before {
+  .takeaway-label::before,
+  .takeaway > p:first-child > strong:first-child::before {
     content: "";
     display: inline-block;
     width: $icon-size-takeaway;
@@ -288,23 +302,12 @@ body.page-about #title-block-header { @include visually-hidden; }
 }
 // Newsletter signup (_includes/subscribe.md). Minimal; restyle freely.
 .subscribe { margin: 1.5rem 0; }
-.subscribe-label { display: block; font-weight: 600; margin-bottom: .5rem; }
-.subscribe-row { display: flex; flex-wrap: wrap; gap: .5rem; }
-.subscribe-input {
-  flex: 1 1 14rem;
-  min-width: 0;
-  padding: .45rem .7rem;
-  border: 1px solid $border-color;
-  border-radius: $border-radius;
+// End of every blog post (_filters/post-subscribe.lua): space above it.
+.post-subscribe {
+  margin-top: 3rem;
+  padding-top: 2rem;
 }
-.subscribe-button {
-  padding: .45rem 1rem;
-  border: 1px solid $primary;
-  border-radius: $border-radius;
-  background: $primary;
-  color: #fff;
-}
-// Link styled as a filled button. Same look as .subscribe-button.
+// Link styled as a filled button (primary green).
 @mixin button-link {
   display: inline-block;
   border: 1px solid $primary;
@@ -319,14 +322,14 @@ body.page-about #title-block-header { @include visually-hidden; }
     color: #fff;
   }
 }
-// Navbar "Subscribe" button (the newsletter.qmd nav item; Quarto nav items
-// can't take a class, so match the link).
-.navbar .nav-link[href$="newsletter.html"] {
+// Navbar "Subscribe" button (links to the Substack subscribe page; Quarto nav
+// items can't take a class, so match the link).
+.navbar .nav-link[href*="substack.com/subscribe"] {
   @include button-link;
   margin-left: .5rem;
   padding: .35rem .95rem;
 }
-// Inline button in body text: [Subscribe](newsletter.qmd){.subscribe-link}
+// Inline button in body text: [Subscribe](<url>){.subscribe-link}
 // (About page). Small padding so it doesn't push the lines apart.
 .subscribe-link {
   @include button-link;
@@ -343,47 +346,26 @@ body.page-about #title-block-header { @include visually-hidden; }
   vertical-align: -.4em;
 }
 @include media-breakpoint-up(lg) {  // center it on the row of text links
-  .navbar .nav-item:has(> .nav-link[href$="newsletter.html"]) {
+  .navbar .nav-item:has(> .nav-link[href*="substack.com/subscribe"]) {
     display: flex;
     align-items: center;
   }
 }
 @include media-breakpoint-down(lg) {  // collapsed menu: sit under the links
-  .navbar .nav-link[href$="newsletter.html"] { margin: .5rem 0; }
+  .navbar .nav-link[href*="substack.com/subscribe"] { margin: .5rem 0; }
 }
-// Subscribe confirmation bar (_includes/subscribe-confirm.html): drops down
-// from the top when Buttondown redirects back with ?email_address=...
-.notice-bar {
-  position: fixed;
-  inset: 0 0 auto;
-  z-index: $zindex-fixed + 10;  // above the navbar
-  background: $accent;
-  color: #fff;
-  box-shadow: 0 2px 8px rgba($body-color, .2);
-  transform: translateY(-100%);
-  transition: transform .35s ease-out;
-  &.is-open { transform: none; }
-  @media (prefers-reduced-motion: reduce) { transition: none; }
-}
-.notice-bar-inner {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  max-width: $page-column-width + 2 * $page-gutter;
-  margin-inline: auto;
-  padding: .7rem $page-gutter;
-}
-.notice-bar-text { flex: 1; margin: 0; }
-.notice-bar-close {
-  flex: none;
-  padding: 0 .25rem;
-  border: 0;
-  background: none;
-  color: inherit;
-  font-size: 1.5rem;
-  line-height: 1;
-  opacity: .8;
-  &:hover, &:focus-visible { opacity: 1; }
+// Substack signup embed (_includes/subscribe.md). The iframe's contents are
+// styled by Substack; only its box is set here.
+.subscribe-embed {
+  display: block;
+  margin-inline: auto;  // centered in the column when narrower than it
+  width: 100%;
+  max-width: 480px;
+  height: 320px;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background: #fff;
+  @media (max-width: 480px) { height: 390px; }  // text wraps; it doesn't resize itself
 }
 .subscribe-fineprint { font-size: .8rem; color: $text-muted; margin: .4rem 0 0; }
 .form-control { background: white !important; }

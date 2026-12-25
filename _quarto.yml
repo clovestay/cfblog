@@ -36,8 +36,10 @@ website:
         text: News
       - href: about.qmd
         text: About
-      # Styled as a button in styles.scss (matched by its newsletter.html link).
-      - href: newsletter.qmd
+      # Styled as a button in styles.scss (matched by its substack.com link).
+      # Goes straight to the Substack subscribe page (keep in sync with
+      # newsletter: substack: below).
+      - href: "https://clovefromhaystack.substack.com/subscribe"
         text: Subscribe
   # Footer on every page: contact email left, icon credit center, blog RSS right.
   page-footer:
@@ -51,12 +53,12 @@ website:
         href: blog.xml
         aria-label: Blog RSS feed
 
-# Newsletter (Buttondown). The username is the one in your Buttondown URL
-# (buttondown.com/<username>); it drives the subscribe form on every page that
-# includes _includes/subscribe.md. The weekly draft is built by
-# scripts/newsletter.R (see config/newsletter.yml).
+# Newsletter: readers subscribe on Substack. The URL drives the signup embed
+# (_includes/subscribe.md), the About page link and the Past issues link.
+# The weekly draft is still built in Buttondown by scripts/newsletter.R
+# (see config/newsletter.yml) as copy for the issue.
 newsletter:
-  buttondown: "haystack"   # Buttondown username (buttondown.com/haystack)
+  substack: "https://clovefromhaystack.substack.com"
 
 format:
   html:
@@ -64,7 +66,6 @@ format:
     page-layout: custom
     # Google Fonts <link> tags go in this file (loaded on every page).
     include-in-header: _includes/google-fonts.html
-    include-after-body: _includes/subscribe-confirm.html
     theme:
       - cosmo
       - styles.scss
