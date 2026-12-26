@@ -5793,3 +5793,184 @@
   note: ~
   featured: ~
   takeaway: ~
+
+# --- ingested 2026-12-26: 4 item(s) ---
+- id: "doi:10.1002/ajmg.a.70401"
+  doi: "10.1002/ajmg.a.70401"
+  pmid: "43242570"
+  title: "Prenatal Chromosomal Microarray Analysis in the NIPT Era: Phenotype Dictates
+    Diagnostic Yield as Pathogenic CNVs Predominate."
+  authors: "Tang X, Zhang X, Feng Z, Yi F"
+  source: "Am J Med Genet A"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/ajmg.a.70401"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-26"
+  abstract: "The widespread adoption of non-invasive prenatal testing (NIPT) has fundamentally
+    altered the referral landscape for invasive diagnosis. However, the differential
+    utility of chromosomal microarray analysis (CMA) across various ultrasound phenotypes,
+    and whether this yield has evolved over time in the NIPT era, remains incompletely
+    characterized. We conducted a 9-year retrospective cohort study (2017-2025) of
+    7551 amniotic fluid samples referred for CMA at a regional center. After excluding
+    multiple pregnancies and cases without an ultrasound phenotype, 2437 cases were
+    stratified into four phenotypes: Structural Anomalies (SA), Isolated Soft Markers
+    (ISM), Multiple Soft Markers (MSM), and Other Ultrasound Abnormalities (OUA).
+    We analyzed temporal trends and absolute numbers of aneuploidies and pathogenic
+    copy number variants (CNVs), described referral patterns across China's three-child
+    policy eras with the caveat that these comparisons are confounded by the concurrent
+    COVID-19 pandemic, and performed organ-system subgroup analyses. CMA positivity
+    varied significantly across phenotypes: MSM exhibited the highest yield (24.35%),
+    followed by SA (10.18%), ISM (10.02%), and OUA (8.42%). Critically, the genetic
+    architecture within the SA group underwent a paradigm shift. While aneuploidy
+    detection remained stable, the absolute number of pathogenic CNVs rose more than
+    fourfold, and their proportion among positive findings surged from 30.0% in 2017-2018
+    to a peak of 80.0% in 2022. In the ISM group, pathogenic CNVs accounted for 35.1%
+    of positives, whereas MSM positives were overwhelmingly aneuploidies (89.3%).
+    Organ-system analysis revealed that pathogenic CNVs constituted the majority of
+    positive findings in several systems, including skeletal (77.8%) and genitourinary
+    (87.5%) anomalies, although absolute case numbers in these subgroups were small
+    and some recurrent CNVs may be incidental to the observed phenotype. Phenotype
+    dictates yield, and pathogenic CNVs now predominate in structural anomalies. In
+    the NIPT era, CMA's diagnostic focus has shifted from detecting whole-chromosome
+    errors to capturing submicroscopic deletions/duplications. For isolated soft markers
+    with a negative NIPT, CMA may be deferred pending serial ultrasound surveillance;
+    conversely, multiple soft markers remain a strong indication for CMA due to substantial
+    residual aneuploidy risk. Organ-system-specific counseling is recommended. This
+    well-annotated dataset provides a robust foundation for future multimodal AI-driven
+    prenatal risk stratification."
+  tags:
+    - prenatal
+    - infectious disease
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1002/1878-0261.70374"
+  doi: "10.1002/1878-0261.70374"
+  pmid: "43242441"
+  title: "Designing national policy for sustainable real-world liquid biopsy implementation
+    in Serbia."
+  authors: "Cavic M, Spasic J, Nikolic N, Damjanovic A, Sekerus V, Coric V, et al."
+  source: "Mol Oncol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/1878-0261.70374"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-26"
+  abstract: "Liquid biopsy (LB) was introduced into routine clinical practice in Serbia
+    in 2016, but widening its implementation has proven challenging. In 2025, a national
+    effort spearheaded by the ESMO-affiliated Association of Medical Oncologists of
+    Serbia (UMOS) and the EACR-affiliated Serbian Association for Cancer Research
+    (SDIR) was initiated to design a sustainable strategy for clinically significant
+    LB implementation. The Working Group dedicated to LB implementation encompassed
+    physicians and researchers from 15 institutions in Serbia. A joint agenda was
+    established as a result of continuous advancement of cancer research and clinical
+    oncology, and to address the technological solutions that have not yet been incorporated
+    into the corpus of recommendations or national clinical practice. The aim was
+    to develop a clear national strategy for the clinical implementation of LB in
+    oncology. A consensus decision was reached during expert discussions followed
+    by a two-stage Delphi voting method, based on the recommendations of the Oxford
+    Centre for Evidence-Based Medicine (OCEBM). This initiative served to map the
+    current status and enable planning future steps toward strategic development of
+    this area in accordance with national guidelines."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1155/genr/8011354"
+  doi: "10.1155/genr/8011354"
+  pmid: "43242342"
+  title: "Integrating Karyotyping and CMA Data to Predict Chromosomal Abnormalities:
+    A Nomogram Tool for Genetic Counseling."
+  authors: "Yan Y, Wang D, Yuan J, Cheng W, Wu R, Li T"
+  source: "Genet Res (Camb)"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1155/genr/8011354"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-26"
+  abstract: "PURPOSE: This study aimed to assess the risk of chromosomal abnormalities
+    (CA) across various indicators and to develop a predictive model to enhance genetic
+    counseling. METHODOLOGY: This retrospective study recruited 9199 pregnant women
+    undergoing invasive prenatal diagnosis, all of whom received G-banding karyotyping,
+    while 4296 cases were further examined by CMA. Chromosomal abnormality was defined
+    as any positive finding from either assay to reduce outcome misclassification.
+    The 4296 cases were divided into training and validation sets at a 7:3 ratio.
+    LASSO regression with 10-fold cross-validation was used for preliminary variable
+    screening, and backward multivariate logistic regression combined with AIC was
+    adopted to construct the prediction model. Model performance was evaluated using
+    the ROC curve, calibration curve, Brier score, and DCA. Statistical analysis was
+    performed via R 4.4.3 and SPSS 25.0, with a 0.05 significance level. RESULTS:
+    Among 9199 fetuses who underwent karyotyping, 474 (5.15%) were identified with
+    CA, including 218 cases (46.0%) of chromosomal aneuploidy, 184 cases (38.8%) of
+    structural CA, and 62 cases (13.1%) of mosaicism. Trisomy 21 was the most frequent
+    abnormality, accounting for 24.9% (118/474) of all CA cases. In the subgroup of
+    4296 fetuses who underwent both karyotyping and chromosomal microarray analysis
+    (CMA), the overall agreement between the two methods was 86.5%, with a kappa value
+    of 0.295. CMA missed 1.9% (70/3786) of abnormalities detected by karyotyping,
+    whereas karyotyping missed 8.9% (363/4079) of abnormalities detected by CMA. LASSO
+    regression initially screened 11 candidate variables, and subsequent backward
+    stepwise logistic regression identified non-invasive prenatal testing (NIPT),
+    ultrasound abnormalities, history of abnormal childbearing, carrier status of
+    CA, consanguineous marriage, and co-twin as significant predictors of CA. The
+    predictive model achieved an area under the receiver operating characteristic
+    curve (AUROC) of 0.6958 (95% CI: 0.6579-0.7338) in the training set and 0.6338
+    (95% CI: 0.5765-0.6912) in the validation set. Decision curve analysis demonstrated
+    a positive clinical net benefit within threshold probabilities of 0-0.33 in the
+    training set and 0-0.25 in the validation set, with 0.25 identified as the optimal
+    cutoff value for clinical application, selected as the upper bound of the overlapping
+    positive net benefit range to ensure consistent utility across both cohorts. CONCLUSION:
+    We developed a clinical prediction model for CA using prenatal diagnostic data
+    to aid genetic counseling."
+  tags:
+    - prenatal
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.actatropica.2026.108461"
+  doi: "10.1016/j.actatropica.2026.108461"
+  pmid: "43241780"
+  title: "Performance of serum cell-free DNA (cfDNA) qPCR compared with conventional
+    coproparasitological methods for the diagnosis and post-treatment monitoring of
+    Strongyloides stercoralis infection."
+  authors: "Ashiri A, Rafiei A, Teimoori A, Noordin R, Beiromvand M"
+  source: "Acta Trop"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.actatropica.2026.108461"
+  published_date: "2026-12-25"
+  ingested_date: "2026-12-26"
+  abstract: "Strongyloidiasis diagnosis is challenged by intermittent larval shedding,
+    insensitive stool-based methods, and imperfect serological specificity. Serum
+    cell-free DNA has been proposed as a complementary biomarker of active infection;
+    however, its diagnostic accuracy remains uncertain. Serum cfDNA was assessed by
+    18S rRNA-targeted qPCR in 86 eosinophilic, S. stercoralis-seropositive patients
+    pre-treatment and 37 post-treatment patients in southwestern Iran. Diagnostic
+    accuracy was assessed against a stool-based reference (direct smear examination
+    and/or agar plate culture), and complementary detection was evaluated by combining
+    methods. Post-treatment monitoring used a reference defined by stool positivity
+    or no significant decline in ELISA reactivity. Pre-treatment qPCR was positive
+    in 60.5% (52/86) of samples. Against the stool-based reference, sensitivity was
+    64.4% (38/59; 95% CI 51.7 - 75.4), specificity 48.1% (13/27; 95% CI 30.7 - 66.0),
+    and AUC 0.563 (95% CI 0.431 - 0.695). Agreement was poor (κ=0.117). Among qPCR-positive
+    individuals, stool-negative patients had lower Ct values than stool-positive patients
+    (median 30.27 vs 32.79; p=0.009). Stool-based methods alone detected 68.6% (59/86);
+    adding serum cfDNA qPCR increased detection to 84.9% (73/86), identifying 14 additional
+    cases (16.3%) missed by both DSE and APC. For post-treatment monitoring, against
+    an independent reference (7 failures), qPCR detected 28.6% (2/7) and combined
+    stool+qPCR 57.1% (4/7); using a circular composite reference (11 failures), detection
+    was 54.5% (6/11) and 72.7% (8/11), respectively. Serum cfDNA qPCR showed moderate
+    sensitivity but limited specificity. Its potential complementary diagnostic value
+    remains to be established. Further prospective studies using independent reference
+    standards and standardized analytical validation are needed to clarify its diagnostic
+    utility and potential role in post-treatment monitoring."
+  tags:
+    - infectious disease
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
