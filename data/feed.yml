@@ -5974,3 +5974,86 @@
   note: ~
   featured: ~
   takeaway: ~
+
+# --- ingested 2026-12-27: 2 item(s) ---
+- id: "doi:10.1016/j.semcancer.2026.102652"
+  doi: "10.1016/j.semcancer.2026.102652"
+  pmid: "43243137"
+  title: "Liquid biopsy to monitor tumor evolution under therapy: biological insights,
+    technical challenges and clinical translation."
+  authors: "Garcia L, Cayrefourcq L, Thomas F, Pantel K, Alix-Panabières C"
+  source: "Semin Cancer Biol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.semcancer.2026.102652"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-27"
+  abstract: "Cancer progression under treatment is a dynamic process shaped by clonal
+    selection, competitive fitness and phenotypic plasticity. However, conventional
+    tissue biopsy provides only a partial and static representation of these dynamics,
+    owing to spatial heterogeneity, sampling bias and the impracticality of repeated
+    invasive procedures. In this Review, we examine liquid biopsy as a systemic and
+    longitudinal approach to monitoring tumor evolution during therapy. We describe
+    how the principal circulating analytes, namely circulating tumor DNA (ctDNA),
+    circulating tumor cells (CTCs), extracellular vesicles (EVs) and circulating RNAs,
+    capture distinct yet complementary aspects of tumor biology, ranging from clonal
+    architecture and resistance mutations to viable cellular states, intercellular
+    communication and adaptive stress responses. We highlight the ability of ctDNA
+    to resolve variant allele fraction trajectories, molecular response and minimal
+    residual disease (MRD), and discuss how CTCs and EVs extend this framework by
+    reporting phenotypic evolution and microenvironmental interactions. We also address
+    key challenges that currently limit interpretation, including incomplete sensitivity,
+    non-shedding tumors, analyte discordance and interference from clonal hematopoiesis.
+    Finally, we consider emerging opportunities to integrate multi-analyte liquid
+    biopsy with imaging, clinical variables and computational modeling in order to
+    transition from static monitoring toward prediction of tumor evolutionary trajectories.
+    Liquid biopsy therefore represents not simply a surrogate for tissue analysis,
+    but an evolving framework for real-time, evolution-aware cancer management."
+  tags:
+    - cancer/MRD
+    - cfRNA
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.17.772930"
+  doi: "10.64898/2026.12.17.772930"
+  pmid: ~
+  title: "Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1
+    amplification-related CRISPR dependencies in breast cancer"
+  authors: "Priedigkeit N, Lebron-Torres A, Santos K, Weipert CM, Koob J, Morganti
+    S, et al."
+  source: "bioRxiv"
+  source_type: "preprint"
+  via: "biorxiv:cancer biology"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.17.772930v1"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-27"
+  abstract: "Breast cancer is typically viewed as a disease driven by point mutations
+    and copy-number alterations, with gene fusions considered rare. To more comprehensively
+    investigate fusions in metastatic breast cancer (MBC), we integrated whole-transcriptome
+    RNA sequencing of 466 frozen metastatic biopsies, fusion-sensitive circulating
+    tumor DNA profiling of 973 samples from 454 patients with hormone receptor-positive/HER2-negative
+    MBC, and genome-scale CRISPR screens to infer functional relevance. High-confidence,
+    cancer-specific fusion RNAs were common, detected in 89% of patients (65% with
+    an in-frame coding fusion). Most fusion pairs were private but converged on recurrent
+    partner genes and functional architectures, including loss-of-function rearrangements
+    involving tumor suppressors, truncal fusions shared across metastatic sites that
+    may represent unusually stable therapeutic targets, and potentially targetable
+    fusions. ESR1 rearrangements, most predicted to truncate the ligand-binding domain,
+    were the most recurrent plasma-detected rearrangement (9.9% cumulatively)--likely
+    missed because of historically insensitive assays and their late emergence. Partners
+    of outlier-expressed, n-of-1 fusions were enriched for gene-level CRISPR dependencies
+    in breast cancer cell lines (1.8-fold over expression- and copy-number-matched
+    genes), but these dependencies concentrated at amplified loci, whereas guides
+    that cut kinase fusions of genes rearranged in patients were dependencies in other
+    lineages. These findings indicate that fusion RNAs and related rearrangements
+    are common, biologically structured features of breast cancer--supporting systematic
+    fusion-aware profiling and further mechanistic studies to uncover private therapeutic
+    targets and resistance mechanisms."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
