@@ -6057,3 +6057,50 @@
   note: ~
   featured: ~
   takeaway: ~
+
+# --- ingested 2026-12-28: 1 item(s) ---
+- id: "doi:10.1016/j.jlb.2026.100694"
+  doi: "10.1016/j.jlb.2026.100694"
+  pmid: "43248992"
+  title: "Bulk concentration and single-vesicle surface profiling strategies to overcome
+    critical pitfalls in optimization of extracellular vesicle characterization in
+    pancreatic ductal adenocarcinoma liquid biopsy."
+  authors: "Menicacci B, Petroni G, Tonelli E, Parrini M, Bernini A, Bernardini G,
+    et al."
+  source: "J Liq Biopsy"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.jlb.2026.100694"
+  published_date: "2026-11-27"
+  ingested_date: "2026-12-28"
+  abstract: "BACKGROUND: Translating plasma extracellular vesicle (EV) profiling into
+    routine clinical liquid biopsy (LB) applications for pancreatic ductal adenocarcinoma
+    (PDAC) requires robust isolation workflows that are compatible with micro-input
+    volume biofluid samples while ensuring the removal of matrix-derived contaminants.
+    Conventional bulk characterization methods often fail to capture single-vesicle
+    heterogeneity or to overcome epitope masking caused by co-isolated matrix proteins.
+    METHODS: Five commercially available EV isolation platforms (Exofaster-500, Apex
+    MM, ExoQuick ULTRA, EXO-Prep, and SmartSEC Mini), based on distinct separation
+    principles, were benchmarked using plasma from a patient with advanced PDAC. In
+    accordance with MISEV2023 guidelines, EVs were characterized using an orthogonal
+    analytical approach, by combining Nanoparticle Tracking Analysis, for assessing
+    particle yield and size distribution, with high-resolution single-vesicle flow
+    cytometry, for CD81 surface profiling. RESULTS: Total particle recovery varied
+    substantially across isolation platforms, with polymer precipitation (ExoQuick
+    ULTRA) yielding the highest EV concentration (1.7 × 1011 particles/mL). Bin-size
+    analysis, focusing on the enrichment of small EVs (50-160 nm range), identified
+    SmartSEC Mini fraction 1 as the fraction with the highest recovery. Interestingly,
+    single-vesicle CD81 surface profiling revealed marked differences in labeling
+    efficiency across isolation methods and fractions, highlighting substantial variability
+    in the accessibility of EV surface epitopes. CONCLUSIONS: This study demonstrates
+    that micro-volume SEC successfully combines low sample input requirements with
+    improved EV purity and quality, by potentially reducing protein corona-associated
+    epitope masking. Furthermore, our findings highlight the importance of orthogonal,
+    single-vesicle characterization to overcome bulk analytical artifacts, and guide
+    the selection of EV isolation workflows for precision liquid biopsy applications."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
