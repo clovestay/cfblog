@@ -5402,7 +5402,7 @@
   tags:
     - cancer/MRD
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5446,7 +5446,7 @@
   tags:
     - transplant
     - infectious disease
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5479,7 +5479,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5518,7 +5518,7 @@
     tuberculosis."
   tags:
     - infectious disease
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5572,7 +5572,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5614,7 +5614,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5653,7 +5653,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5690,7 +5690,7 @@
   tags:
     - cancer/MRD
     - methods/technology
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -5732,10 +5732,10 @@
   tags:
     - infectious disease
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
-  featured: ~
-  takeaway: ~
+  featured: "2026-12-30"
+  takeaway: "Interesting differences in the structure of pathogen-derived mcfDNA, limitations on temporal dynamics, and persistent difficulty in picking out the right pathogen from the lineup."
 
 # --- ingested 2026-12-25: 1 item(s) ---
 - id: "doi:10.3760/cma.j.cn112139-20261128-00469"
@@ -5789,7 +5789,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5842,7 +5842,7 @@
   tags:
     - prenatal
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5876,7 +5876,7 @@
     this area in accordance with national guidelines."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5927,7 +5927,7 @@
     to aid genetic counseling."
   tags:
     - prenatal
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -5970,7 +5970,7 @@
     utility and potential role in post-treatment monitoring."
   tags:
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6012,7 +6012,7 @@
   tags:
     - cancer/MRD
     - cfRNA
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6053,7 +6053,7 @@
     targets and resistance mechanisms."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -6100,7 +6100,7 @@
     the selection of EV isolation workflows for precision liquid biopsy applications."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6145,7 +6145,7 @@
     remains to be clarified."
   tags:
     - infectious disease
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -6186,7 +6186,7 @@
     application."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -6205,7 +6205,7 @@
   abstract: ~
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6242,7 +6242,7 @@
     CNV analysis."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6278,7 +6278,7 @@
     screening system works in the real world."
   tags:
     - prenatal
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6322,7 +6322,7 @@
     reflect metabolic viability."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6357,7 +6357,7 @@
     assay and states a detection limit for each sample."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6400,7 +6400,7 @@
     requiring confirmation in larger studies."
   tags:
     - infectious disease
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6457,7 +6457,7 @@
     cohort studies and randomized controlled trials."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6496,10 +6496,10 @@
     factors, molecular subtype, imaging, and - above all - real-time biomarker trajectories."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
-  featured: ~
-  takeaway: ~
+  featured: "2026-12-30"
+  takeaway: "Not a typical article I'd include, but I'm a sucker for reviews that point out the shift towards active precision immunology and the importance of predicting biomarker trajectories."
 - id: "doi:10.1002/cam4.72620"
   doi: "10.1002/cam4.72620"
   pmid: "43254979"
@@ -6538,7 +6538,7 @@
     ClinicalTrials.gov identifier: NCT03975491."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -6580,7 +6580,7 @@
     candidates for targeted follow-up of shorter cfDNA fragment enrichment."
   tags:
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -6622,10 +6622,10 @@
     in risk stratification and early detection of therapy-related myeloid neoplasms."
   tags:
     - cancer/MRD
-  status: pending
+  status: approved
   note: ~
   featured: ~
-  takeaway: ~
+  takeaway: "A useful biomarker (like cfDNA in this analysis of myelomas) should track benefit and worsening associated with therapy--not just helping to guide active therapeutic strategies, but to also identify poor treatment strategies and their complications writ large."
 - id: "doi:10.1016/j.healun.2026.12.014"
   doi: "10.1016/j.healun.2026.12.014"
   pmid: "43254121"
@@ -6668,10 +6668,10 @@
   tags:
     - transplant
     - infectious disease
-  status: pending
+  status: approved
   note: ~
-  featured: ~
-  takeaway: ~
+  featured: "2026-12-30"
+  takeaway: "I love a good latent class trajectory. Here it might boil down to a simpler association however, and a cool one in terms of distance of association: dd-cfDNA and spirometric changes associated with graft failure being linked!"
 - id: "doi:10.1016/j.clgc.2026.102728"
   doi: "10.1016/j.clgc.2026.102728"
   pmid: "43253672"
@@ -6708,7 +6708,7 @@
     for progression for patients with localized UTUC and may inform adjuvant strategies."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
@@ -6770,7 +6770,7 @@
   tags:
     - cancer/MRD
     - fragmentomics/methylation
-  status: pending
+  status: approved
   note: ~
   featured: ~
   takeaway: ~
@@ -6799,7 +6799,7 @@
     tissue testing for patient stratification in CCNE1-targeted trials."
   tags:
     - cancer/MRD
-  status: pending
+  status: rejected
   note: ~
   featured: ~
   takeaway: ~
