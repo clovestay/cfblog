@@ -12,7 +12,7 @@ project:
     - llms.txt
 
 website:
-  title: "Haystack"                                  # TODO: site name
+  title: "the haystack"
   description: "News and notes on cell-free DNA and RNA diagnostics."
   site-url: "https://haystack.blog"
   # Link previews (LinkedIn, Bluesky, Slack, iMessage...) and search snippets.
