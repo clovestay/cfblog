@@ -5360,3 +5360,1446 @@
   note: ~
   featured: ~
   takeaway: ~
+
+# --- ingested 2026-12-24: 9 item(s) ---
+- id: "doi:10.3390/curroncol33120745"
+  doi: "10.3390/curroncol33120745"
+  pmid: "43238017"
+  title: "Serial ctDNA Profiling in Metastatic Breast Cancer: A Hypothesis-Generating
+    Study of Prognostic Associations and Longitudinal Changes."
+  authors: "Yi H, Kim TY, Song MG, Kim HP, Kim TY, Kim J, et al."
+  source: "Curr Oncol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.3390/curroncol33120745"
+  published_date: "2026-11-30"
+  ingested_date: "2026-12-24"
+  abstract: "Circulating tumor DNA (ctDNA) is a promising minimally invasive biomarker
+    for genomic profiling and disease monitoring. This exploratory, hypothesis-generating
+    study evaluated the associations of baseline and serial circulating DNA measures
+    with clinical outcomes in patients with metastatic breast cancer (mBC). We prospectively
+    collected 65 serial plasma samples from 17 patients with mBC. Total cell-free
+    DNA (cfDNA) concentration was quantified, and ctDNA burden was estimated using
+    the sum of variant allele frequencies (VAFs) across detected alterations. Patients
+    were dichotomized according to the median value of each circulating DNA measure.
+    The association between the baseline sum of VAFs and overall survival was designated
+    as the primary exploratory analysis; all other analyses were considered hypothesis-generating.
+    Higher cfDNA concentration was associated with shorter overall survival (OS; hazard
+    ratio [HR] 4.42, 95% confidence interval [CI] 1.15-24.1; p = 0.026) and time to
+    progression (TTP; HR 3.73, 95% CI 0.97-16.9; p = 0.049). A higher sum of VAFs
+    was also associated with shorter OS (HR 9.71, 95% CI 2.13-92.4; p = 0.002) and
+    TTP (HR 4.53, 95% CI 1.20-20.1; p = 0.021). Detection of pathogenic PIK3CA variants
+    in baseline ctDNA was associated with shorter OS (HR 3.80, 95% CI 1.06-16.1; p
+    = 0.034) and TTP (HR 7.25, 95% CI 1.77-40.8; p = 0.003), as was detection of pathogenic
+    TP53 variants (OS, HR 8.86, 95% CI 1.90-52.7, p = 0.002; and TTP, HR 6.98, 95%
+    CI 1.33-42.9, p = 0.011). Confidence intervals were wide, with most lower bounds
+    close to 1, reflecting the small number of events; therefore, the magnitude of
+    these associations is highly uncertain. Serial changes in the sum of VAFs generally
+    paralleled treatment response and increased before clinical progression in the
+    small number of evaluable patients. These preliminary, hypothesis-generating findings
+    support further prospective evaluation of serial ctDNA profiling as a prognostic
+    and disease-monitoring tool."
+  tags:
+    - cancer/MRD
+    - infectious disease
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1097/tp.0000000000005992"
+  doi: "10.1097/tp.0000000000005992"
+  pmid: "43235524"
+  title: "Donor-derived Cell-free DNA as a Biomarker of Graft Injury in Solid Organ
+    Transplantation."
+  authors: "Preka E, Aubert O"
+  source: "Transplantation"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1097/tp.0000000000005992"
+  published_date: "2026-12-24"
+  ingested_date: "2026-12-24"
+  abstract: "Donor-derived cell-free DNA (dd-cfDNA) is a noninvasive biomarker of
+    active allograft injury across solid organ transplantation. Reflecting donor cell
+    death and turnover, with a short circulating half-life, dd-cfDNA provides a dynamic
+    signal that complements functional and immunologic monitoring and may precede
+    deterioration. Although immune-mediated rejection is a frequent cause of elevation,
+    nonalloimmune processes, including ischemia/reperfusion injury, infection, and
+    drug-associated graft injury, can produce overlapping signals. dd-cfDNA is therefore
+    a marker of injury, not a replacement for histopathology. This narrative review
+    summarizes evidence across kidney, heart, lung, liver, pancreas, and pediatric
+    transplantation. In kidney transplantation, dd-cfDNA is a pragmatic triage tool
+    that improves biopsy selection, refines prebiopsy risk stratification, and contextualizes
+    equivocal findings, with strongest performance in antibody-mediated and mixed
+    rejection. In heart transplantation, prospective multicenter and registry studies
+    associate dd-cfDNA with rejection and adverse outcomes, including when histology
+    is negative. Lung data are largely observational but support longitudinal risk
+    stratification for chronic lung allograft dysfunction and mortality. Evidence
+    in liver and pancreas transplantation remains limited and heterogeneous but suggests
+    a role in tracking early graft injury beyond standard biochemical monitoring.
+    Emerging data also position dd-cfDNA as a marker of treatment response, including
+    in a phase 2 randomized trial in antibody-mediated rejection where it was a secondary
+    pharmacodynamic endpoint. However, evidence remains predominantly observational.
+    Clinical validity is best supported in kidney and heart transplantation, whereas
+    evidence that dd-cfDNA-guided management improves patient or graft outcomes remains
+    limited. Progress depends on standardized reporting, multimodal integration, and
+    prospective trials demonstrating clinical utility and cost-effectiveness."
+  tags:
+    - transplant
+    - infectious disease
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1038/s42003-026-10935-0"
+  doi: "10.1038/s42003-026-10935-0"
+  pmid: "43234957"
+  title: "Cross-platform Bayesian deconvolution of MeDIP-seq reveals tissue-specific
+    and cancer-associated methylation signatures."
+  authors: "Shen N, Zhang Z, Baca S, Korthauer K"
+  source: "Commun Biol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1038/s42003-026-10935-0"
+  published_date: "2026-09-18"
+  ingested_date: "2026-12-24"
+  abstract: "DNA methylation profiling of cell-free DNA is increasingly used for tissue-of-origin
+    analysis and cancer detection, but quantitative interpretation of enrichment-based
+    sequencing data remains a major challenge. MeDIP-seq provides scalable, cost-effective
+    profiling of low-input samples like cell-free DNA, but lacks the absolute methylation
+    quantification required for cell type deconvolution. Here we show that a Bayesian
+    hierarchical model integrating MeDIP-seq with reference methylation atlases derived
+    from direct methylation profiling enables accurate cross-platform cell type deconvolution.
+    We validate the decemedip model through simulations and matched cross-platform
+    datasets and demonstrate its ability to identify tissue-specific and cancer-associated
+    methylation signatures in patient-derived xenografts and cell-free DNA. Our findings
+    establish a quantitative framework for interpreting enrichment-based methylation
+    sequencing data, with potential translational impact in noninvasive cell-free
+    DNA-based diagnostics. decemedip is available at https://bioconductor.org/packages/decemedip/
+    ."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.ijtb.2026.03.005"
+  doi: "10.1016/j.ijtb.2026.03.005"
+  pmid: "43234533"
+  title: "Plasma cell-free DNA for the detection of tuberculosis: An accuracy study."
+  authors: "Kalla Y, Hippargi S"
+  source: "Indian J Tuberc"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.ijtb.2026.03.005"
+  published_date: "2026-03-13"
+  ingested_date: "2026-12-24"
+  abstract: "BACKGROUND: Tuberculosis (TB) continues to be a major global health challenge,
+    particularly in low- and middle-income countries. Conventional diagnostic techniques
+    such as acid-fast bacilli (AFB) smear test by Ziehl-Neelsen staining have limitations
+    in sensitivity and culture has long turnaround times, while Cartridge based nucleic
+    acid amplification test (CBNAAT/GeneXpert assay) has variable sensitivity, especially
+    in extrapulmonary TB (EPTB). OBJECTIVES: To determine the accuracy of detecting
+    Mycobacterium tuberculosis using cell-free DNA in plasma samples and to compare
+    with Ziehl Neelsen-stained acid-fast bacilli (ZN-stained AFB) smear test, taking
+    GeneXpert assay (CBNAAT) as reference standard in clinically suspected tuberculosis
+    cases. METHODS: In a prospective cross-sectional diagnostic accuracy study of
+    94 clinically suspected tuberculosis patients, plasma cfDNA was extracted and
+    analyzed via quantitative PCR targeting IS6110 gene. Performance outcomes were
+    benchmarked against both the Ziehl Neelsen-stained AFB smear test and the GeneXpert
+    assay (CBNAAT), with assessment of sensitivity, specificity, predictive values,
+    and diagnostic accuracy. RESULTS: Sensitivity and specificity of the plasma MTB-cfDNA
+    test were observed to be 93.3% and 95.3%, respectively. The test yielded a PPV
+    of 90.3% and an NPV of 96.8%, with an overall diagnostic accuracy of 94.68%. Comparatively,
+    the ZN-stained AFB smear test showed a lower sensitivity of 53.3% while maintaining
+    a specificity of 95.3%. Plasma cfDNA test showed superior performance in detecting
+    both PTB and EPTB cases. CONCLUSION: Plasma cfDNA is a rapid, minimally invasive,
+    and highly accurate tool for tuberculosis diagnosis, especially useful in extrapulmonary
+    tuberculosis."
+  tags:
+    - infectious disease
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.18.775278"
+  doi: "10.64898/2026.12.18.775278"
+  pmid: ~
+  title: "Convergent genomic evolution from early to lethal HR+/HER2- metastatic breast
+    cancer"
+  authors: "Priedigkeit N, Hughes ME, Weipert C, Santos K, Lebron-Torres A, Morganti
+    S, et al."
+  source: "bioRxiv"
+  source_type: "preprint"
+  via: "biorxiv:genomics"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.18.775278v1"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-24"
+  abstract: "BACKGROUND: Hormone receptor-positive/HER2-negative (HR+/HER2-) metastatic
+    breast cancer (MBC) remains largely incurable, with a clinically recognized terminal
+    phase characterized by accelerated progression and therapeutic resistance. However,
+    genomic studies have predominantly focused on early MBC, leaving the biology of
+    lethal disease undercharacterized. PATIENTS AND METHODS: From the prospective
+    Dana-Farber EMBRACE cohort, we identified 57 patients with HR+/HER2- MBC who had
+    paired plasma samples collected within 180 days of metastatic diagnosis and within
+    180 days of death. Samples were profiled using a >700-gene circulating tumor DNA
+    (ctDNA) assay incorporating methylation-derived tumor fraction (TF). Paired molecular
+    comparisons were performed in the 24 patients with TF >1% at both timepoints.
+    RESULTS: After a median of five metastatic treatment regimens, including a CDK4/6
+    inhibitor in 93% of patients, median TF increased from 0.8% to 29.2% in the setting
+    of progressive therapeutic resistance. Driver alterations converged on cell-cycle
+    (q = 0.039) and endocrine/growth-factor pathways (q = 0.16). Among patients whose
+    early samples permitted reliable copy number assessment, arm-level karyotypes
+    were largely retained through death, although focal driver amplifications emerged
+    in individual patients. Hypermutation was observed in 27% of lethal samples and
+    was predominantly APOBEC-mediated. Emergent variants were predominantly subclonal,
+    and nearly half of patients harbored multiple driver mutations in the same gene,
+    consistent with the emergence of independent clones, most frequently involving
+    ESR1. The emergence of a new dominant clone was uncommon: 91% of clonal driver
+    mutations detected at death were already present in the early sample when TF was
+    sufficient for assessment. Clonal sweeps occurred in 5 of 20 assessable pairs,
+    all of which were hypermutated or microsatellite instability (MSI)-high. Structural
+    variants involving ESR1, PTEN, RB1, and BRCA1/2 were detected almost exclusively
+    in lethal samples, and half of patients acquired a new, almost always subclonal,
+    actionable target. CONCLUSIONS: Lethal HR+/HER2- MBC converges on shared resistance
+    pathways through polyclonal accumulation of predominantly subclonal driver alterations
+    rather than the emergence of a new dominant clone. Clonal sweeps were seen only
+    in hypermutated or MSI-high tumors. This expanding heterogeneous, subclonal landscape
+    suggests that late-line therapies directed at individual targets are unlikely
+    to achieve durable disease control. Collectively, these findings highlight a need
+    to eliminate disease before this increasingly intractable heterogeneity emerges
+    or to develop therapeutic strategies that remain effective despite it."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.18.26370911"
+  doi: "10.64898/2026.12.18.26370911"
+  pmid: ~
+  title: "Integrated genomic and epigenomic profiling of cerebrospinal fluid enables
+    comprehensive liquid biopsy for central nervous system tumors"
+  authors: "Deshpande A, Fang CS, Hadi K, Oviedo A, Rafailov J, Freitag E, et al."
+  source: "medRxiv"
+  source_type: "preprint"
+  via: "medrxiv:oncology"
+  url: "https://www.medrxiv.org/content/10.64898/2026.12.18.26370911v1"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Molecular characterization of central nervous system (CNS) tumors increasingly
+    requires integrated assessment of mutations, copy-number alterations, structural
+    variants, gene fusions, and DNA methylation, yet serial tissue sampling is often
+    infeasible. Here, we developed NYU COMPASS, a cerebrospinal fluid (CSF) liquid-biopsy
+    workflow that couples TET-assisted pyridine borane (TAPS+) whole-genome sequencing
+    with integrated genomic and epigenomic analysis. The cohort comprised 134 CSF
+    specimens from 113 patients with primary or metastatic CNS tumors. Pre-analytic
+    factors strongly influenced assay informativeness: surgically collected CSF was
+    more frequently blood-contaminated and had lower tumor fractions than lumbar puncture
+    or ventricular-shunt specimens. In paired CSF and tissue specimens with tumor
+    fraction [&ge;] 10%, CSF profiling reproduced tissue methylation-family assignments
+    in 78.1% of primary tumors and MGMT promoter methylation status in 93.8%. NYU
+    COMPASS detected diagnostically relevant single-nucleotide variants and indels,
+    copy-number alterations, and gene fusions with recalls of 64.5%, 85.7%, and 69.2%,
+    respectively. Whole-genome analysis additionally resolved complex amplification
+    architectures and structural rearrangements from cfDNA, including chromothripsis,
+    EGFRvIII - associated extrachromosomal DNA, ERBB2 tyfonas, as well as broad and
+    local DNA methylation changes of regulatory elements. Longitudinal CSF profiling
+    detected persistent and evolving tumor-associated alterations and, in individual
+    cases, identified aggressive molecular subclones before their emergence in bulk
+    tissue. Together, these findings establish integrated CSF whole-genome genomic
+    and epigenomic profiling as a comprehensive liquid-biopsy framework for CNS tumor
+    diagnosis, molecular stratification, and longitudinal disease monitoring."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.18.26370666"
+  doi: "10.64898/2026.12.18.26370666"
+  pmid: ~
+  title: "Multimodal modC enabled plasma ctDNA detection of residual disease in early
+    stage triple negative breast cancer."
+  authors: "Zaikova E, Sarvar A, Kong E, Furman B, Cerda V, Cho M, et al."
+  source: "medRxiv"
+  source_type: "preprint"
+  via: "medrxiv:oncology"
+  url: "https://www.medrxiv.org/content/10.64898/2026.12.18.26370666v1"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Accurate detection of minimal residual disease (MRD) in triple-negative
+    breast cancer (TNBC) remains a critical clinical challenge due to low circulating
+    tumour DNA (ctDNA) abundance in post-treatment plasma. Here, we integrate genomic
+    and whole-genome 5-methylcytosine (5mC) and 5-hydroxymethylcytosine (5hmC) profiling
+    across tumours and 247 longitudinal plasma samples from 106 early-stage TNBC participants
+    receiving adjuvant or neoadjuvant therapy, developing MOD-SQUARES, a cohort-referenced,
+    tumour-agnostic cell-free DNA deconvolution framework. Both 5mC and 5hmC demonstrated
+    higher sensitivity than tumour-informed genomic methods, however, 5hmC signal
+    showed smaller shifts and non-significant survival separation, while 5mC strongly
+    predicted recurrence-free survival (p < 0.0001), detecting ctDNA down to a 0.006
+    estimated tumour fractions and extending mean matched-sample lead time up to threefold.
+    Integrating high-specificity private mutations, copy-number allelic imbalance,
+    and 5mC deconvolution outperformed single-modality approaches (F1 = 0.75; 0.73
+    sensitivity; 0.78 specificity) by capturing complementary subsets of participants
+    and yielded a 9.4-month mean relapse lead time and strong recurrence-free survival
+    association (p < 0.0001). Post-treatment ctDNA positivity was prognostic of recurrence
+    regardless of pathologic complete response, and was restricted to immune-cold
+    tumours. We conclude that while single-sample 5mC profiling outperformed individual
+    comparators, optimal MRD detection to guide adjuvant intervention requires integrating
+    multiple genome-wide modalities"
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.21.26370687"
+  doi: "10.64898/2026.12.21.26370687"
+  pmid: ~
+  title: "An ultra-low input, ultra-high sensitivity tumor-informed WGS-based minimal
+    residual disease assay for solid tumors"
+  authors: "Lou M, Ho E, Saelee SL, Garcia-Montoya G, Kaur H, Ngo S, et al."
+  source: "medRxiv"
+  source_type: "preprint"
+  via: "medrxiv:oncology"
+  url: "https://www.medrxiv.org/content/10.64898/2026.12.21.26370687v1"
+  published_date: "2026-12-23"
+  ingested_date: "2026-12-24"
+  abstract: "Detecting minute quantities of residual cancer, particularly sparse circulating
+    tumor DNA (ctDNA) fragments for minimal residual disease (MRD) presents a significant
+    challenge. A tumor-informed somatic single nucleotide variant tracking MRD assay,
+    leveraging the extensive genomic information provided by whole genome sequencing
+    (WGS), allows for the high-resolution detection of such residual cancer following
+    definitive treatment. Here we demonstrate the capability to accurately identify
+    MRD using only 2 ng of cell-free DNA (cfDNA) down to a tumor fraction of 10-5
+    - equivalent to detecting a single ctDNA fragment within a background of 100,000
+    normal DNA fragments in plasma. In 55 neat cancer plasma samples, the assay achieved
+    an overall sensitivity of 93% (51/55, 95% CI: 82.4-98.0%) at ~95% specificity.
+    Using an in vitro plasma-in-plasma dilution series, the assay maintained sensitivities
+    of 70% (CRC) and 54% (lung) at a tumor fraction of 0.001%, at specificities of
+    95% and 97%, respectively. This sensitivity has been validated by 40x WGS analysis
+    of colorectal cancer and non-small cell lung cancer patients, utilizing what is,
+    to our knowledge, the largest in vitro, plasma-in-plasma dilution data set created
+    to mimic real-world cancer sample complexity. Our results highlight the potential
+    of this methodology as a noninvasive liquid biopsy technique for cancer detection
+    and monitoring."
+  tags:
+    - cancer/MRD
+    - methods/technology
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.17.26370733"
+  doi: "10.64898/2026.12.17.26370733"
+  pmid: ~
+  title: "Fragmentomics of plasma microbial cell-free DNA supports pathogen detection
+    during antibiotic therapy and postoperative monitoring in infective endocarditis"
+  authors: "Freiburger S, Enslinger N, Madzgalla S, Spott R, Krause M, Freitag Z,
+    et al."
+  source: "medRxiv"
+  source_type: "preprint"
+  via: "medrxiv:infectious diseases"
+  url: "https://www.medrxiv.org/content/10.64898/2026.12.17.26370733v1"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-24"
+  abstract: "Infective endocarditis is a life-threatening infection frequently requiring
+    surgical intervention. Accurate pathogen identification and effective source control
+    are essential for clinical management. However, antibiotic pretreatment substantially
+    reduces the diagnostic yield of conventional cultures, while postoperative inflammatory
+    responses complicate the assessment of surgical source control. Here, we extended
+    our previously published open-source workflow for nanopore-based sequencing of
+    plasma microbial cell-free DNA (mcfDNA) by integrating taxonomic read assignment
+    with fragmentomic analysis to improve discrimination between pathogen-derived
+    and microbial background DNA. In ten patients undergoing valve surgery, plasma
+    sequencing detected the causative pathogen in eight patients, including seven
+    with negative concurrent blood cultures. All eight detections were concordant
+    with microbiological findings from intraoperative specimens. Pathogen-derived
+    mcfDNA was shorter than both host-derived cfDNA and DNA of the skin commensal
+    Cutibacterium acnes. Terminal CC motifs were enriched in pathogen- and host-derived
+    cfDNA but not in C. acnes DNA. Within four to five days after surgery, pathogen-derived
+    mcfDNA became undetectable in six of seven patients with available follow-up samples.
+    Persistent detection in the remaining patient was associated with an additional
+    extracardiac infectious focus. These findings highlight the potential of fragmentomics-enhanced
+    plasma mcfDNA sequencing for pathogen detection during antibiotic therapy and
+    postoperative infection monitoring. Prospective validation is warranted to establish
+    its utility in assessing surgical source control and guiding individualised antibiotic
+    treatment duration."
+  tags:
+    - infectious disease
+    - fragmentomics/methylation
+  status: approved
+  note: ~
+  featured: "2026-12-30"
+  takeaway: "Interesting differences in the structure of pathogen-derived mcfDNA, limitations on temporal dynamics, and persistent difficulty in picking out the right pathogen from the lineup."
+
+# --- ingested 2026-12-25: 1 item(s) ---
+- id: "doi:10.3760/cma.j.cn112139-20261128-00469"
+  doi: "10.3760/cma.j.cn112139-20261128-00469"
+  pmid: "43241244"
+  title: "Strive to improve the diagnosis and treatment of pancreatic cancer in China
+    and make a Chinese contribution to the world"
+  authors: "Liu YB, Chen RF, Sun B, Zhang TP, Zhao YP"
+  source: "Zhonghua Wai Ke Za Zhi"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.3760/cma.j.cn112139-20261128-00469"
+  published_date: "2026-12-25"
+  ingested_date: "2026-12-25"
+  abstract: "Pancreatic cancer is characterized by an insidious onset, high invasiveness,
+    and an extremely poor prognosis, and remains a major challenge in global oncology.
+    In 2022, an estimated 511 000 new cases and 467 000 deaths occurred worldwide,
+    with a 5-year overall survival rate of only 9%-11%; in China, the corresponding
+    figures were 118 700 new cases and 106 300 deaths，with China having the highest
+    absolute number of cases worldwide. Over the past decades，pancreatic cancer care
+    in China has undergone three major shifts-from \"passive treatment\" to \"active
+    prevention and control\"，from \"surgery alone\" to multidisciplinary team collaboration，and
+    from \"learning from abroad\" to independent innovation-and has formed a standardized
+    diagnostic and treatment system tailored to the Chinese population. In recent
+    years，substantial progress has been achieved in four areas：early screening，surgical
+    techniques，combined-modality treatment，and clinical research. In early screening，an
+    artificial intelligence-based detection model for non-contrast computed tomography，together
+    with a cell-free DNA fragmentomics model，has markedly improved screening efficiency.
+    In surgical techniques，two multicenter randomized controlled trials have established
+    the safety and feasibility of minimally invasive pancreatoduodenectomy in high-volume
+    centers；studies of extended lymphadenectomy and nerve dissection have identified
+    the patient subgroups most likely to benefit；innovative procedures developed in
+    China，such as binding pancreaticojejunostomy，have gained international recognition；and
+    the concept of total mesopancreas excision has been incorporated into the MESODELPHI
+    international consensus. In combined-modality treatment，the CISPD-1 trial has
+    provided high-level evidence for neoadjuvant therapy in resectable pancreatic
+    cancer；the development of novel targeted agents such as the KRAS G12D inhibitor
+    HRS-4642 represents a breakthrough；and the expert consensus on molecular diagnosis
+    has advanced precision-based stratified treatment. In clinical research, real-world
+    evidence generated by platforms such as the China Pancreatic Disease Big Data
+    Center has supported guideline development and improved drug accessibility. Nevertheless,
+    China still faces challenges, including an immature early screening system, uneven
+    standardization across regions, poor bench-to-bedside translation, and suboptimal
+    whole-course management. The authors believe that efforts should focus on early
+    screening and diagnosis in high-risk individuals, standardization of diagnosis
+    and treatment, innovation and translation of research findings, and whole-course
+    chronic disease management. By drawing on its large patient volumes, China should
+    generate high-quality evidence, refine treatment protocols tailored to Asian populations,
+    and actively participate in the formulation of international diagnostic and treatment
+    standards, thereby contributing to global pancreatic cancer prevention and control."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+
+# --- ingested 2026-12-26: 4 item(s) ---
+- id: "doi:10.1002/ajmg.a.70401"
+  doi: "10.1002/ajmg.a.70401"
+  pmid: "43242570"
+  title: "Prenatal Chromosomal Microarray Analysis in the NIPT Era: Phenotype Dictates
+    Diagnostic Yield as Pathogenic CNVs Predominate."
+  authors: "Tang X, Zhang X, Feng Z, Yi F"
+  source: "Am J Med Genet A"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/ajmg.a.70401"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-26"
+  abstract: "The widespread adoption of non-invasive prenatal testing (NIPT) has fundamentally
+    altered the referral landscape for invasive diagnosis. However, the differential
+    utility of chromosomal microarray analysis (CMA) across various ultrasound phenotypes,
+    and whether this yield has evolved over time in the NIPT era, remains incompletely
+    characterized. We conducted a 9-year retrospective cohort study (2017-2025) of
+    7551 amniotic fluid samples referred for CMA at a regional center. After excluding
+    multiple pregnancies and cases without an ultrasound phenotype, 2437 cases were
+    stratified into four phenotypes: Structural Anomalies (SA), Isolated Soft Markers
+    (ISM), Multiple Soft Markers (MSM), and Other Ultrasound Abnormalities (OUA).
+    We analyzed temporal trends and absolute numbers of aneuploidies and pathogenic
+    copy number variants (CNVs), described referral patterns across China's three-child
+    policy eras with the caveat that these comparisons are confounded by the concurrent
+    COVID-19 pandemic, and performed organ-system subgroup analyses. CMA positivity
+    varied significantly across phenotypes: MSM exhibited the highest yield (24.35%),
+    followed by SA (10.18%), ISM (10.02%), and OUA (8.42%). Critically, the genetic
+    architecture within the SA group underwent a paradigm shift. While aneuploidy
+    detection remained stable, the absolute number of pathogenic CNVs rose more than
+    fourfold, and their proportion among positive findings surged from 30.0% in 2017-2018
+    to a peak of 80.0% in 2022. In the ISM group, pathogenic CNVs accounted for 35.1%
+    of positives, whereas MSM positives were overwhelmingly aneuploidies (89.3%).
+    Organ-system analysis revealed that pathogenic CNVs constituted the majority of
+    positive findings in several systems, including skeletal (77.8%) and genitourinary
+    (87.5%) anomalies, although absolute case numbers in these subgroups were small
+    and some recurrent CNVs may be incidental to the observed phenotype. Phenotype
+    dictates yield, and pathogenic CNVs now predominate in structural anomalies. In
+    the NIPT era, CMA's diagnostic focus has shifted from detecting whole-chromosome
+    errors to capturing submicroscopic deletions/duplications. For isolated soft markers
+    with a negative NIPT, CMA may be deferred pending serial ultrasound surveillance;
+    conversely, multiple soft markers remain a strong indication for CMA due to substantial
+    residual aneuploidy risk. Organ-system-specific counseling is recommended. This
+    well-annotated dataset provides a robust foundation for future multimodal AI-driven
+    prenatal risk stratification."
+  tags:
+    - prenatal
+    - infectious disease
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1002/1878-0261.70374"
+  doi: "10.1002/1878-0261.70374"
+  pmid: "43242441"
+  title: "Designing national policy for sustainable real-world liquid biopsy implementation
+    in Serbia."
+  authors: "Cavic M, Spasic J, Nikolic N, Damjanovic A, Sekerus V, Coric V, et al."
+  source: "Mol Oncol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/1878-0261.70374"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-26"
+  abstract: "Liquid biopsy (LB) was introduced into routine clinical practice in Serbia
+    in 2016, but widening its implementation has proven challenging. In 2025, a national
+    effort spearheaded by the ESMO-affiliated Association of Medical Oncologists of
+    Serbia (UMOS) and the EACR-affiliated Serbian Association for Cancer Research
+    (SDIR) was initiated to design a sustainable strategy for clinically significant
+    LB implementation. The Working Group dedicated to LB implementation encompassed
+    physicians and researchers from 15 institutions in Serbia. A joint agenda was
+    established as a result of continuous advancement of cancer research and clinical
+    oncology, and to address the technological solutions that have not yet been incorporated
+    into the corpus of recommendations or national clinical practice. The aim was
+    to develop a clear national strategy for the clinical implementation of LB in
+    oncology. A consensus decision was reached during expert discussions followed
+    by a two-stage Delphi voting method, based on the recommendations of the Oxford
+    Centre for Evidence-Based Medicine (OCEBM). This initiative served to map the
+    current status and enable planning future steps toward strategic development of
+    this area in accordance with national guidelines."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1155/genr/8011354"
+  doi: "10.1155/genr/8011354"
+  pmid: "43242342"
+  title: "Integrating Karyotyping and CMA Data to Predict Chromosomal Abnormalities:
+    A Nomogram Tool for Genetic Counseling."
+  authors: "Yan Y, Wang D, Yuan J, Cheng W, Wu R, Li T"
+  source: "Genet Res (Camb)"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1155/genr/8011354"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-26"
+  abstract: "PURPOSE: This study aimed to assess the risk of chromosomal abnormalities
+    (CA) across various indicators and to develop a predictive model to enhance genetic
+    counseling. METHODOLOGY: This retrospective study recruited 9199 pregnant women
+    undergoing invasive prenatal diagnosis, all of whom received G-banding karyotyping,
+    while 4296 cases were further examined by CMA. Chromosomal abnormality was defined
+    as any positive finding from either assay to reduce outcome misclassification.
+    The 4296 cases were divided into training and validation sets at a 7:3 ratio.
+    LASSO regression with 10-fold cross-validation was used for preliminary variable
+    screening, and backward multivariate logistic regression combined with AIC was
+    adopted to construct the prediction model. Model performance was evaluated using
+    the ROC curve, calibration curve, Brier score, and DCA. Statistical analysis was
+    performed via R 4.4.3 and SPSS 25.0, with a 0.05 significance level. RESULTS:
+    Among 9199 fetuses who underwent karyotyping, 474 (5.15%) were identified with
+    CA, including 218 cases (46.0%) of chromosomal aneuploidy, 184 cases (38.8%) of
+    structural CA, and 62 cases (13.1%) of mosaicism. Trisomy 21 was the most frequent
+    abnormality, accounting for 24.9% (118/474) of all CA cases. In the subgroup of
+    4296 fetuses who underwent both karyotyping and chromosomal microarray analysis
+    (CMA), the overall agreement between the two methods was 86.5%, with a kappa value
+    of 0.295. CMA missed 1.9% (70/3786) of abnormalities detected by karyotyping,
+    whereas karyotyping missed 8.9% (363/4079) of abnormalities detected by CMA. LASSO
+    regression initially screened 11 candidate variables, and subsequent backward
+    stepwise logistic regression identified non-invasive prenatal testing (NIPT),
+    ultrasound abnormalities, history of abnormal childbearing, carrier status of
+    CA, consanguineous marriage, and co-twin as significant predictors of CA. The
+    predictive model achieved an area under the receiver operating characteristic
+    curve (AUROC) of 0.6958 (95% CI: 0.6579-0.7338) in the training set and 0.6338
+    (95% CI: 0.5765-0.6912) in the validation set. Decision curve analysis demonstrated
+    a positive clinical net benefit within threshold probabilities of 0-0.33 in the
+    training set and 0-0.25 in the validation set, with 0.25 identified as the optimal
+    cutoff value for clinical application, selected as the upper bound of the overlapping
+    positive net benefit range to ensure consistent utility across both cohorts. CONCLUSION:
+    We developed a clinical prediction model for CA using prenatal diagnostic data
+    to aid genetic counseling."
+  tags:
+    - prenatal
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.actatropica.2026.108461"
+  doi: "10.1016/j.actatropica.2026.108461"
+  pmid: "43241780"
+  title: "Performance of serum cell-free DNA (cfDNA) qPCR compared with conventional
+    coproparasitological methods for the diagnosis and post-treatment monitoring of
+    Strongyloides stercoralis infection."
+  authors: "Ashiri A, Rafiei A, Teimoori A, Noordin R, Beiromvand M"
+  source: "Acta Trop"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.actatropica.2026.108461"
+  published_date: "2026-12-25"
+  ingested_date: "2026-12-26"
+  abstract: "Strongyloidiasis diagnosis is challenged by intermittent larval shedding,
+    insensitive stool-based methods, and imperfect serological specificity. Serum
+    cell-free DNA has been proposed as a complementary biomarker of active infection;
+    however, its diagnostic accuracy remains uncertain. Serum cfDNA was assessed by
+    18S rRNA-targeted qPCR in 86 eosinophilic, S. stercoralis-seropositive patients
+    pre-treatment and 37 post-treatment patients in southwestern Iran. Diagnostic
+    accuracy was assessed against a stool-based reference (direct smear examination
+    and/or agar plate culture), and complementary detection was evaluated by combining
+    methods. Post-treatment monitoring used a reference defined by stool positivity
+    or no significant decline in ELISA reactivity. Pre-treatment qPCR was positive
+    in 60.5% (52/86) of samples. Against the stool-based reference, sensitivity was
+    64.4% (38/59; 95% CI 51.7 - 75.4), specificity 48.1% (13/27; 95% CI 30.7 - 66.0),
+    and AUC 0.563 (95% CI 0.431 - 0.695). Agreement was poor (κ=0.117). Among qPCR-positive
+    individuals, stool-negative patients had lower Ct values than stool-positive patients
+    (median 30.27 vs 32.79; p=0.009). Stool-based methods alone detected 68.6% (59/86);
+    adding serum cfDNA qPCR increased detection to 84.9% (73/86), identifying 14 additional
+    cases (16.3%) missed by both DSE and APC. For post-treatment monitoring, against
+    an independent reference (7 failures), qPCR detected 28.6% (2/7) and combined
+    stool+qPCR 57.1% (4/7); using a circular composite reference (11 failures), detection
+    was 54.5% (6/11) and 72.7% (8/11), respectively. Serum cfDNA qPCR showed moderate
+    sensitivity but limited specificity. Its potential complementary diagnostic value
+    remains to be established. Further prospective studies using independent reference
+    standards and standardized analytical validation are needed to clarify its diagnostic
+    utility and potential role in post-treatment monitoring."
+  tags:
+    - infectious disease
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+
+# --- ingested 2026-12-27: 2 item(s) ---
+- id: "doi:10.1016/j.semcancer.2026.102652"
+  doi: "10.1016/j.semcancer.2026.102652"
+  pmid: "43243137"
+  title: "Liquid biopsy to monitor tumor evolution under therapy: biological insights,
+    technical challenges and clinical translation."
+  authors: "Garcia L, Cayrefourcq L, Thomas F, Pantel K, Alix-Panabières C"
+  source: "Semin Cancer Biol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.semcancer.2026.102652"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-27"
+  abstract: "Cancer progression under treatment is a dynamic process shaped by clonal
+    selection, competitive fitness and phenotypic plasticity. However, conventional
+    tissue biopsy provides only a partial and static representation of these dynamics,
+    owing to spatial heterogeneity, sampling bias and the impracticality of repeated
+    invasive procedures. In this Review, we examine liquid biopsy as a systemic and
+    longitudinal approach to monitoring tumor evolution during therapy. We describe
+    how the principal circulating analytes, namely circulating tumor DNA (ctDNA),
+    circulating tumor cells (CTCs), extracellular vesicles (EVs) and circulating RNAs,
+    capture distinct yet complementary aspects of tumor biology, ranging from clonal
+    architecture and resistance mutations to viable cellular states, intercellular
+    communication and adaptive stress responses. We highlight the ability of ctDNA
+    to resolve variant allele fraction trajectories, molecular response and minimal
+    residual disease (MRD), and discuss how CTCs and EVs extend this framework by
+    reporting phenotypic evolution and microenvironmental interactions. We also address
+    key challenges that currently limit interpretation, including incomplete sensitivity,
+    non-shedding tumors, analyte discordance and interference from clonal hematopoiesis.
+    Finally, we consider emerging opportunities to integrate multi-analyte liquid
+    biopsy with imaging, clinical variables and computational modeling in order to
+    transition from static monitoring toward prediction of tumor evolutionary trajectories.
+    Liquid biopsy therefore represents not simply a surrogate for tissue analysis,
+    but an evolving framework for real-time, evolution-aware cancer management."
+  tags:
+    - cancer/MRD
+    - cfRNA
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.17.772930"
+  doi: "10.64898/2026.12.17.772930"
+  pmid: ~
+  title: "Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1
+    amplification-related CRISPR dependencies in breast cancer"
+  authors: "Priedigkeit N, Lebron-Torres A, Santos K, Weipert CM, Koob J, Morganti
+    S, et al."
+  source: "bioRxiv"
+  source_type: "preprint"
+  via: "biorxiv:cancer biology"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.17.772930v1"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-27"
+  abstract: "Breast cancer is typically viewed as a disease driven by point mutations
+    and copy-number alterations, with gene fusions considered rare. To more comprehensively
+    investigate fusions in metastatic breast cancer (MBC), we integrated whole-transcriptome
+    RNA sequencing of 466 frozen metastatic biopsies, fusion-sensitive circulating
+    tumor DNA profiling of 973 samples from 454 patients with hormone receptor-positive/HER2-negative
+    MBC, and genome-scale CRISPR screens to infer functional relevance. High-confidence,
+    cancer-specific fusion RNAs were common, detected in 89% of patients (65% with
+    an in-frame coding fusion). Most fusion pairs were private but converged on recurrent
+    partner genes and functional architectures, including loss-of-function rearrangements
+    involving tumor suppressors, truncal fusions shared across metastatic sites that
+    may represent unusually stable therapeutic targets, and potentially targetable
+    fusions. ESR1 rearrangements, most predicted to truncate the ligand-binding domain,
+    were the most recurrent plasma-detected rearrangement (9.9% cumulatively)--likely
+    missed because of historically insensitive assays and their late emergence. Partners
+    of outlier-expressed, n-of-1 fusions were enriched for gene-level CRISPR dependencies
+    in breast cancer cell lines (1.8-fold over expression- and copy-number-matched
+    genes), but these dependencies concentrated at amplified loci, whereas guides
+    that cut kinase fusions of genes rearranged in patients were dependencies in other
+    lineages. These findings indicate that fusion RNAs and related rearrangements
+    are common, biologically structured features of breast cancer--supporting systematic
+    fusion-aware profiling and further mechanistic studies to uncover private therapeutic
+    targets and resistance mechanisms."
+  tags:
+    - cancer/MRD
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+
+# --- ingested 2026-12-28: 1 item(s) ---
+- id: "doi:10.1016/j.jlb.2026.100694"
+  doi: "10.1016/j.jlb.2026.100694"
+  pmid: "43248992"
+  title: "Bulk concentration and single-vesicle surface profiling strategies to overcome
+    critical pitfalls in optimization of extracellular vesicle characterization in
+    pancreatic ductal adenocarcinoma liquid biopsy."
+  authors: "Menicacci B, Petroni G, Tonelli E, Parrini M, Bernini A, Bernardini G,
+    et al."
+  source: "J Liq Biopsy"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.jlb.2026.100694"
+  published_date: "2026-11-27"
+  ingested_date: "2026-12-28"
+  abstract: "BACKGROUND: Translating plasma extracellular vesicle (EV) profiling into
+    routine clinical liquid biopsy (LB) applications for pancreatic ductal adenocarcinoma
+    (PDAC) requires robust isolation workflows that are compatible with micro-input
+    volume biofluid samples while ensuring the removal of matrix-derived contaminants.
+    Conventional bulk characterization methods often fail to capture single-vesicle
+    heterogeneity or to overcome epitope masking caused by co-isolated matrix proteins.
+    METHODS: Five commercially available EV isolation platforms (Exofaster-500, Apex
+    MM, ExoQuick ULTRA, EXO-Prep, and SmartSEC Mini), based on distinct separation
+    principles, were benchmarked using plasma from a patient with advanced PDAC. In
+    accordance with MISEV2023 guidelines, EVs were characterized using an orthogonal
+    analytical approach, by combining Nanoparticle Tracking Analysis, for assessing
+    particle yield and size distribution, with high-resolution single-vesicle flow
+    cytometry, for CD81 surface profiling. RESULTS: Total particle recovery varied
+    substantially across isolation platforms, with polymer precipitation (ExoQuick
+    ULTRA) yielding the highest EV concentration (1.7 × 1011 particles/mL). Bin-size
+    analysis, focusing on the enrichment of small EVs (50-160 nm range), identified
+    SmartSEC Mini fraction 1 as the fraction with the highest recovery. Interestingly,
+    single-vesicle CD81 surface profiling revealed marked differences in labeling
+    efficiency across isolation methods and fractions, highlighting substantial variability
+    in the accessibility of EV surface epitopes. CONCLUSIONS: This study demonstrates
+    that micro-volume SEC successfully combines low sample input requirements with
+    improved EV purity and quality, by potentially reducing protein corona-associated
+    epitope masking. Furthermore, our findings highlight the importance of orthogonal,
+    single-vesicle characterization to overcome bulk analytical artifacts, and guide
+    the selection of EV isolation workflows for precision liquid biopsy applications."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+
+# --- ingested 2026-12-29: 7 item(s) ---
+- id: "doi:10.31083/fbl57157"
+  doi: "10.31083/fbl57157"
+  pmid: "43252679"
+  title: "Circulating Bacterial DNA Signatures in Patients With Non-Cystic Fibrosis
+    Bronchiectasis."
+  authors: "Araujo R, Oliveira L, Azevedo I, Amorim A"
+  source: "Front Biosci (Landmark Ed)"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.31083/fbl57157"
+  published_date: "2026-12-29"
+  ingested_date: "2026-12-29"
+  abstract: "BACKGROUND: The blood of healthy individuals was once believed to be
+    a sterile environment, but recently a dysbiotic circulating microbiome has been
+    described in chronic diseases. In this study, the circulating (blood) bacterial
+    cell-free DNA signatures of non-cystic fibrosis bronchiectasis (BC) patients were
+    characterized at baseline and over a 12-month follow-up, in the presence or absence
+    of long-term inhaled antibiotics or azithromycin therapy. METHODS: Blood samples
+    (n = 110) were collected from BC patients and immediately stored at -80 °C. DNA
+    was extracted, quantified by real-time PCR, and subjected to 16S rRNA gene sequencing
+    targeting the V3-V4 hypervariable regions. Negative controls were included. Bacterial
+    DNA levels were substantially higher in blood samples than in negative controls,
+    suggesting negligible background contamination. RESULTS: Pseudomonas, Sphingomonas,
+    and Enhydrobacter, members of phylum Pseudomonadota, dominated the blood samples.
+    Alpha-diversity of circulating bacterial cell-free DNA signatures was generally
+    similar, with the exception of the set of patients treated with oral azithromycin
+    at 6 months. No statistically significant differences in overall beta-diversity
+    were detected across the baseline, 6-month, and 12-month assessments. In fact,
+    the circulating bacterial cell-free DNA signatures remained stable over time within
+    this cohort of BC patients. Beta-diversity was only occasionally affected by IgG3
+    levels after 6 and 12 months, long-acting muscarinic antagonist treatment, and
+    hypertonic saline usage at baseline. CONCLUSIONS: Overall, the circulating bacterial
+    cell-free DNA signatures remained stable over the 12-month follow-up period, regardless
+    of treatment status or the pulmonary infection or colonization patterns, suggesting
+    a probable compartmentalization of this microbiome. The value of the circulating
+    bacterial cell-free DNA signatures for the evaluation and progression of BC disease
+    remains to be clarified."
+  tags:
+    - infectious disease
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1002/ijc.70895"
+  doi: "10.1002/ijc.70895"
+  pmid: "43252457"
+  title: "Plasma Exosomal Proteins CHD1, HSP90AB1 and LAMP2: Potential Liquid Biopsy
+    Biomarkers for Neuroblastoma Diagnosis."
+  authors: "Jiang C, Wu X, Yang W, Jia L, Su Y, Yu Y, et al."
+  source: "Int J Cancer"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/ijc.70895"
+  published_date: "2026-12-29"
+  ingested_date: "2026-12-29"
+  abstract: "Neuroblastoma (NB) is the most common extracranial solid tumor in children.
+    This study investigated proteomic analysis on plasma exosomes from NB patients
+    in different risk groups and normal children, and conducted real-world validation,
+    aiming to explore new avenues for precision therapy of NB. A total of 90 NB patients
+    and 45 control participants were enrolled and randomly assigned to two cohorts:
+    a mass spectrometry cohort and a validation cohort. Data-independent acquisition
+    liquid chromatography with tandem mass spectrometry (DIA LC-MS/MS) was used to
+    analyze differentially expressed proteins (DEPs). ELISA experiments were conducted
+    to validate the altered expression of candidate biomarkers. Five up-regulated
+    proteins and one down-regulated protein were obtained after taking the intersection
+    of DEPs from DIA LC-MS/MS analysis. Through LASSO regression analysis and survival
+    analysis-based databases, three biomarkers (CHD1, HSP90AB1 and LAMP2) were further
+    selected. ELISA validated CHD1 (AUC = 0.746; 95% CI: 0.561-0.933) and LAMP2 (AUC
+    = 0.852; 95% CI: 0.699-1.000) as biomarkers for distinguishing between high-risk
+    and low-risk patients. Related characteristics analysis suggested that high CHD1
+    expression was positively correlated with M-stage, high risk and high LDH levels.
+    Low LAMP2 expression was associated with M-stage, high risk, higher NSE levels
+    as well as larger tumor size. Meanwhile, HSP90AB1 (AUC = 0.865; 95% CI: 0.711-1.000)
+    was validated as a biomarker for distinguishing NB patients from controls. CHD1,
+    HSP90AB1 and LAMP2 were identified as biomarkers and showed potential to discriminate
+    different risk patients as well as predict prognosis. Given the non-invasive nature
+    of liquid biopsies, three plasma exosome biomarkers appear promising in clinical
+    application."
+  tags:
+    - cancer/MRD
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.soi.2026.100294"
+  doi: "10.1016/j.soi.2026.100294"
+  pmid: "43252285"
+  title: "A prospective single-arm feasibility study using preoperative ctDNA to tailor
+    neoadjuvant chemotherapy for patients with colorectal or appendiceal adenocarcinoma."
+  authors: "Morgan RB, Neilson T, You YN, Bednarski B, Behman R, Konishi T, et al."
+  source: "Surg Oncol Insight"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.soi.2026.100294"
+  published_date: "2026-09-17"
+  ingested_date: "2026-12-29"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1177/14230380261519109"
+  doi: "10.1177/14230380261519109"
+  pmid: "43251700"
+  title: "Practical recommendations for selecting CNV detection tools and optimizing
+    parameters in sWGS cfDNA analysis."
+  authors: "Simon J, von Braun CEE, Bronkhorst AJ, Worf K, Uhlig C, Holdenrieder S"
+  source: "Tumour Biol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1177/14230380261519109"
+  published_date: "2026-12-28"
+  ingested_date: "2026-12-29"
+  abstract: "BackgroundCell-free DNA (cfDNA)-based copy number variation (CNV) detection
+    via shallow whole-genome sequencing (sWGS) is a promising approach for non-invasive
+    cancer monitoring. However, selecting appropriate bioinformatics tools and optimizing
+    key parameters such as bin size remain challenging for clinical implementation.ObjectiveTo
+    provide practical recommendations for selecting and configuring CNV detection
+    tools for low-coverage cfDNA data.MethodsThree tools (WisecondorX, IchorCNA, and
+    CNVkit) were evaluated on two oncological datasets: a clinical dataset (DHM, n
+    = 17; eight cancer and nine control samples; 0.9-1.7x coverage) and a public dataset
+    (FinaleDB, n = 286; 143 cancer and 143 control samples; 0.7-2.7x coverage). Performance
+    was assessed via robustness to sub-sampling, bin size variation (50-500 kb), and
+    biological plausibility metrics.ResultsWisecondorX produced the fewest CNV calls
+    in controls and showed the strongest tumor-to-control discrimination. IchorCNA
+    provided complementary tumor fraction estimation with high cross-tool concordance
+    (Spearman ρ = 0.956). CNVkit produced the most CNV calls in controls at the tested
+    coverage levels (0.7-2.7x), consistent with reported limitations below 10x coverage.ConclusionsThe
+    appropriate tool depends on the intended analysis. Therefore, a practical recommendation
+    matrix for tool and parameter selection based on coverage level and analytical
+    goals is provided, offering laboratories implementation guidance for cfDNA-based
+    CNV analysis."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1002/pd.70341"
+  doi: "10.1002/pd.70341"
+  pmid: "43251661"
+  title: "Prenatal Aneuploidy Screening for Multiples in a Real-World Setting-A Population-Based
+    Study From 2016 to 2025."
+  authors: "Bellai-Dussault K, Meng L, Huang T, Okun N, Armour CM, Dougan SD"
+  source: "Prenat Diagn"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/pd.70341"
+  published_date: "2026-12-28"
+  ingested_date: "2026-12-29"
+  abstract: "OBJECTIVE: Define multiple pregnancies using population-based registry
+    data and evaluate the use, appropriateness in accordance with local guidelines,
+    and performance of prenatal screening in these pregnancies. METHODS: Population-based
+    cohort study using data from the prescribed perinatal registry in Ontario, Canada
+    (BORN Ontario), including all pregnancies with an estimated date of delivery from
+    September 1, 2016, to March 31, 2025. RESULTS: The study included 21,301 twins,
+    384 triplets, and 14 quadruplets and quintuplets. The screening modality performed
+    was appropriate in most pregnancies: 97.0% of multiple marker screening tests
+    (in first or second trimester) and 98.9% of cfDNA screening tests. Among 725 twin
+    pregnancies with a recorded demise prior to or during screening, 137 (18.9%) had
+    an inappropriate multiple marker screening modality and 82 (11.3%) had cfDNA screening,
+    despite the lack of validation for the cfDNA screening technologies used in Ontario.
+    The sensitivity of cfDNA screening for twin pregnancies was 100.00% (95% CI 88.78,
+    100.00) for trisomy 21 and 100.00% (95% CI 71.51, 100.00) for trisomy 18. CONCLUSION:
+    Using population-based registry data, we identified that screening modalities
+    may not always align with best practice recommendations, particularly in the presence
+    of a fetal death. This provides valuable insights into how a publicly funded prenatal
+    screening system works in the real world."
+  tags:
+    - prenatal
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.21873/invivo.14550"
+  doi: "10.21873/invivo.14550"
+  pmid: "43251297"
+  title: "Cisplatin Alters Cell-free DNA Integrity Index Across Multiple Cell Lines
+    With Varying Impact on Cell Viability."
+  authors: "Demir IG, Aksu B, Özgür E, Yörüker EE, Gezer U"
+  source: "In Vivo"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.21873/invivo.14550"
+  published_date: "2026-12-29"
+  ingested_date: "2026-12-29"
+  abstract: "BACKGROUND/AIM: Cell-free DNA (cfDNA) integrity indices offer a valuable,
+    mutation-independent tool for liquid biopsy research. This in vitro study investigated
+    whether cfDNA fragmentation accurately reflects the extent of drug-induced cytotoxicity.
+    To test this, breast cancer (MCF-7, MDA-MB-231) and colon cancer (SW480, HCT-15)
+    cells were treated with either cisplatin or UNC0642, a non-chemotherapeutic synthetic
+    inhibitor of the histone methyltransferase EHMT2 with anti-tumor, anti-proliferative,
+    and pro-apoptotic activities. MATERIALS AND METHODS: Cell viability was evaluated
+    using the WST-8 assay. To assess cfDNA fragmentation, the cfDNA integrity index
+    was determined by calculating the ratio of long (247 bp, ALU247) to short (115
+    bp, ALU115) amplicons in cells treated with cisplatin or UNC0642 using real-time
+    PCR. RESULTS: In MCF-7 cells, cisplatin (100 μM) reduced the basal ALU247/ALU115
+    ratio by an average of 2.7-fold (p=0.18), despite exerting no cytotoxic effect.
+    Conversely, UNC0642 showed a dose-dependent reduction in cell viability in MCF-7
+    cells, where a 25 μM dose decreased the integrity by an average of 9.3-fold (p=0.07).
+    In MDA-MB-231 cells, cisplatin was effective in reducing cell viability and decreased
+    the cfDNA integrity index by an average of 8.3-fold (p=0.01); in contrast, UNC0642
+    exhibited a negligible effect (p=0.42), accompanied by a relatively low cytotoxic
+    effect. Interestingly, cisplatin had a substantially greater impact on cfDNA fragmentation
+    in colon cancer cells, even though it impaired cell viability to a lesser extent.
+    Specifically, cisplatin treatment in SW480 cells reduced the integrity index 15-fold
+    compared to controls (p=0.001), while UNC0642 led to a 3.3-fold non-significant
+    reduction (p=0.1). In HCT-15 cells, cisplatin reduced the ALU247/ALU115 ratio
+    by an average of 81-fold (p<0.001), whereas UNC0642 increased cfDNA integrity
+    by an average of 50%, a statistically non-significant change. CONCLUSION: Cisplatin-induced
+    cfDNA fragmentation may occur in a cell type-specific manner and does not necessarily
+    reflect metabolic viability."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.27.26371543"
+  doi: "10.64898/2026.12.27.26371543"
+  pmid: ~
+  title: "Self-calibrating whole-genome analysis of circulating tumor DNA"
+  authors: "Lim JH, Kim L, Gu DE, An HY, Byun JW, Shin J, et al."
+  source: "medRxiv"
+  source_type: "preprint"
+  via: "medrxiv:oncology"
+  url: "https://www.medrxiv.org/content/10.64898/2026.12.27.26371543v1"
+  published_date: "2026-12-28"
+  ingested_date: "2026-12-29"
+  abstract: "Circulating tumor DNA marks residual cancer after treatment. We describe
+    an analysis that measures it from standard whole-genome sequencing of plasma cell-free
+    DNA, using markers taken from the patient's own tumor and normal genomes. Three
+    kinds of tumor evidence are counted in the plasma reads: single-nucleotide variants
+    confirmed by both mates of a read pair, phased variant pairs and structural-variant
+    junctions. The background rate is measured in the same plasma sample, at reference-homozygous
+    positions of a shared panel counted with the same rule as the markers, and gives
+    a decision threshold and a 95 % limit of detection (LoD95) for every sample. Of
+    902 blank measurements in 41 plasma samples of healthy donors, 4 were positive
+    (0.44 %; 95 % upper bound 1.0 %). In a dilution series of one patient plasma sample
+    the LoD95 fell from 29.7 parts per million (ppm) at 30x molecular depth to 8.1
+    ppm at 300x ; in patient plasma samples its median was 79.1 ppm. Of 79 plasma
+    samples from 48 patients with three cancer types, 41 were positive; of 74 evaluable
+    for single-nucleotide variants, 33 were positive by these and by phased pairs
+    or junctions, and 33 by neither. Allele fractions followed published tumor fractions
+    in a prostate cancer cohort (r = 0.93; 13 plasma samples). The same analysis was
+    applied to libraries from two sequencing platforms. The analysis needs no patient-specific
+    assay and states a detection limit for each sample."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+
+# --- ingested 2026-12-30: 10 item(s) ---
+- id: "doi:10.3791/73516"
+  doi: "10.3791/73516"
+  pmid: "43257217"
+  title: "Helicobacter pylori Management During Alendronate Therapy, Cell-Free DNA
+    Levels, and Gastrointestinal Safety in Osteoporosis."
+  authors: "Huang X, Liu Q, Li X, He C, Xie X, Gou Q"
+  source: "J Vis Exp"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.3791/73516"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-30"
+  abstract: "Oral alendronate is widely used for osteoporosis, but upper gastrointestinal
+    symptoms may complicate treatment initiation in patients with pre-existing gastric
+    vulnerability. Helicobacter pylori infection contributes to chronic gastric inflammation,
+    yet evidence is limited on whether infection management around alendronate initiation
+    is associated with early biological or gastrointestinal outcomes. We therefore
+    conducted a prospective, single-center, routine-care-based cohort study in 90
+    patients aged 50-85 years: 34 H. pylori -positive patients receiving eradication
+    management, 26 H. pylori -positive patients with delayed, declined, incomplete,
+    or unconfirmed management, and 30 H. pylori -negative reference patients. Plasma
+    cfDNA was measured at baseline and week 24, and gastrointestinal adverse events,
+    alendronate administration behavior, treatment interruption, and eradication confirmation
+    were assessed during follow-up. Valid week-24 cfDNA data were available for 81
+    participants. Mean cfDNA change was -5.2 ± 3.5 ng/mL in the eradication-management
+    cohort, -0.8 ± 4.0 ng/mL in the delayed-management cohort, and -1.7 ± 3.6 ng/mL
+    in the reference cohort (overall p < 0.001). Upper gastrointestinal adverse events
+    occurred in 7/34 (20.6%), 11/26 (42.3%), and 4/30 (13.3%) participants, respectively
+    (overall p = 0.034); serious gastrointestinal events were uncommon (0, 1, and
+    1 event, respectively). Total cfDNA was interpreted only as a non-specific circulating
+    marker of inflammatory or tissue-stress burden and cannot identify a gastric or
+    H. pylori -specific tissue source. These exploratory findings support structured
+    H. pylori assessment, eradication confirmation, correct alendronate administration,
+    and gastrointestinal safety monitoring during early osteoporosis treatment, while
+    requiring confirmation in larger studies."
+  tags:
+    - infectious disease
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.jncc.2026.04.004"
+  doi: "10.1016/j.jncc.2026.04.004"
+  pmid: "43256313"
+  title: "Patient selection for local consolidative therapy in advanced non-small
+    cell lung cancer after first line systemic therapy: a prospective study."
+  authors: "Fu R, Yin H, Xiong Y, Cai M, Li F, Chen R, et al."
+  source: "J Natl Cancer Cent"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.jncc.2026.04.004"
+  published_date: "2026-05-18"
+  ingested_date: "2026-12-30"
+  abstract: "BACKGROUND: The benefit of local consolidative therapy (LCT) in advanced
+    non-small cell lung cancer (NSCLC) following first-line systemic treatment remains
+    controversial. This study integrated circulating tumor DNA (ctDNA), genomic, and
+    transcriptomic data to address three critical clinical questions: how to identify
+    the most suitable advanced NSCLC patients for LCT, how to determine the optimal
+    timing for implementing LCT, and whether systemic treatment strategies should
+    be modified after LCT. METHODS: In this prospective study (NCT05648370), patients
+    with induced oligometastatic NSCLC (previous history of polymetastatic disease
+    thatconverted to an oligometastatic disease during systemic therapy, with a median
+    treatment duration of 7.5 months [range: 2-41]) who received first-line systemic
+    therapy. According to physician assessment, the patients were stratified into
+    an LCT group (receiving surgery) and a non-LCT group (continuing systemic therapy).
+    In the LCT group, high-depth ctDNA monitoring was performed both before and after
+    LCT, and whole-exome and transcriptome sequencing were conducted when tumor tissue
+    samples were available. Progression-free survival (PFS) and overall survival (OS)
+    was compared between the two groups. RESULTS: A total of 127 patients with induced
+    oligometastatic NSCLC were included for final analysis. The LCT group (n = 71;
+    median PFS, 28.1 months; median OS, not reached) had better survival benefits
+    than the non-LCT group (n = 56; median PFS, 15.8 months; median OS, 38.5 months)
+    (P < 0.001). Importantly, within the LCT cohort, a distinct subgroup of patients
+    with favorable outcomes was identified and termed molecular oligometastatic disease
+    (MOD), defined as induced oligometastatic NSCLC with undetectable ctDNA after
+    systemic therapy and before LCT. MOD was characterized by lower genomic tumor
+    burden, and reduced genomic and transcriptomic activation of cell proliferation
+    pathways. Patients with MOD who underwent LCT achieved significantly longer overall
+    and post-LCT PFS than non-MOD patients (P < 0.001). Furthermore, clinical multivariate
+    analysis identified that systemic therapy duration and MOD status as independent
+    predictors of PFS, suggesting that both factors should be considered when determining
+    the optimal timing for LCT. By integrating surgical pathology, ctDNA dynamics,
+    gene expression signatures, and survival outcomes, we found that patients exhibiting
+    resistance-related features or an immune-depleted tumor microenvironment had poorer
+    prognosis and might benefit from switching systemic therapy after LCT. CONCLUSIONS:
+    MOD defines a distinct subtype of advanced NSCLC with less aggressive clinical
+    and molecular characteristics, which derive maximal benefit from LCT. The timing
+    of LCT should consider both treatment duration and MOD status. Patients with resistance-related
+    features or immune-depleted tumor microenvironments may require a systemic therapy
+    switch following LCT. This study is limited by the single-center design and relatively
+    limited sample size, and may require prospective validation in larger multicenter
+    cohort studies and randomized controlled trials."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1097/mou.0000000000001467"
+  doi: "10.1097/mou.0000000000001467"
+  pmid: "43255079"
+  title: "Prognostication and risk assessment in urothelial carcinoma of the bladder:
+    from static models to dynamic, biology-informed risk."
+  authors: "D'Andrea VD, Goodarzi K, Miszczyk M, Bochner BH, Shariat SF"
+  source: "Curr Opin Urol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1097/mou.0000000000001467"
+  published_date: "2026-12-30"
+  ingested_date: "2026-12-30"
+  abstract: "PURPOSE OF REVIEW: Risk assessment is central to every treatment decision
+    in urothelial carcinoma of the bladder (UCB), yet the therapeutic landscape has
+    changed faster than the tools used to guide it. We review developments of the
+    past 5 years across nonmuscle-invasive bladder cancer (NMIBC), muscle-invasive
+    bladder cancer (MIBC), and advanced disease, emphasizing how prognostication is
+    moving from static clinicopathologic scoring toward dynamic, treatment-contextualized,
+    and biology-informed risk assessment. RECENT FINDINGS: Updated NMIBC frameworks
+    (the 2021 European Association of Urology model and the American Urological Association/Society
+    of Urologic Oncology system) and tissue and urinary molecular classifiers have
+    improved progression stratification, although recurrence prediction remains weak
+    and most models underestimate event rates. The most consequential advance has
+    been minimal residual disease (MRD) detection by circulating tumor DNA (ctDNA):
+    IMvigor011 provided the first level 1 evidence that ctDNA can molecularly direct
+    adjuvant immunotherapy after radical cystectomy, and TOMBOLA, RETAIN, and related
+    trials are extending this paradigm. In advanced disease, immunotherapy-era clinical
+    models offer only incremental gains, whereas antibody-drug conjugate (ADC) target
+    biology together with immunotherapy are emerging as the most effective therapy.
+    SUMMARY: The clinically relevant question is shifting from \"what is the prognosis\"
+    to \"what is the right treatment now, and when should it switch.\" Realizing this
+    will require prospective validation of multimodal models that integrate clinicopathologic
+    factors, molecular subtype, imaging, and - above all - real-time biomarker trajectories."
+  tags:
+    - cancer/MRD
+  status: approved
+  note: ~
+  featured: "2026-12-30"
+  takeaway: "Not a typical article I'd include, but I'm a sucker for reviews that point out the shift towards active precision immunology and the importance of predicting biomarker trajectories."
+- id: "doi:10.1002/cam4.72620"
+  doi: "10.1002/cam4.72620"
+  pmid: "43254979"
+  title: "The Effects of Exercise on Glucose Homeostasis and Circulating Tumor DNA
+    in Colorectal Cancer: A Randomized Trial."
+  authors: "Compton SLE, Cho E, Tice AL, Tejani MA, Zakari A, Spielmann G, et al."
+  source: "Cancer Med"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1002/cam4.72620"
+  published_date: "2026-12-30"
+  ingested_date: "2026-12-30"
+  abstract: "BACKGROUND: Exercise reduces the risk of cancer recurrence and death
+    in colorectal cancer patients. The mechanisms by which exercise alters disease
+    outcomes remain uncertain, but may include glucose homeostasis, because prediabetes
+    and diabetes are risk factors for cancer recurrence and death in this population.
+    METHODS: This exploratory secondary analysis utilized a trial of stage I-III colorectal
+    cancer patients randomized to 12 weeks of aerobic exercise or a control group.
+    Glucose homeostasis was assessed using a 120-minute 75 g oral glucose tolerance
+    test (OGTT), and the area under the concentration curve (AUC) and the Homeostatic
+    Model Assessment for Insulin Resistance (HOMA-IR) were calculated. Circulating
+    tumor DNA (ctDNA) was quantified using ultra-low-pass whole genome sequencing.
+    RESULTS: This analysis included 52 participants with available data. Four participants
+    self-reported diabetes at enrollment. Based on fasting glucose at baseline, 37
+    participants (71%) had normoglycemia, nine (17%) had prediabetes, and six (12%)
+    had diabetes. Baseline glycemic status modified the effect of exercise (p < 0.05).
+    Among participants with prediabetes at baseline, exercise reduced glucose AUC
+    (p < 0.001), insulin AUC (p < 0.001), and HOMA-IR (p < 0.001) compared with control;
+    these effects were not observed among participants with baseline normoglycemia
+    or diabetes. Among participants with prediabetes at baseline, exercise reduced
+    ctDNA (p = 0.038) compared with control; this effect was not observed among participants
+    with baseline normoglycemia or diabetes. CONCLUSION: Prediabetes and diabetes
+    are common and often undiagnosed in colorectal cancer patients. This exploratory
+    analysis may help inform understanding of the mechanisms by which exercise reduces
+    cancer recurrence and death in colorectal cancer patients. TRIAL REGISTRATION:
+    ClinicalTrials.gov identifier: NCT03975491."
+  tags:
+    - cancer/MRD
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1177/14230380261519163"
+  doi: "10.1177/14230380261519163"
+  pmid: "43254964"
+  title: "Factorial screening of enzymatic methylation sequencing protocols for cell-free
+    DNA analysis in plasma."
+  authors: "Uhlig C, Polatoglou E, Mayer Z, Oberhofer A, Bronkhorst A, Uhlig S, et
+    al."
+  source: "Tumour Biol"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1177/14230380261519163"
+  published_date: "2026-12-29"
+  ingested_date: "2026-12-30"
+  abstract: "BackgroundEnzymatic methylation sequencing (EM-seq) provides an alternative
+    to bisulfite conversion for cell-free DNA (cfDNA) methylation analysis with reduced
+    DNA degradation.ObjectiveTo identify which library-preparation, pre-analytical,
+    and sequencing factors affect EM-seq methylation and quality readouts on plasma
+    cfDNA, and to provide preliminary guidance for protocol control.MethodsWe systematically
+    characterize key factors affecting EM-seq performance on cfDNA from blood plasma:
+    (1) library-prep factors like DNA input, post-ligation and post-PCR bead ratios,
+    different denaturation agents, protocol variants, and spike-in lot; (2) pre-analytical
+    factors like collection tubes with and without preservation reagent, storage delay,
+    hemolysis, manual and automated DNA extraction methods; and (3) sequencing chemistry.ResultsFive
+    of the eleven screened factors had a detectable, directional effect. Detected:
+    automated EZ2 yielded 3-4 pp lower global CpG methylation than manual CNA, with
+    larger differences at more highly methylated CpG sites; higher post-PCR bead ratio
+    enriched shorter fragments (short/mononucleosome ratio +0.27, fragment peak about
+    1 bp shorter, mapping rate +3.1 pp); formamide raised non-CpG CHG/CHH methylation
+    by about 0.3 pp versus NaOH, with CpG unchanged; longer storage (3 d vs 1 h) raised
+    mapping rate (+1.1 pp) and lowered M-bias range; Streck tubes raised pUC19 methylation
+    retention versus EDTA (+0.35 pp). Not detected: DNA input, post-ligation bead
+    ratio, protocol variant, spike-in lot, and hemolysis. Global CpG methylation did
+    not differ between standard sequencing-by-synthesis (SBS) and XLEAP-SBS chemistry
+    (p = 0.97).ConclusionsAmong the factors screened, extraction kit and post-PCR
+    bead ratio showed the largest observed effects on cfDNA EM-seq output and are
+    candidates for targeted follow-up of shorter cfDNA fragment enrichment."
+  tags:
+    - fragmentomics/methylation
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.clml.2026.12.003"
+  doi: "10.1016/j.clml.2026.12.003"
+  pmid: "43254649"
+  title: "Circulating cell-free tumor DNA analysis identifies therapy-related myeloid
+    neoplasms in heavily pre-treated multiple myeloma patients."
+  authors: "Kwarteng R, Kong YX, Ringkowski S, Talam S, Ling J, Yang S, et al."
+  source: "Clin Lymphoma Myeloma Leuk"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.clml.2026.12.003"
+  published_date: "2026-12-10"
+  ingested_date: "2026-12-30"
+  abstract: "BACKGROUND: Therapy-related myeloid neoplasms (t-MN) are rare but serious
+    complications of cytotoxic therapy, and tools to identify patients at increased
+    risk are lacking. Circulating cell-free DNA (cfDNA) sequencing is a non-invasive
+    approach for genomic profiling; however, clonal hematopoiesis (CH) can confound
+    interpretation of cfDNA findings. We hypothesized that cfDNA sequencing could
+    simultaneously detect myeloma-associated and CH-derived variants, providing a
+    non-invasive strategy to monitor clonal evolution and assess t-MN risk in heavily
+    pre-treated multiple myeloma (MM) patients. PATIENTS AND METHODS: We performed
+    targeted sequencing of plasma cfDNA samples from 39 heavily pre-treated patients
+    with relapsed/refractory myeloma (RRMM) undergoing clinical evaluation at Royal
+    Prince Alfred Hospital, Sydney, Australia. Participants were prospectively enrolled
+    irrespective of disease status, treatment stage or response. The cohort also included
+    four patients with pre-malignant monoclonal gammopathy of undetermined significance
+    (MGUS) and five with newly-diagnosed myeloma (NDMM). Matched bone marrow and peripheral
+    blood samples were available in a subset of patients for comparative genomic analyses
+    and variant interpretation. RESULTS: Myeloid/CH-associated mutations predominated
+    in cfDNA from 50% of heavily pre-treated patients. In patients who subsequently
+    developed t-MN, BM mutations were generally concordant with variants detected
+    in cfDNA. Serial cfDNA monitoring identified emerging myeloid variants prior to
+    t-MN diagnosis in selected patients. CONCLUSION: These findings demonstrate that
+    targeted cfDNA sequencing can detect both myeloma- and CH-associated variants
+    and may provide a non-invasive approach for monitoring clonal evolution in heavily
+    pre-treated MM patients. Further investigation is warranted to determine its utility
+    in risk stratification and early detection of therapy-related myeloid neoplasms."
+  tags:
+    - cancer/MRD
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: "A useful biomarker (like cfDNA in this analysis of myelomas) should track benefit and worsening associated with therapy--not just helping to guide active therapeutic strategies, but to also identify poor treatment strategies and their complications writ large."
+- id: "doi:10.1016/j.healun.2026.12.014"
+  doi: "10.1016/j.healun.2026.12.014"
+  pmid: "43254121"
+  title: "Donor-derived cell-free DNA as a biomarker for lung allograft function:
+    Population-level kinetic relationships with spirometry and lung allograft dysfunction
+    events in adult lung transplant recipients."
+  authors: "Shaver CM, Levine DJ, Hays SR, Aryal S, Arcasoy SM, Byers DE, et al."
+  source: "J Heart Lung Transplant"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.healun.2026.12.014"
+  published_date: "2026-12-29"
+  ingested_date: "2026-12-30"
+  abstract: "BACKGROUND: Donor-derived cell-free DNA (dd-cfDNA) identifies acute molecular
+    injury to the lung allograft and may be associated with early chronic lung allograft
+    dysfunction (CLAD) and death after lung transplantation (LTx). While individual
+    dd-cfDNA values provide valuable information, the trajectory of dd-cfDNA post-LTx
+    may also be associated with outcomes such as changes in spirometry and clinically
+    meaningful lung allograft dysfunction (LAD) events. We evaluated associations
+    between dd-cfDNA kinetics, spirometric trajectories, and LAD events. METHODS:
+    The AlloSure Longitudinal Assessment and Metagenomics Outcomes (ALAMO) registry
+    is the largest prospective, multicenter, observational study of adult LTx recipients
+    (LTR) tested with donor-derived cell-free DNA (AlloSure, CareDx, Brisbane CA)
+    over a three-year period. We applied latent class mixed-effect models to identify
+    dd-cfDNA trajectories and their association with spirometric changes and LAD events.
+    LAD events were defined as ≥ 10% FEV1 decline test-over-test (LAD-10%), or ≥ 20%
+    decline in FEV1 with or without ≥ 20% decline in FVC from ISHLT CLAD baseline
+    (LAD-20%). RESULTS: The ALAMO registry enrolled 535 LTRs (411 bilateral, 124 single)
+    with 5926 dd-cfDNA results. Latent class analyses identified three distinct dd-cfDNA
+    trajectories in both bilateral and single LTRs, with uniquely different population-based
+    spirometry trajectories. Additionally, we found that as molecular injury burden
+    increased, as described by dd-cfDNA latent class pattern, the proportion of LTRs
+    with LAD events and mortality also increased. CONCLUSIONS: Analysis of longitudinal
+    dd-cfDNA results after lung transplant identified that at the population level,
+    distinct dd-cfDNA trajectories for both single and bilateral LTRs are associated
+    with clinically meaningful changes in spirometry and proportion of LTRs with LAD
+    events or mortality. Serial dd-cfDNA assessment allows for the determination of
+    unique spirometric trajectories which may provide insights into molecular risk
+    phenotypes of individual LTRs."
+  tags:
+    - transplant
+    - infectious disease
+  status: approved
+  note: ~
+  featured: "2026-12-30"
+  takeaway: "I love a good latent class trajectory. Here it might boil down to a simpler association however, and a cool one in terms of distance of association: dd-cfDNA and spirometric changes associated with graft failure being linked!"
+- id: "doi:10.1016/j.clgc.2026.102728"
+  doi: "10.1016/j.clgc.2026.102728"
+  pmid: "43253672"
+  title: "Predicting Progression Using Tumor-Informed Circulating Tumor DNA in Patients
+    Treated Surgically for Upper Tract Urothelial Carcinoma."
+  authors: "Arbuiso A, Korn P, Cheaib J, Rivera-Lopez C, Vlachou E, Patel S, et al."
+  source: "Clin Genitourin Cancer"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.clgc.2026.102728"
+  published_date: "2026-11-30"
+  ingested_date: "2026-12-30"
+  abstract: "OBJECTIVES: Circulating tumor DNA (ctDNA) is useful for prognosis in
+    urothelial cancer, but its role in upper tract urothelial carcinoma (UTUC) remains
+    underexplored. Herein, we assessed association between ctDNA and progression-free
+    survival (PFS) among patients with UTUC at our institution. METHODS: We identified
+    37 patients who underwent surgery for UTUC between October 2022 and April 2026
+    with ≥ 1 post-operative ctDNA assessment using a commercial ctDNA platform prior
+    to progression or initiation of adjuvant therapy. Detectable tests were defined
+    as any value > 0 MTM/mL. The primary outcome was PFS from surgery. Progression
+    was defined as radiographic evidence of new lymph node or distant metastasis or
+    death. The association between detectable ctDNA and PFS was assessed with Cox
+    proportional hazards regression. An ROC analysis was utilized to investigate whether
+    ctDNA could improve prediction of UTUC recurrence. RESULTS: Among 37 patients
+    with post-operative ctDNA measurements, 14 (37.8%) had detectable ctDNA. Detectable
+    ctDNA on first post-operative test was associated with shorter PFS (5.0 months
+    vs. NR for undetectable ctDNA, P < .01). Univariable analysis revealed detectable
+    ctDNA was associated with higher risk of progression (HR 6.4, 95% CI, 2.0-21.2).
+    ROC curves incorporating ctDNA assessment exhibited a numerically higher AUC than
+    those based solely on clinical variables, though not statistically significant
+    (AUC 0.83 vs. 0.67). Limitations include small cohort, retrospective design, and
+    exclusion of patients with stage (y)pT0 disease, as tissue was required to generate
+    ctDNA assays. CONCLUSIONS: Post-operative ctDNA levels may serve as an early biomarker
+    for progression for patients with localized UTUC and may inform adjuvant strategies."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.18.775168"
+  doi: "10.64898/2026.12.18.775168"
+  pmid: ~
+  title: "Serum-Derived DNA Methylation-Based Liquid Biopsy Supports Classification
+    Across Multiple Central Nervous System Tumor Types"
+  authors: "Done B, Herrgott GA, Snyder J, Powell CLE, Thomas B, Nelson K, et al."
+  source: "bioRxiv"
+  source_type: "preprint"
+  via: "biorxiv:bioinformatics"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.18.775168v1"
+  published_date: "2026-12-30"
+  ingested_date: "2026-12-30"
+  abstract: "Introduction: Central nervous system (CNS) tumors encompass biologically
+    diverse entities that may share clinical, imaging, and histopathological features,
+    posing diagnostic challenges with important implications for patient care. Tissue-based
+    DNA methylation profiling has improved molecular classification of CNS tumors;
+    however, whether analogous information can be recovered from circulating cfDNA
+    remains an area of active investigation. In this study, we developed a serum-based
+    DNA methylation classifier to discriminate multiple CNS tumor types and evaluated
+    whether liquid biopsy-derived methylation signatures capture biologically meaningful
+    tumor-associated information. Methods: Genome-wide DNA methylation profiling was
+    performed on serum-derived liquid biopsy (LB) samples (Infinium MethylationEPIC
+    v1.0) from patients with CNS tumor classes, including glioma (n=109), meningioma
+    (n=81), ependymoma (n=23), and pituitary tumors (n=14), representing biologically
+    distinct CNS tumor entities selected based on sufficient sample availability in
+    our institutional tumor bank to support classifier development. A 4-class random
+    forest classifier was developed using tumor-specific differentially methylated
+    probes and evaluated through repeated stratified 5-fold cross-validation. A 5-class
+    classifier incorporating controls from healthy individuals and non-CNS tumor categories
+    was similarly assessed. The cross-specimen generalizability of the resulting 200-CpG
+    LB signature was evaluated by training a separate classifier in an independent
+    tumor tissue cohort following cross-platform harmonization. Biological relevance
+    of the resulting methylation signatures was explored through pathway enrichment
+    analysis, integration of methylation and gene expression using ELMER to identify
+    candidate regulatory CpG-gene relationships, and methylation-based deconvolution
+    to estimate tumor- and non-tumor-derived cfDNA contributions. Results: The 4-class
+    LB classifier achieved a median accuracy of 90.3% over 100 repeats of 5-fold cross-validation
+    (IQR: 89.9-90.7; median Cohen's {kappa}: 0.844), demonstrating tumor-specific
+    methylation signatures can be detected in blood samples from patients with CNS
+    tumors. Application of the resulting 200-CpG LB signature to an independent tumor
+    tissue cohort showed clear separation of the four tumor classes, and a separate
+    classifier trained using these features achieved high classification performance
+    (accuracy = 96.6%, {kappa} = 0.949), supporting the biological relevance and generalizability
+    of the LB signature. The clinically oriented 5-class comprehensive model, incorporating
+    controls and non-primary CNS tumors, achieved a median accuracy of 90.7% (IQR:
+    90.5-91.1; median {kappa}: 0.859) across repeated stratified 5-fold cross-validation.
+    Gene set enrichment analysis demonstrated that genes linked to the methylation
+    signature were enriched in biologically relevant cancer- and CNS-associated pathways.
+    Conclusion: Serum cfDNA methylation profiling supported simultaneous classification
+    of multiple CNS tumor types and captured tumor-associated DNA methylation signatures
+    that were concordant with independent tissue-based patterns. These findings demonstrate
+    that circulating cfDNA contains sufficient tumor-associated DNA methylation information
+    to enable multiclass molecular classification and establish a foundation for the
+    continued development of liquid biopsy as a complementary, noninvasive approach
+    for CNS tumor classification."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: approved
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.29.26371187"
+  doi: "10.64898/2026.12.29.26371187"
+  pmid: ~
+  title: "CAMPfier: A Plasma-based Logistic Regression Model for Cyclin E1 Amplification
+    Detection in High-Grade Serous Ovarian Carcinoma"
+  authors: "Hoang T, Yeung M, Huang D, Tjoeka L, Manoj C, Karapanos K, et al."
+  source: "medRxiv"
+  source_type: "preprint"
+  via: "medrxiv:oncology"
+  url: "https://www.medrxiv.org/content/10.64898/2026.12.29.26371187v1"
+  published_date: "2026-12-30"
+  ingested_date: "2026-12-30"
+  abstract: "Cyclin E1 (CCNE1) amplification is associated with homologous recombination
+    proficiency, primary platinum resistance, and poor prognosis in high-grade serous
+    ovarian cancer (HGSC). Identification of patients suitable for CCNE1-targeted
+    trials currently requires tumor tissue, which often is limited to a single timepoint,
+    and may not capture tumor heterogeneity. To address this gap, we developed CAMPfier,
+    a logistic regression model, to detect CCNE1 amplification from shallow whole-genome
+    sequenced cell-free DNA (cfDNA). A cohort of 56 plasma samples from 44 HGSC patients
+    with tissue-confirmed CCNE1 status was used for the training and cross-validation
+    of CAMPfier, which achieved a sensitivity of 84% and specificity of 88%. We demonstrate
+    that CAMPfier offers a clinically scalable and non-invasive alternative to tumor
+    tissue testing for patient stratification in CCNE1-targeted trials."
+  tags:
+    - cancer/MRD
+  status: rejected
+  note: ~
+  featured: ~
+  takeaway: ~
