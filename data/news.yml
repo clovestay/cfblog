@@ -2335,3 +2335,335 @@
   note: ~
   featured: ~
   takeaway: ~
+
+# --- ingested 2026-12-26: 18 item(s) ---
+- id: "title:82698e661be5"
+  doi: ~
+  pmid: ~
+  title: "Liquid biopsy predicts cancer progression months before imaging tests"
+  authors: ~
+  source: "Medical Xpress"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ0xhZVJ0Y28ycHdCSUI4ZUNTdVJHSkZoTU5BRTZlY1ZXdmk4VVpERngwSlNYdFhDTEtQaHN2eDJYaWZpdl9nUk9Ecm9hTzFHR0YtaGotVUVhLS0yb0liYk1wem9PWm81Mk9jelduTDN1UFJtSHoxYnFKTTBuM3ljRG0xa3pXdw?oc=5"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:97b5de1124ea"
+  doi: ~
+  pmid: ~
+  title: "Liquid Biopsy to Guide Dose Selection in Early-Stage Cancer Drug Trial"
+  authors: ~
+  source: "Clinical Lab Products"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnFRczRRWGhqaU4tVENuZzltSUZzdDRwTVUzRE1MS2JSTW4tYk5KVVVOdU9uTW5IdURBNEZEZEpVTURhM0F6bmlzZTRBNUtyMHN2M1dUNzhzNnR3WHFOVUFyR3Z3UkFlWXZiMHJWRWZZSGpEdE05TWl6Z3RXbGNwRzl0YzdNNHp4UDZaVVRXWGJrVW5aM0Z6aHk4Mk85U0xhamwtLVA1dDFwUQ?oc=5"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:3e86b4cc0312"
+  doi: ~
+  pmid: ~
+  title: "Fragmentomics Made Strides as Clinical Biomarker in 2026, Supported by Multiomics,
+    AI"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV08zT3Z2T0c5MDJxOEdSOUFETmlMTW1VTUxVV3FCbE9NaVhJN3J4dGRZQjBpdTdhLThFdEZwUy1pVkNMbDY2X0RYT2VSbHN5QTdTVThGWGFxQ2o3aG1jdUhkZnNwOGF3akM1NmxkSXRZNldWNEgtM0RBa2U4Mm8wbWJXN055TnpCdFBiNVpB?oc=5"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:0755044dbdc5"
+  doi: ~
+  pmid: ~
+  title: "Biomarker Test May Catch Deadly Pancreatic Cancer Sooner"
+  authors: ~
+  source: "Medscape"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3dPNkMyczUwbVNlYVBkSzRqbEswVE85ck1FanNFTHY4dHM0NXhmbDB6MUV3a3V1czdDQzFFcUpxZXltTm42YmNyNlRYckpOSndPbXhGTWVvTDcwajByY25LRFJpd204WlRNR2VnR3pkRUtEVGItWWhtQjVrVDVqcENWbXhOUXRnRnNPZHREM01YQ2lKTWhLSExXczZDTHdOTFlVMGVlNjBaUQ?oc=5"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:74f33c154605"
+  doi: ~
+  pmid: ~
+  title: "Cancer Dx Company Helio Genomics Going Public in SPAC Transaction Valuing
+    Firm at $480M"
+  authors: ~
+  source: "GenomeWeb"
+  source_type: "news"
+  via: "googlenews:liquid-biopsy"
+  url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkdVbTdyeG9TT0ZidjRXNGRsbUlmNnJrTjBqVEVRM2xKWHlhcloyVVJtTGdlWGQxVnQ4OUxLT1hfUlpzMXU3WGRRTjRPQVRQN2lEbEtEcC1qRGdnM2xoNUh5VnRkMHBvNXpPNTB5NXYtZHhhVjFTRjh1aFplUk9Ud2xFZDJHYWxxeWE0LTFfbEhMYllyeUdtLQ?oc=5"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:295558fd648e"
+  doi: ~
+  pmid: ~
+  title: "High-Risk Early-Stage Breast Cancer Imaging Biomarkers and ctDNA Predict
+    Neoadjuvant Therapy Response"
+  authors: ~
+  source: "The ASCO Post"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcnFiZG8tMVlrcXpYYUJpcGNRc0F6bDlNX0FFY05Id1RxZHk1bnRrU2JKalR4bVprelJzYkhndjNYZW9zUnhmNWdwaWZLS3ZTblhWMmI1VGYzVUYtRURBLV92aVFPSHlMblRlQ3JxX0NhTndEeUZIVmh0ZkFzMjRibU4wNTlTb3FhdGNlWnFpUEpWUUpvOTdzVlFQellPTXZrQ3JXLWluLUwwb2g5WGEzQV9MYjBuenp0SE9jXzRQTzdEQUhwV1g4YXlNcmJKREFmeERiNElVWXZoMnJzbnBqaWlWakpMSE41Xy12eURDSWdmTWc?oc=5"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d82a67cad22a"
+  doi: ~
+  pmid: ~
+  title: "NCCN Expands ctDNA MRD Testing Guidance in DLBCL and Pancreatic Cancer"
+  authors: ~
+  source: "Targeted Onc"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVZRUUxHZ0w1RXBRV25BSGRxVTRLVDZmVE9ZS211SlZiRVpYMmVmUWptS29ZNUxBMEpFb05RTXNrT1B0M0NydE5tTmxzVENnbG82enI5Qkd0QURyRUlDcVJqM1Bob0JnX2l0Q1Nia0NQSHZqa212d3c5WVV5amtyM29zUlVtOW5mcEx2ME1jSVd5UlNw?oc=5"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:2cae1b53342e"
+  doi: ~
+  pmid: ~
+  title: "NCCN Guidelines Expand ctDNA MRD Testing in B-Cell Lymphoma and Pancreatic
+    Cancer"
+  authors: ~
+  source: "CancerNetwork"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGF6U29oYUtuckRNbzFLMDh0Sk5FWTRFX1Z3TldRankwUkxZc25xb2JVclREaVNySGxyV3hVMWFBa1ZuV2ZPVjhPU0NBOVRkZlNCZTU4R3oxaWdXQzQtMEhzOVpnbmQ4ZmhCdWh0RFZ4RkQwQVhveGozYW11c3dRc1ZHZUtMdHVMWi1WZ3R1elN6d2h1Y1NzRnRlbTBKOHRLQjd2S1kwS2p6QXB1VEZxX3NfcU1pcG8?oc=5"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:12c6feb5b3a6"
+  doi: ~
+  pmid: ~
+  title: "NCCN Expands Role of Tumor-Informed ctDNA-MRD Testing in Guidelines for
+    Lymphoma and Pancreatic Cancer"
+  authors: ~
+  source: "BioSpace"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUWpuTjc2d1dMWHhyTFpTWHZwYllXRGNKdVp3ZFZQZDY3aTVnZHpwZERkRGlVWmJPYzVNUExWR3M5Tk5CTnE2bzRCamhWWlRvZHJSR1VJdjFDaGsxRzQ2Yy1nN2liSnI3RlRCREQzVGI3b01jSWdWOHJWVDNWX2FLTzY3MDRmN01oRXE1WTgxNHViOGlJcmVIbG54VjdFNV9MOS1uZ0FuZjBhRkl4X3JhZTlidEtic19nOENTaGRRQkhhUHIyVnZNR2JfOFNjQ2hVa3UzQ1d4ckVJUQ?oc=5"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ab24e3a71887"
+  doi: ~
+  pmid: ~
+  title: "Dr Callahan on HER2-CR Data and the Clinical Role of ctDNA Testing in HER2+
+    Metastatic Breast Cancer"
+  authors: ~
+  source: "OncLive"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVHZ3ZRdko2WDJaOTY5dmRNS0tmaGJzcVZuVEdJMmY5amFtcFhKRXVhc1R0Vk1NeENMUm50ZHdlUHRlNGF3Y05EWlRBclpSNjFSZGFlWnVMVVFHb2JMU0hZdUpHTEp4Z3ZsTEZDdTdIZTBRTkRMU2VLQlhxdWdUZlNPanVqUnA1M0l1TzRuNHd3LXAwTkF4S0F1QkNKQloyV3pnclA3ZTRNUERpTEEtTjZoU3B6dWJnempjTW9tV3ZUM091a2Vz?oc=5"
+  published_date: "2026-12-24"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a0a699a7646d"
+  doi: ~
+  pmid: ~
+  title: "ctDNA Global Availability Discussion and Closing Remarks"
+  authors: ~
+  source: "OncLive"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlI3UTVWdV8yRGlDS0R5S3d1VGtteHpwejZNOHhnZjBScktXV2dVaWdjT3pQcGFOVnRMdXM2dnF0UFhYT0JMeU1QclZwbWVZZWFvd1NwajRzU2pjY0RSR3I3am9qQ1YyVHg4SnFrYzE3azhrbmN4Vml5MVduNVFXT1ZxTEh4OTEtck0tQ1N3?oc=5"
+  published_date: "2026-12-24"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:a3a1d329860a"
+  doi: ~
+  pmid: ~
+  title: "Explaining and Scheduling MRD Testing for Patients"
+  authors: ~
+  source: "OncLive"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkNfajhQRkcyV2tGcnlaVnpxMkQ3WmtIZS11MFNkZjZya2NxVndwTlh3ZVAzNFZhQ2FfTTM3cGxlT1FhSF9VbGNJdUprelcyZmEtazhnTnRkeTM4RzZua2RCUGZUQnZEc1YwNXBPZFg4VkJUT2dCdDFkM3B6WmNPemFUVFpwZw?oc=5"
+  published_date: "2026-12-26"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:80b89f585342"
+  doi: ~
+  pmid: ~
+  title: "The Top Bladder Cancer News of 2026"
+  authors: ~
+  source: "Targeted Oncology"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FTGlmaUltSDgyZ1ZpVTYyTzJrV3lwbC1QUlhtbUlQYXNaRFVSUmwzLU1MZmJia2xraVBSeEF6U01MQURRTjBqeFljeTUxSzlIQ3dpcVNyVkw4aTBsUkFVeXJRZ3A?oc=5"
+  published_date: "2026-12-24"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:d98f3c8ac61a"
+  doi: ~
+  pmid: ~
+  title: "Biomarkers in RCC: The need for prospective validation"
+  authors: ~
+  source: "Urology Times"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3B3NUpHR0x3SG9CeW0zeUFtNDlTbDRSb1hnVGVqZTEwWHlDX3hJREVMN25EdzUteTFhY3ZxWkFrQlhjSVFGZTBBQTJ4aGU1M3ZkdnFCLXcxd1IxbVQzYTFCdHJVUzExcXpKVC1rMjZSUlFyTFNyTlNQZEp4S0FlQmNmZzBWZmdsNm8tZWRYMkk?oc=5"
+  published_date: "2026-12-22"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:003a325b207b"
+  doi: ~
+  pmid: ~
+  title: "ADC Sequencing and Stopping HER2 Therapy: Highlights From SABCS 2026"
+  authors: ~
+  source: "Oncology News Central"
+  source_type: "news"
+  via: "googlenews:ctdna"
+  url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnlORXFYb2Q0MEY1Ym9MWk0xZVBadklwZWFMaFR4ZkhKSDllNTFNdXZfenJWSFFMZGUtMTRvelNTMTUtckU0bFExbjhqeElETHFaT1VaVklqTVNoSDFrNjBKMm9VQ3JneEdRZ1BwaUR3S0dwcGMwb0ZURTU4QVowWVltWUhmbDZ3UDZhWHhkZC1aUldlejA3aXFNVVFGY0F0LXptOVRqR3d5SklOWWNWYjZsY2tJZUM4Tk5FQlhUdkU?oc=5"
+  published_date: "2026-12-23"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:9db7fe5d8ef0"
+  doi: ~
+  pmid: ~
+  title: "Natera MCED Blood Test Earns FDA Breakthrough Device Designation"
+  authors: ~
+  source: "Targeted Oncology"
+  source_type: "news"
+  via: "googlenews:cfdna"
+  url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWndaekZvWkJRekl3WmVhSjVtMEp0REhUazVZYW9FNHlfZDZfclFST2RkSnExODVhbFNJSm1MbC0zclFKMUJOSTZBOVl6cW91WjJJdzNPWnBXUHhpckRaWkFiUlljY1JkelA0bGdsWjRqeGpXWTFXSFdzUExhSDhuR2h6ZExWaVlhWjJ3a0RLUkZ4RlYwZ2lCTjZmTjU3bkdCd2tEcDJWOUg4QQ?oc=5"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:eca6a0ffaa5c"
+  doi: ~
+  pmid: ~
+  title: "ASH 2026 Multiple Myeloma Highlights: Bispecifics, CAR T, and Early Intervention"
+  authors: ~
+  source: "Medscape"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMingFBVV95cUxQVlRHT1Fib0lnTmJNWXgtaGE3NUtjUDJwNmQxaWdzSGlCaWN1WXVaa3A3bE5vVV9tajRwQXpkUDZpcm1NaERfSUJqT1NSY2FSZkZtMEhrRWdNQ3g4QjQ5cGxaOEVfeVJhMmRrclhoWDlkRk1sR3hNem53a2ZfMGh5RnZEdFJFeVRNZ2M3czNCdDlQYXNWa2dfV3FmUEhtUQ?oc=5"
+  published_date: "2026-12-21"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - other
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "title:ba3072bb10d3"
+  doi: ~
+  pmid: ~
+  title: "INTerpath-005 Trial Meets Interim Expansion Criterion in Urothelial Cancer"
+  authors: ~
+  source: "OncLive"
+  source_type: "news"
+  via: "googlenews:mrd"
+  url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaFlWbmRPQ1dEWU1aNUF0bG5jOFlQR0plUF9hMVNTMG55S3NqRTZGc19Ja0ZHMzVVV25hdGRRTEx3TUhjRmJOUmlhWml0SmJaR2lUTTA0UjlVS3cyaTRaa3MzRXVCR2xSeFp5OGIyUzg3M2l2MW0xbTlqalh3OWRyZVA2NlBrdXhESlZEX3JVR2NvejgzQUpQVXVucGEyMTNfNXF0dEl3?oc=5"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-26"
+  abstract: ~
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
