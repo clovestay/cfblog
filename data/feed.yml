@@ -6803,3 +6803,370 @@
   note: ~
   featured: ~
   takeaway: ~
+
+# --- ingested 2026-12-31: 6 item(s) ---
+- id: "doi:10.21037/tlcr-2026-1257"
+  doi: "10.21037/tlcr-2026-1257"
+  pmid: "43261582"
+  title: "Integrated contrast-enhanced CT habitat radiomics, circulating tumor DNA,
+    and clinical features for predicting early postoperative recurrence in non-small
+    cell lung cancer."
+  authors: "Jiang X, Jiang W, Li F, Chen J, Deng M, Wei H, et al."
+  source: "Transl Lung Cancer Res"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.21037/tlcr-2026-1257"
+  published_date: "2026-11-23"
+  ingested_date: "2026-12-31"
+  abstract: "BACKGROUND: Accurate postoperative recurrence risk stratification remains
+    challenging in patients with resected non-small cell lung cancer (NSCLC), because
+    conventional clinicopathological factors incompletely capture residual disease
+    burden and spatial intratumoral heterogeneity. This study aimed to develop and
+    internally validate multimodal prognostic models integrating contrast-enhanced
+    computed tomography (CT) habitat radiomics, whole-tumor radiomics, clinical features,
+    and postoperative circulating tumor DNA (ctDNA) for predicting early recurrence
+    after NSCLC resection and to explore the incremental prognostic value of habitat
+    radiomics. METHODS: This retrospective study included 119 patients with NSCLC
+    treated with curative-intent resection who underwent preoperative contrast-enhanced
+    CT and postoperative ctDNA testing at 3-8 weeks. Voxel-wise clustering generated
+    three intratumoral habitats per tumor. Radiomic features compliant with the Image
+    Biomarker Standardization Initiative (IBSI) were extracted from whole-tumor and
+    habitat regions. A unified 5-fold cross-validation framework was used for all
+    clinical, radiomics, ctDNA, and late-fusion Cox models. Performance was assessed
+    using Harrell's concordance index (C-index), time-dependent areas under the receiver
+    operating characteristic (ROC) curve (AUCs), calibration, Brier scores, decision
+    curve analysis (DCA), and Kaplan-Meier stratification. Model interpretability
+    was examined using SHapley Additive exPlanations (SHAP) values and correlation
+    analyses. RESULTS: During a median follow-up of 803 days, 25 patients (21.0%)
+    experienced recurrence. In pooled out-of-fold (OOF) validation, the clinical-habitat-ctDNA
+    model achieved the numerically highest C-index (0.769) and a 2-year AUC of 0.793,
+    compared with 0.757 and 0.758, respectively, for the clinical-ctDNA model. No
+    pairwise differences in time-dependent AUCs remained statistically significant
+    after false discovery rate (FDR) adjustment. Paired bootstrap decision-curve analysis
+    showed no consistent incremental net benefit (NB) from adding radiomics to the
+    clinical-ctDNA model. Additional stability analyses revealed variability in radiomic
+    feature selection. CONCLUSIONS: Contrast-enhanced CT-derived habitat radiomics
+    may complement clinical features and postoperative ctDNA for recurrence-risk prediction
+    after NSCLC resection. However, its incremental predictive and clinical value
+    over the simpler clinical-ctDNA model was not established. Independent multicenter
+    validation is required to assess reproducibility and determine its clinical utility."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.jlb.2026.100697"
+  doi: "10.1016/j.jlb.2026.100697"
+  pmid: "43261241"
+  title: "Pretreatment cfDNA methylation profiles are associated with durable therapeutic
+    benefit in castration-resistant prostate cancer."
+  authors: "Dutta S, Dozmorov M, Kohli M, Teply BA, Datta K"
+  source: "J Liq Biopsy"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.jlb.2026.100697"
+  published_date: "2026-12-18"
+  ingested_date: "2026-12-31"
+  abstract: "Therapeutic responses in castration-resistant prostate cancer (CRPC)
+    are highly heterogeneous, reflecting underlying genetic and epigenetic alterations.
+    Although established biomarkers, including circulating tumor cell counts, androgen
+    receptor (AR) alterations, and homologous recombination repair defects, provide
+    clinical guidance, they incompletely capture the molecular heterogeneity influencing
+    treatment outcomes. Circulating cell-free DNA (cfDNA) methylation profiling offers
+    a minimally invasive, complementary approach to identify tumor-associated epigenetic
+    signatures linked to disease progression and therapeutic response. Here, we conducted
+    an exploratory pilot study to assess whether pre-treatment cfDNA methylation profiles
+    are associated with any clinical benefit following first-line metastatic-CRPC
+    therapy. Plasma samples were collected from 13 patients with disease progresses
+    despite androgen deprivation therapy (ADT) and are immediate candidates for first-line
+    mCRPC-directed therapy. Our results suggest that pre-treatment of cfDNA methylome
+    profiling carries a distinct methylation signature associated with the clinical
+    benefit in patients with mCRPC. We identified 14,792 differentially methylated
+    CpG sites (FDR < 0.01) covering 628 protein coding genes across the groups. Notably,
+    HOXA2, E2F2, ZNF709, and ZFP2 along with multiple genes involved in many neuroactive
+    ligand-receptor signaling pathways, exhibited increased methylation in patients
+    with durable clinical benefit compared with those experiencing early progression.
+    These distinct cfDNA methylation signatures suggest a potential prognostic relevance
+    in mCRPC, warranting further validation in a larger independent cohort. Our results
+    provide proof-of-concept evidence supporting the potential utility of cfDNA methylation
+    profiling as a minimally invasive approach for stratifying patients according
+    to their likelihood of deriving durable clinical benefit from first-line mCRPC
+    therapy."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.jlb.2026.100695"
+  doi: "10.1016/j.jlb.2026.100695"
+  pmid: "43261140"
+  title: "Early integration of ctDNA testing expedites targeted therapy in suspected
+    advanced lung cancer: Results from the QuicDNA pilot study in Wales."
+  authors: "Meissner M, Dodds R, Adams R, Casbard A, Gardner G, Carucci M, et al."
+  source: "J Liq Biopsy"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.jlb.2026.100695"
+  published_date: "2026-12-10"
+  ingested_date: "2026-12-31"
+  abstract: "INTRODUCTION: Timely access to molecular testing is essential in advanced
+    lung cancer, where delays can result in missed opportunities for targeted treatment.
+    This pilot study evaluated whether circulating tumor DNA (ctDNA) testing, implemented
+    at the point of initial radiological suspicion, could accelerate genomic profiling
+    and facilitate earlier initiation of targeted therapy. METHODS: This prospective
+    research study enrolled patients with suspected stage III/IV lung cancer across
+    two sites between July 2023 and April 2024. Participants underwent ctDNA testing
+    before standard-of-care tissue testing. Endpoints included ctDNA-tissue concordance,
+    detection of actionable variants (AVs), turnaround times (TATs), and impact on
+    time to treatment initiation (TTI). RESULTS: Among 117 participants, ctDNA results
+    were available for 115 and tissue genomic results for 69. AVs were detected by
+    ctDNA or tissue testing in 24/115 (21%) and 21/69 (30%) patients, respectively.
+    Concordance between tests was 92.6%. TAT from suspicion of lung cancer to genomic
+    report was 25 days for ctDNA testing compared to 49 days for tissue testing. Among
+    29 participants with AVs, 15 (52%) received targeted therapy, including 11 (73%)
+    whose AV was identified by ctDNA testing. Median TTI was 45 days for patients
+    managed using ctDNA results versus 98 days for those relying on tissue genomic
+    testing. CONCLUSIONS: ctDNA testing enabled earlier genomic results, treatment
+    planning and access to targeted therapy. Implementing ctDNA testing at disease
+    suspicion may accelerate molecular diagnosis and reduce delays in precision oncology
+    care for patients with advanced lung cancer."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.64898/2026.12.03.26369610"
+  doi: "10.64898/2026.12.03.26369610"
+  pmid: "43259795"
+  title: "Analytical and Clinical Validation of HNKlear, a Saliva Liquid Biopsy Assay
+    for Head and Neck Squamous Cell Carcinoma, with Exploratory Clinical Applications."
+  authors: "Qiu Y, Lu L, Halevan A, Lu AY, Allen AK, Doghri Y, et al."
+  source: "medRxiv"
+  source_type: "preprint"
+  via: "pubmed"
+  url: "https://doi.org/10.64898/2026.12.03.26369610"
+  published_date: "2026-12-07"
+  ingested_date: "2026-12-31"
+  abstract: "BACKGROUND: Rigorous analytical and clinical validation represents a
+    critical bottleneck in translating promising molecular biomarkers into robust
+    and reliable diagnostic assays for clinical use. We previously developed HNKlear,
+    a saliva-based liquid biopsy assay for head and neck squamous cell carcinoma (HNSCC)
+    based on DNA methylation at genomic loci encoding microRNAs. This study aimed
+    to validate HNKlear both analytically and clinically and to explore its potential
+    clinical utility. METHODS: Analytical validation included assessments of the limit
+    of detection (LoD), analytical specificity, sample stability under different temperature
+    and storage conditions, precision and reproducibility across runs, instruments,
+    operators, and laboratories, and interference from nine substances potentially
+    present in saliva. Clinical validation was conducted using the previously established
+    and locked algorithm in an independent cohort of 429 participants, comprising
+    223 patients with HNSCC and 206 demographically matched non-cancer controls. Exploratory
+    analyses evaluated the potential of HNKlear for recurrence risk stratification,
+    post-treatment molecular residual disease (MRD) assessment, and recurrence surveillance.
+    RESULTS: The LoD was 1 ng/mL and 2.5 ng/mL in FaDu and UMSCC47 cell-spiking experiments,
+    respectively. No false-positive results were observed in analytical specificity
+    experiments using the nonmalignant oral epithelial cell line OKF6. HNKlear demonstrated
+    sample stability under the evaluated storage conditions, including temperatures
+    ranging from -20°C to 40°C and storage durations of up to 7 days. Intra-run, inter-run,
+    inter-instrument, inter-operator, and inter-laboratory coefficients of variation
+    (CVs) ranged from 0.03% to 4.29% across seven methylation biomarkers. Interference
+    testing demonstrated generally consistent detection in the presence of nine potential
+    interfering substances, with no false-positive results. In the independent clinical
+    validation cohort, HNKlear achieved a sensitivity of 87.0% and specificity of
+    95.1% using the locked algorithm. Exploratory analyses demonstrated significant
+    differences in HNKlear measurements between patients with and without subsequent
+    recurrence, suggested its potential for recurrence risk stratification. Post-treatment
+    HNKlear measurements also showed potential for MRD assessment. In longitudinal
+    monitoring, recurrence was documented in 67.9% (19/28) of HNKlear- positive patients,
+    whereas 95.7% (22/23) of HNKlear-negative patients remained without documented
+    recurrence. CONCLUSIONS: HNKlear demonstrated robust analytical performance and
+    high diagnostic accuracy in an independent clinical cohort, supporting its potential
+    as a noninvasive saliva-based diagnostic assay for HNSCC. Exploratory findings
+    suggest applications in recurrence risk stratification, MRD assessment and recurrence
+    surveillance, warranting further prospective studies to establish clinical utility."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+    - methods/technology
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1136/gutjnl-2026-340382"
+  doi: "10.1136/gutjnl-2026-340382"
+  pmid: "43258976"
+  title: "Perioperative treatment in resectable hepatocellular carcinoma with lenvatinib
+    plus pembrolizumab: a phase 2 multicentre prospective clinical trial with exploratory
+    ctDNA biomarker analyses."
+  authors: "He T, Zhu X, Yang Z, Zhou S, Wang Z, Wang K, et al."
+  source: "Gut"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1136/gutjnl-2026-340382"
+  published_date: "2026-12-30"
+  ingested_date: "2026-12-31"
+  abstract: "BACKGROUND: Perioperative therapy represents a promising approach for
+    hepatocellular carcinoma (HCC), but biomarkers of treatment efficacy remain limited.
+    OBJECTIVE: The NeoLEAP trial aimed to evaluate the efficacy and safety of perioperative
+    lenvatinib plus pembrolizumab in patients with resectable HCC, and to relate circulating
+    tumour DNA (ctDNA) dynamics to outcomes and underlying mechanisms. DESIGN: NeoLEAP
+    is an open-label, multicentre, single-arm phase II trial in resectable HCC. Patients
+    received three cycles of preoperative lenvatinib plus pembrolizumab, followed
+    by surgical resection and the same regimen postoperatively for up to 1 year. The
+    primary endpoint was major pathological response (MPR). Methylated ctDNA was assessed
+    at baseline (T0), pre-resection (T1) and 1 month post-resection (T2). Whole-exome
+    sequencing, RNA-sequencing and co-detection by indexing (CODEX) analysis of resected
+    tumours explored mechanisms underlying T1 ctDNA clearance. RESULTS: Among 37 patients
+    with pathologically confirmed HCC, 14 (37.8%) patients achieved MPR. The 1-year
+    and 2-year disease-free survival (DFS) rates were 62.2% and 59.5%, and the 1-year
+    and 2-year overall survival (OS) rates were 86.5% and 78.4%, with a manageable
+    safety profile. Among 33 patients with evaluable blood samples, ctDNA clearance
+    was observed in 21 patients at T1 and 27 at T2. Clearance at both timepoints was
+    associated with prolonged DFS and OS. Patients with T1 clearance showed downregulation
+    of Wnt/β-catenin and Notch signalling and suppressed tumour-epigenetic processes.
+    CODEX suggested a more favourable immune microenvironment in T1 clearers. CONCLUSION:
+    Perioperative lenvatinib plus pembrolizumab demonstrated encouraging pathological
+    and survival outcomes in resectable HCC. Dynamic ctDNA provides complementary
+    prognostic information and may suggest distinct tumour biology. TRIAL REGISTRATION
+    NUMBER: NCT05389527."
+  tags:
+    - cancer/MRD
+    - fragmentomics/methylation
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.healthpol.2026.105867"
+  doi: "10.1016/j.healthpol.2026.105867"
+  pmid: "43258142"
+  title: "Developments in prenatal testing and effects on decision-making about termination
+    of pregnancy: A qualitative study with physicians in Germany."
+  authors: "Hempeler C, Faissner M, Braun E"
+  source: "Health Policy"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.healthpol.2026.105867"
+  published_date: "2026-12-17"
+  ingested_date: "2026-12-31"
+  abstract: "BACKGROUND: Prenatal screening and diagnostics raise complex questions
+    about how to respond to findings indicating foetal conditions, particularly as
+    new technologies such as non-invasive prenatal testing (NIPT) become more widely
+    implemented. In Germany, statutory health insurance coverage of NIPT was introduced
+    in 2022 on a case-by-case basis. Yet, empirical evidence on the consequences of
+    this policy change remains scarce. OBJECTIVE: To examine how recent developments
+    in prenatal testing shape physicians' decision-making and counselling processes
+    surrounding termination of pregnancy. METHODS: We conducted semi-structured interviews
+    with 17 physicians experienced in issuing the \"medical indication\", required
+    for access to terminations after the first trimester in Germany. We analysed the
+    data using qualitative content analysis. RESULTS: Participants reported that,
+    despite policy efforts to avoid routinisation, NIPT uptake is widespread in clinical
+    practice while pre-test counselling was described as often inadequate. They described
+    that this leaves many pregnant people insufficiently prepared for complex decisions
+    following prenatal findings, complicating subsequent counselling. According to
+    participants, restricted access to terminations under the medical indication can
+    create time pressure which impedes well-considered decision-making and can lead
+    pregnant people to terminate without confirmatory diagnostics to avoid access
+    barriers. Participants further reported a shift to terminations at later gestational
+    ages, attributed to the length and complexity of new diagnostic procedures, as
+    well as false reassurance from negative NIPT results that may delay further diagnostics.
+    CONCLUSION: The findings highlight that, to avoid unintended negative consequences,
+    expanding access to prenatal testing must be accompanied by adequate pre-test
+    counselling and improved access to terminations."
+  tags:
+    - prenatal
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+
+# --- ingested 2027-01-01: 2 item(s) ---
+- id: "doi:10.1155/crig/2020884"
+  doi: "10.1155/crig/2020884"
+  pmid: "43265001"
+  title: "Partial Trisomy 16 Rescue Producing a Supernumerary Marker Chromosome 16
+    With Favourable Early Childhood Outcome."
+  authors: "Flowers NJ, Murali K, Casey E, Francis W, Burgess A, Pertile MD, et al."
+  source: "Case Rep Genet"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1155/crig/2020884"
+  published_date: "2026-12-31"
+  ingested_date: "2027-01-01"
+  abstract: "Direct evidence of partial trisomy rescue is rare, with few reported
+    cases demonstrating both the trisomic cell line and the resulting small, supernumerary
+    marker chromosome (sSMC). We report a child with a prenatally diagnosed mosaic
+    sSMC derived from chromosome 16, first detected due to a screen-positive prenatal
+    cell-free DNA screening (cfDNA screening) result for trisomy 16 (T16). Chromosomal
+    microarray of DNA extracted from amniotic fluid detected mosaicism for a 28.3
+    Mb chromosome 16p11.1q21.1 duplication, which was confirmed by karyotype analysis
+    in the form of an sSMC. The detection of complete T16 during prenatal cfDNA screening
+    allowed for further studies of placental tissues to show the evolution of the
+    final karyotype in different placental cell lineages. Prenatal genetic counselling
+    for mosaic chromosomal anomalies is challenging as the postnatal phenotype will
+    be influenced by gene content and the tissue distribution of the mosaicism. This
+    prenatal finding was associated with a favourable postnatal outcome at 2 years
+    of age. This case highlights the need for clinicians to consider other uncommon
+    cytogenetic outcomes when counselling patients following a screen-positive cfDNA
+    result for a rare autosomal trisomy. Mosaic prenatal findings can also result
+    in more favourable outcomes than anticipated. Clinical case reports such as this
+    help inform prenatal genetic counselling by broadening the range of documented
+    phenotypic outcomes."
+  tags:
+    - prenatal
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.esmoop.2026.108960"
+  doi: "10.1016/j.esmoop.2026.108960"
+  pmid: "43262976"
+  title: "Distinguishing tumor- from clonal hematopoiesis-derived homologous recombination
+    repair mutations in liquid biopsy: implications for PARP inhibitor use in patients
+    with metastatic androgen pathway modulation-resistant prostate cancer."
+  authors: "Antonarakis ES, Quintanilha JCF, Tukachinsky H, Huang RSP, Schrock AB,
+    Mateo J"
+  source: "ESMO Open"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.esmoop.2026.108960"
+  published_date: "2026-12-31"
+  ingested_date: "2027-01-01"
+  abstract: "BACKGROUND: Clonal hematopoiesis (CH) can confound liquid biopsy results.
+    Using a variant origin prediction (VOP) algorithm, we evaluated the prevalence
+    of CH-derived homologous recombination repair (HRR) mutations, changes in CH prevalence
+    following poly (ADP-ribose) polymerase inhibitor (PARPi) exposure, and the impact
+    of CH-derived HRR alterations on PARPi outcomes in metastatic androgen pathway
+    modulation-resistant prostate cancer (mAPMR PC). PATIENTS AND METHODS: Patients
+    with prostate cancer who underwent FoundationOne® Liquid CDx tests were included.
+    Clinical data were obtained from the US-based deidentified Flatiron Health-Foundation
+    Medicine prostate Clinico-Genomic Database, comprising ∼280 cancer clinics, between
+    January 2014 and September 2025. A machine learning VOP algorithm classified mutations
+    as CH-derived, germline, or tumor-somatic. CH-predicted mutation prevalence in
+    common CH genes was compared between pre- and post-PARPi exposure. Time to next
+    treatment (TTNT) and real-world overall survival (rwOS) were compared between
+    patients receiving PARPi monotherapy with CH-derived HRR mutations and those with
+    tumor-derived HRR mutations using adjusted Cox models. RESULTS: A total of 18
+    691 patients were included. HRR mutations were identified in 5632 cases; of those,
+    56% were CH-predicted, including 32% of BRCA1 mutations. In patients with mAPMR
+    PC receiving PARPi monotherapy, those with CH-derived HRR mutations (n = 8) had
+    shorter TTNT [median 5.8 versus 6.7 months; adjusted hazard ratio (HR) 3.24, 95%
+    confidence interval (CI) 1.18-8.87, P = 0.022] and shorter rwOS (median 8.3 versus
+    15.3 months; adjusted HR 3.52, 95% CI 1.09-11.38, P = 0.036) compared with those
+    with tumor-derived HRR alterations (n = 53). Compared with pre-PARPi samples (n
+    = 366), post-PARPi samples (n = 66) showed a nonsignificant increase in TP53 CH
+    mutations [32.5% versus 39.4%, odds ratio (OR) = 1.35, false discovery rate (FDR)
+    0.82]. A similar positive trend was observed in ovarian (32.0% versus 57.3%, OR
+    = 2.83, FDR 0.02) and breast cancer (18.4% versus 26.2%, OR = 1.57, FDR 0.81).
+    CONCLUSION: A substantial proportion of HRR mutations in prostate cancer are predicted
+    to be CH. CH-predicted HRR mutations were associated with inferior PARPi outcomes
+    in mAPMR PC, highlighting the importance of identifying tumor-derived HRR mutations
+    for therapy selection and supporting the clinical validity of VOP."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
