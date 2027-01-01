@@ -7081,3 +7081,92 @@
   note: ~
   featured: ~
   takeaway: ~
+
+# --- ingested 2027-01-01: 2 item(s) ---
+- id: "doi:10.1155/crig/2020884"
+  doi: "10.1155/crig/2020884"
+  pmid: "43265001"
+  title: "Partial Trisomy 16 Rescue Producing a Supernumerary Marker Chromosome 16
+    With Favourable Early Childhood Outcome."
+  authors: "Flowers NJ, Murali K, Casey E, Francis W, Burgess A, Pertile MD, et al."
+  source: "Case Rep Genet"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1155/crig/2020884"
+  published_date: "2026-12-31"
+  ingested_date: "2027-01-01"
+  abstract: "Direct evidence of partial trisomy rescue is rare, with few reported
+    cases demonstrating both the trisomic cell line and the resulting small, supernumerary
+    marker chromosome (sSMC). We report a child with a prenatally diagnosed mosaic
+    sSMC derived from chromosome 16, first detected due to a screen-positive prenatal
+    cell-free DNA screening (cfDNA screening) result for trisomy 16 (T16). Chromosomal
+    microarray of DNA extracted from amniotic fluid detected mosaicism for a 28.3
+    Mb chromosome 16p11.1q21.1 duplication, which was confirmed by karyotype analysis
+    in the form of an sSMC. The detection of complete T16 during prenatal cfDNA screening
+    allowed for further studies of placental tissues to show the evolution of the
+    final karyotype in different placental cell lineages. Prenatal genetic counselling
+    for mosaic chromosomal anomalies is challenging as the postnatal phenotype will
+    be influenced by gene content and the tissue distribution of the mosaicism. This
+    prenatal finding was associated with a favourable postnatal outcome at 2 years
+    of age. This case highlights the need for clinicians to consider other uncommon
+    cytogenetic outcomes when counselling patients following a screen-positive cfDNA
+    result for a rare autosomal trisomy. Mosaic prenatal findings can also result
+    in more favourable outcomes than anticipated. Clinical case reports such as this
+    help inform prenatal genetic counselling by broadening the range of documented
+    phenotypic outcomes."
+  tags:
+    - prenatal
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
+- id: "doi:10.1016/j.esmoop.2026.108960"
+  doi: "10.1016/j.esmoop.2026.108960"
+  pmid: "43262976"
+  title: "Distinguishing tumor- from clonal hematopoiesis-derived homologous recombination
+    repair mutations in liquid biopsy: implications for PARP inhibitor use in patients
+    with metastatic androgen pathway modulation-resistant prostate cancer."
+  authors: "Antonarakis ES, Quintanilha JCF, Tukachinsky H, Huang RSP, Schrock AB,
+    Mateo J"
+  source: "ESMO Open"
+  source_type: "journal"
+  via: "pubmed"
+  url: "https://doi.org/10.1016/j.esmoop.2026.108960"
+  published_date: "2026-12-31"
+  ingested_date: "2027-01-01"
+  abstract: "BACKGROUND: Clonal hematopoiesis (CH) can confound liquid biopsy results.
+    Using a variant origin prediction (VOP) algorithm, we evaluated the prevalence
+    of CH-derived homologous recombination repair (HRR) mutations, changes in CH prevalence
+    following poly (ADP-ribose) polymerase inhibitor (PARPi) exposure, and the impact
+    of CH-derived HRR alterations on PARPi outcomes in metastatic androgen pathway
+    modulation-resistant prostate cancer (mAPMR PC). PATIENTS AND METHODS: Patients
+    with prostate cancer who underwent FoundationOne® Liquid CDx tests were included.
+    Clinical data were obtained from the US-based deidentified Flatiron Health-Foundation
+    Medicine prostate Clinico-Genomic Database, comprising ∼280 cancer clinics, between
+    January 2014 and September 2025. A machine learning VOP algorithm classified mutations
+    as CH-derived, germline, or tumor-somatic. CH-predicted mutation prevalence in
+    common CH genes was compared between pre- and post-PARPi exposure. Time to next
+    treatment (TTNT) and real-world overall survival (rwOS) were compared between
+    patients receiving PARPi monotherapy with CH-derived HRR mutations and those with
+    tumor-derived HRR mutations using adjusted Cox models. RESULTS: A total of 18
+    691 patients were included. HRR mutations were identified in 5632 cases; of those,
+    56% were CH-predicted, including 32% of BRCA1 mutations. In patients with mAPMR
+    PC receiving PARPi monotherapy, those with CH-derived HRR mutations (n = 8) had
+    shorter TTNT [median 5.8 versus 6.7 months; adjusted hazard ratio (HR) 3.24, 95%
+    confidence interval (CI) 1.18-8.87, P = 0.022] and shorter rwOS (median 8.3 versus
+    15.3 months; adjusted HR 3.52, 95% CI 1.09-11.38, P = 0.036) compared with those
+    with tumor-derived HRR alterations (n = 53). Compared with pre-PARPi samples (n
+    = 366), post-PARPi samples (n = 66) showed a nonsignificant increase in TP53 CH
+    mutations [32.5% versus 39.4%, odds ratio (OR) = 1.35, false discovery rate (FDR)
+    0.82]. A similar positive trend was observed in ovarian (32.0% versus 57.3%, OR
+    = 2.83, FDR 0.02) and breast cancer (18.4% versus 26.2%, OR = 1.57, FDR 0.81).
+    CONCLUSION: A substantial proportion of HRR mutations in prostate cancer are predicted
+    to be CH. CH-predicted HRR mutations were associated with inferior PARPi outcomes
+    in mAPMR PC, highlighting the importance of identifying tumor-derived HRR mutations
+    for therapy selection and supporting the clinical validity of VOP."
+  tags:
+    - cancer/MRD
+  status: pending
+  note: ~
+  featured: ~
+  takeaway: ~
